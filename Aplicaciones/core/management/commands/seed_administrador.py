@@ -16,8 +16,8 @@ class Command(BaseCommand):
         user = User.objects.create_user(
             username=username,
             password='admin1234',
-            first_name='Jeremy',
-            last_name='Zabala',
+            first_name='Edison',
+            last_name='Aimacaña',
             email='admin@admin.com'
         )
 
@@ -32,8 +32,8 @@ class Command(BaseCommand):
             per_segundo_nombre="David",
             per_segundo_apellido="Yugsi",
             per_fecha_nacimiento="1998-06-22",
-            per_cedula="1234567890",
-            per_telefono="0999999999"
+            per_cedula="0504126962",
+            per_telefono="0998461862"
         )
 
         # Crear administrador
