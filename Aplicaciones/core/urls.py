@@ -61,6 +61,8 @@ urlpatterns = [
     #######################################CRUD ADMINISTRADOR################################
     # Vista Inicial del Administrador
     path('administrador/', crud_administrador_views.index, name='administrador_index'),
+    # Metodo para Exportar Administradores
+    path('administrador/exportar/', crud_administrador_views.exportar_administradores, name='exportar_administradores'),
     # Vista para Crear un Administrador
     path('administrador/create', crud_administrador_views.create_administrador, name='administrador_create'),
     # Metodo para Crear un Nuevo Administrador
@@ -77,10 +79,10 @@ urlpatterns = [
     path('docente/', crud_docente_views.index, name='docente_index'),
     # Metodo para Descargar Plantilla de Docente
     path('docente/plantilla/', crud_docente_views.descargar_plantilla_docentes, name='descargar_plantilla_docentes'),
-    # Metodo para Importar Docentes Masivamente
-    path('docente/importar/', crud_docente_views.importar_docentes_excel, name='importar_docentes_excel'),
     # Metodo para Exportar Docentes
     path('docente/exportar/', crud_docente_views.exportar_docentes, name='exportar_docentes'),
+    # Metodo para Importar Docentes Masivamente
+    path('docente/importar/', crud_docente_views.importar_docentes_excel, name='importar_docentes_excel'),
     # Vista para Crear un Docente
     path('docente/create', crud_docente_views.create_docente, name='docente_create'),
     # Metodo para Crear un Nuevo Docente
@@ -155,7 +157,7 @@ urlpatterns = [
     path('docente/crear-estudiante/', clases_asignadas_docente_views.crear_estudiante_docente, name='crear_estudiante_docente'),
     path('ajax/estudiante/<int:matricula_id>/', clases_asignadas_docente_views.obtener_datos_estudiante, name='ajax_datos_estudiante'),
     path('editar-estudiante/', clases_asignadas_docente_views.editar_estudiante_docente, name='editar_estudiante_docente'),
-    path('eliminar-matricula/', clases_asignadas_docente_views.eliminar_matricula, name='eliminar_matricula'),
+    path('eliminar-matricula/<int:matricula_id>/', clases_asignadas_docente_views.eliminar_matricula, name='eliminar_matricula'),
     path('docente/importar-estudiantes/', clases_asignadas_docente_views.importar_estudiantes_excel_docente, name='importar_estudiantes_excel_docente'),
     #vista para ver el avance los  estudiantes a su cargo 
     path('docente/clase/<int:cla_id>/notas/', clases_asignadas_docente_views.ver_notas_estudiantes, name='ver_notas_estudiantes'),

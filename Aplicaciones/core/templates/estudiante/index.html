@@ -22,17 +22,6 @@ Docentes
     <li class="breadcrumb-item"><a href="{% url 'core_admin' %}">Inicio</a></li>
     <li class="breadcrumb-item active">Estudiantes</li>
   </ol>
-  <!-- Mensajes de exito-->
-  {% if messages %}
-    {% for message in messages %}
-      {% if message.tags == "success" %}
-        <div class="alert alert-success alert-dismissible fade show" role="alert">
-            {{ message }}
-            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-        </div>
-      {% endif %}
-    {% endfor %}
-  {% endif %}
   <div class="mb-4">
     <a href="{% url 'estudiante_create' %}" class="btn btn-primary"><i class="fas fa-plus"></i> Nuevo
       Estudiante
@@ -103,32 +92,27 @@ Docentes
 {% block js %}
 
 <script>
-
   document.addEventListener('DOMContentLoaded', function () {
     recargarTablaDocentes(); // Asegúrate de llamar a la función cuando el DOM esté listo
-});
-
-function recargarTablaDocentes() {
-    
+  });
+  function recargarTablaDocentes() {
     if ($.fn.DataTable.isDataTable('#tbl-docente')) {
-        $('#tbl-estudiante').DataTable().clear().destroy();
+      $('#tbl-estudiante').DataTable().clear().destroy();
     }
-
     $('#tbl-estudiante').DataTable({
-        language: {
-            search: "Buscar:",
-            lengthMenu: "Mostrar _MENU_ registros",
-            info: "Mostrando del _START_ al _END_ de _TOTAL_ registros",
-            paginate: {
-                first: "Primero",
-                last: "Último",
-                next: "Siguiente",
-                previous: "Anterior"
-            }
+      language: {
+        search: "Buscar:",
+        lengthMenu: "Mostrar _MENU_ registros",
+        info: "Mostrando del _START_ al _END_ de _TOTAL_ registros",
+        paginate: {
+          first: "Primero",
+          last: "Último",
+          next: "Siguiente",
+          previous: "Anterior"
         }
+      }
     });
-}
-
+  }
 </script>
 {% endblock %}
 

@@ -1,6 +1,6 @@
 const CACHE_NAME = 'mathe-kids-v1.0.0';
 const urlsToCache = [
-  '/',
+
   '/manifest.json',
   '/static/pwa/icon-192x192.png',
   '/static/pwa/icon-512x512.png'
@@ -33,35 +33,46 @@ self.addEventListener('activate', function(event) {
   );
 });
 
-// Interceptar requests (estrategia Cache First)
+// Interceptar requests con estrategia más inteligente
 self.addEventListener('fetch', function(event) {
-  event.respondWith(
-    caches.match(event.request)
-      .then(function(response) {
-        // Si está en cache, devolver desde cache
-        if (response) {
-          return response;
-        }
-        
-        // Si no está en cache, hacer fetch y cachear
-        return fetch(event.request).then(
-          function(response) {
-            // Verificar si la respuesta es válida
-            if(!response || response.status !== 200 || response.type !== 'basic') {
-              return response;
-            }
-
-            // Clonar respuesta para cachear
-            var responseToCache = response.clone();
-
-            caches.open(CACHE_NAME)
-              .then(function(cache) {
-                cache.put(event.request, responseToCache);
-              });
-
+  const url = new URL(event.request.url);
+  
+  // Solo cachear archivos estáticos, NO páginas dinámicas
+  if (url.pathname.startsWith('/static/') || 
+      url.pathname === '/manifest.json' || 
+      url.pathname === '/sw.js' ||
+      url.pathname.includes('icon-')) {
+    
+    // Cache First para archivos estáticos
+    event.respondWith(
+      caches.match(event.request)
+        .then(function(response) {
+          if (response) {
             return response;
           }
-        );
-      })
+          return fetch(event.request).then(function(response) {
+            if (response.status === 200) {
+              var responseToCache = response.clone();
+              caches.open(CACHE_NAME).then(function(cache) {
+                cache.put(event.request, responseToCache);
+              });
+            }
+            return response;
+          });
+        })
     );
+  } else {
+    // Network First para páginas dinámicas (datos que cambian)
+    event.respondWith(
+      fetch(event.request)
+        .then(function(response) {
+          // Devolver respuesta fresca de la red
+          return response;
+        })
+        .catch(function() {
+          // Solo si no hay internet, usar cache
+          return caches.match(event.request);
+        })
+    );
+  }
 });

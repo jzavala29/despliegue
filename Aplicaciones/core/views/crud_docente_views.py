@@ -9,7 +9,7 @@ from ..decorators import admin_required
 from datetime import datetime # Importar fecha y hora
 from django.forms.utils import ErrorDict # Importar para presentar una vista mejor de los errores
 from Aplicaciones.core.diccionarios.NombreCampos import Fields_names # Diccionario con los nombres de los campos formateados
-# PLANTILLA EXCEL
+# EXCEL
 import pandas as pd
 from openpyxl import Workbook, load_workbook # Importar librería para crear archivos excel
 import io
@@ -70,7 +70,8 @@ def exportar_docentes(request):
     # Encabezados
     columnas = [
         'Primer Nombre', 'Segundo Nombre', 'Primer Apellido', 'Segundo Apellido',
-        'Fecha de Nacimiento', 'Cédula', 'Teléfono', 'Email', 'Estado'
+        'Fecha de Nacimiento', 'Cédula', 'Teléfono', 'Email', 'Estado', 'Usuario Creador',
+        'Fecha de Creación','Usuario Actualizador', 'Fecha de Última Actualización'
     ]
     ws.append(columnas)
     # Aplicar negrita a los encabezados
@@ -82,6 +83,8 @@ def exportar_docentes(request):
     for docente in docentes:
         persona = docente.fk_id_persona
         usuario = persona.fk_id_usuario
+        datos_user_creator = f"{persona.user_creator.first_name} {persona.user_creator.last_name}" if persona.user_creator else 'No usuario'
+        datos_user_updater = f"{persona.user_updater.first_name} {persona.user_updater.last_name}" if persona.user_updater else 'No usuario'
         fila = [
             usuario.first_name,  
             persona.per_segundo_nombre,       
@@ -91,7 +94,11 @@ def exportar_docentes(request):
             persona.per_cedula,
             persona.per_telefono,
             usuario.email,
-            'Activo' if docente.doc_estado else 'Inactivo'  # Estado (mostrar como texto)
+            'Activo' if docente.doc_estado else 'Inactivo',  # Estado (mostrar como texto)
+            datos_user_creator,  # Admin Responsable de la creacion
+            usuario.date_joined.strftime('%Y-%m-%d-%H:%M:%S') if usuario.date_joined else '', # Fecha de Creación
+            datos_user_updater,  # Admin Responsable de la actualización
+            persona.per_fecha_actualizacion.strftime('%Y-%m-%d-%H:%M:%S') if persona.per_fecha_actualizacion else '', # Fecha de Última Actualización 
         ]
         ws.append(fila)
     # Aplicar formato texto explícito a cédula y teléfono (columnas F y G)
@@ -124,8 +131,14 @@ def importar_docentes_excel(request):
         try:
             # Obtener el archivo subido
             archivo_excel = request.FILES['archivo']
-            # Verificar si el archivo es un archivo Excel válido
+            # Verificar que el archivo es Excel
+            if not archivo_excel.name.endswith(('.xlsx', '.xls')):
+                return JsonResponse({'success': False, 'message': 'El archivo debe ser un Excel (.xlsx o .xls)'})
+            # Leer el archivo Excel 
             df = pd.read_excel(archivo_excel, dtype=str)
+            # Verificar que el DataFrame no esté vacío
+            if df.empty:
+                return JsonResponse({'success': False, 'message': 'El archivo Excel está vacío'})
             # Verificar si las columnas necesarias existen
             columnas_necesarias = ['primer_nombre', 'segundo_nombre', 'primer_apellido', 'segundo_apellido', 'fecha_nacimiento', 'cedula', 'telefono', 'email']
             for columna in columnas_necesarias:
@@ -135,10 +148,12 @@ def importar_docentes_excel(request):
             return JsonResponse({'success': False, 'message': f'Error al leer el archivo: {str(e)}'})
         duplicados = [] # Array para almacenar cedulas o usuarios duplicados
         errores = [] # Array para almacenar errores de validación
+        registros_temporales = []  # Aquí vamos a guardar los que podrían ser insertados
         agregados = 0 # Variable para contar los docentes agregados
+        cedulas_excel = [] # Array para almacenar cedulas y compararlas con el resto del excel
+        emails_excel = [] # Array para almacenar emails y compararlos con el resto del excel
         # Recorrer las filas del DataFrame
         for index, row in df.iterrows():
-            fila_num = index + 2  # Fila real en Excel
             primer_nombre = str(row.get('primer_nombre', '')).strip().title()
             segundo_nombre = str(row.get('segundo_nombre', '')).strip().title()
             primer_apellido = str(row.get('primer_apellido', '')).strip().title()
@@ -149,9 +164,14 @@ def importar_docentes_excel(request):
             telefono = str(row.get('telefono', '')).strip().replace('.', '').replace(',', '')
             # Si no hay email, agrega uno basado en el numero de cedula
             email = row.get('email', f"{cedula}@gmail.com").strip()
+            fila_actual = index+2 # Contar la fila actual del excel
             # Verificar que la cedula no sea un digito
             if not cedula.isdigit():
-                duplicados.append(f"Fila {index + 2} - Cédula inválida: {cedula}")
+                errores.append({
+                    'fila': fila_actual, 
+                    'errores_usuario': [], 
+                    'errores_persona': [f"Cédula inválida: {cedula} (Debe contener solo números)"]
+                })
                 continue  
             # Verificar si existe la cedula en otro usuario
             if(Personas.objects.filter(per_cedula=cedula).exists()):
@@ -161,6 +181,16 @@ def importar_docentes_excel(request):
             if User.objects.filter(username=cedula).exists():
                 duplicados.append(f"Fila {index + 2} - Username duplicado: {cedula}")
                 continue
+            # Verificar duplicados dentro del mismo Excel
+            if cedula in cedulas_excel:
+                duplicados.append(f"Fila {fila_actual} - Cédula duplicada en el Excel: {cedula}")
+                continue
+            if email in emails_excel:
+                duplicados.append(f"Fila {fila_actual} - Email duplicado en el Excel: {email}")
+                continue
+            # Guardar las cédulas y emails para validar las siguientes filas
+            cedulas_excel.append(cedula)
+            emails_excel.append(email)
             # Procesar fecha de nacimiento
             fecha_nacimiento = None
             if fecha_nacimiento_str:
@@ -169,9 +199,9 @@ def importar_docentes_excel(request):
                     fecha_nacimiento = datetime.strptime(fecha_nacimiento_str, '%Y-%m-%d').date()
                 except ValueError: # Error de valor, el tipo de dato no corresponde con el formato
                     errores.append({
-                        'fila': fila_num,
+                        'fila': fila_actual,
                         'errores_usuario': [],
-                        'errores_persona': [f"Fecha de Nacimiento: Fecha inválida ({fecha_nacimiento_str})"]
+                        'errores_persona': [f"Fecha de Nacimiento: Fecha inválida ({fecha_nacimiento_str}), debe ser en formato YYYY-MM-DD"]
                     })
                     continue
             # Validar User con formulario
@@ -193,34 +223,14 @@ def importar_docentes_excel(request):
             formPersona = PersonaCreateForm(persona_data)
             # Validar datos de User y Personas
             if(formUsuario.is_valid() and formPersona.is_valid()):
-                nombre_grupo = 'Docentes' # Nombre del grupo
-                grupo, created = Group.objects.get_or_create(name=nombre_grupo)
-                # Datos para tabla User
-                usuario = User.objects.create_user(
-                    username = cedula,
-                    first_name= primer_nombre,
-                    last_name= primer_apellido,
-                    email = email,
-                    password=cedula
-                )
-                usuario.groups.add(grupo) # Agregar usuario al grupo  
-                # Datos para tabla Personas
-                persona = Personas.objects.create(
-                    fk_id_usuario=usuario,
-                    per_segundo_nombre=segundo_nombre,
-                    per_segundo_apellido=segundo_apellido,
-                    per_fecha_nacimiento=fecha_nacimiento,
-                    per_cedula=cedula,
-                    per_telefono=telefono
-                )
-                # Crear Docente
-                docente = Docentes.objects.create(
-                    fk_id_persona=persona
-                )
-                agregados += 1 # Contar de Docentes agregados
+                # Si es válido, guardamos temporalmente para registrar después si no hay errores globales
+                registros_temporales.append({
+                    'user_data': user_data,
+                    'persona_data': persona_data
+                })
             else:
                 errores_fila = {
-                    'fila': fila_num,
+                    'fila': fila_actual,
                     'errores_usuario': [],
                     'errores_persona': []
                 }
@@ -235,19 +245,52 @@ def importar_docentes_excel(request):
                         for error in error_list:
                             errores_fila['errores_persona'].append(f"{nombre_campo}: {error}")
                 errores.append(errores_fila)
-        # Clasificar el resultado
-        if agregados > 0 and (len(duplicados) > 0 or len(errores) > 0):
-            status = 'warning'
-        elif agregados > 0:
-            status = 'success'
-        else:
-            status = 'error'
+        # Si hay duplicados o errores NO registramos nada
+        if duplicados or errores:
+            return JsonResponse({
+                'success': True,
+                'status': 'warning',  # Mostrar advertencia
+                'agregados': 0,
+                'duplicados': duplicados,
+                'errores': errores
+            })
+        # Si todo está bien, registramos los datos
+        for registro in registros_temporales:
+            # Utilizar la lista con los datos guardados temporalmente
+            user_data = registro['user_data']
+            persona_data = registro['persona_data']
+            nombre_grupo = 'Docentes' # Nombre del grupo
+            grupo, created = Group.objects.get_or_create(name=nombre_grupo)
+            # Datos para tabla User
+            usuario = User.objects.create_user(
+                username = user_data['username'],
+                first_name=user_data['first_name'],
+                last_name=user_data['last_name'],
+                email=user_data['email'],
+                password=user_data['username']
+            )
+            usuario.groups.add(grupo) # Agregar usuario al grupo  
+            # Datos para tabla Personas
+            persona = Personas.objects.create(
+                fk_id_usuario=usuario,
+                per_segundo_nombre=persona_data['per_segundo_nombre'],
+                per_segundo_apellido=persona_data['per_segundo_apellido'],
+                per_fecha_nacimiento=persona_data['per_fecha_nacimiento'],
+                per_cedula=persona_data['cedula'],
+                per_telefono=persona_data['per_telefono'],
+                user_creator=request.user, # Registra el Usuario que crea a los docentes
+                user_updater=request.user 
+            )
+            # Crear Docente
+            docente = Docentes.objects.create(fk_id_persona=persona)
+            # Contar de Docentes agregados
+            agregados += 1
         return JsonResponse({
-            'success': True,  # Lo dejamos siempre en True para que JS lo maneje
-            'status': status,
+            'success': True,
+            'status': 'success',
             'agregados': agregados,
-            'duplicados': duplicados,
-            'errores': errores
+            'duplicados': [],
+            'errores': []
         })
     return JsonResponse({'error': False, 'message': 'Solicitud inválida'})
 
@@ -287,7 +330,9 @@ def nuevo_docente(request):
                     per_segundo_apellido=request.POST.get('per_segundo_apellido', '').title(),
                     per_fecha_nacimiento=request.POST.get('per_fecha_nacimiento'),
                     per_cedula=request.POST.get('cedula'),
-                    per_telefono=request.POST.get('per_telefono', '')
+                    per_telefono=request.POST.get('per_telefono', ''),
+                    user_creator=request.user, # Registra el Usuario que crea a los docentes
+                    user_updater=request.user
                 )
                 # Datos para la tabla Docentes
                 docente = Docentes.objects.create( # Crear registro de tabla Docentes
@@ -374,6 +419,7 @@ def actualizar_docente(request):
             persona.per_fecha_nacimiento = formPersona.cleaned_data['per_fecha_nacimiento']
             persona.per_cedula = cedula
             persona.per_telefono = formPersona.cleaned_data['per_telefono']
+            persona.user_updater = request.user # Actualliza el dato de User que hizo el cambio
             persona.save()
             # Obtener los datos para tabla Docentes
             if 'fotografia' in request.FILES:

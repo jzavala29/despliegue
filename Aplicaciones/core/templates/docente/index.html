@@ -23,17 +23,6 @@ Docentes
     <li class="breadcrumb-item"><a href="{% url 'core_admin' %}">Inicio</a></li>
     <li class="breadcrumb-item active">Docentes</li>
   </ol>
-  <!-- Mensajes de exito-->
-  {% if messages %}
-    {% for message in messages %}
-      {% if message.tags == "success" %}
-        <div class="alert alert-success alert-dismissible fade show" role="alert">
-            {{ message }}
-            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-        </div>
-      {% endif %}
-    {% endfor %}
-  {% endif %}
   <div class="card mb-4">
     <div class="row">
       <div class="col-md-12">
@@ -132,7 +121,6 @@ Docentes
 </div>
 
 {%block js%}
-<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 <script>
   document.addEventListener('DOMContentLoaded', function () {
     recargarTablaDocentes(); // Asegúrate de llamar a la función cuando el DOM esté listo
@@ -173,22 +161,19 @@ Docentes
   }
   // Función para importar docentes masivamente
   document.getElementById('form-importar-excel').addEventListener('submit', function (e) {
-    e.preventDefault();
+    e.preventDefault(); // Evita que la página se recargue
     const formData = new FormData(this);
     fetch("{% url 'importar_docentes_excel' %}", {
       method: 'POST',
       body: formData,
-      headers: {
-        'X-CSRFToken': getCookie('csrftoken'),
-        'X-Requested-With': 'XMLHttpRequest'
-      }
+      headers: {'X-Requested-With': 'XMLHttpRequest'}
     })
       .then(response => response.json())
       .then(data => {
         if (data.success) {
           let htmlResultado = `<h4>Resultado de la Importación:</h4>`;
           htmlResultado += `<p><strong>Docentes agregados:</strong> ${data.agregados || 0}</p>`;
-
+          // Mostrar los datos duplicados
           if (data.duplicados && data.duplicados.length > 0) {
             htmlResultado += `<h4>Duplicados:</h4><ul>`;
             data.duplicados.forEach(item => {
@@ -196,25 +181,22 @@ Docentes
             });
             htmlResultado += `</ul>`;
           }
+          // Mostrar los datos con errores de validacion
           if (data.errores && data.errores.length > 0) {
             htmlResultado += `<h4>Errores de Validación:</h4>`;
             data.errores.forEach(error => {
               htmlResultado += `<strong>Fila ${error.fila}:</strong><ul>`;
-
-              if (error.errores_usuario.length > 0) {
-                error.errores_usuario.forEach(e => {
-                  htmlResultado += `<li>${e}</li>`;
-                });
-              }
-
-              if (error.errores_persona.length > 0) {
-                error.errores_persona.forEach(e => {
-                  htmlResultado += `<li>${e}</li>`;
-                });
-              }
+              // Mostrar errores de validacion de la tabla User y Personas
+              error.errores_usuario.forEach(e => {
+                htmlResultado += `<li>${e}</li>`;
+              });
+              error.errores_persona.forEach(e => {
+                htmlResultado += `<li>${e}</li>`;
+              });
               htmlResultado += `</ul><hr>`;
             });
           }
+          // Determinar icono y titulo
           let icono = '';
           let titulo = '';
           if (data.status === 'success') {
@@ -222,10 +204,11 @@ Docentes
             titulo = '¡Importación exitosa!';
           } else if (data.status === 'warning') {
             icono = 'warning';
-            titulo = 'Importación Incompleta: se encontraron errores';
+            titulo = 'Importación cancelada: se encontraron errores';
+            htmlResultado = `<p><strong>No se registró ningún docente debido a los siguientes inconvenientes:</strong></p>` + htmlResultado;
           } else {
             icono = 'error';
-            titulo = 'Error en la importación';
+            titulo = 'Error Inesperado';
           }
           Swal.fire({
             icon: icono,
@@ -236,7 +219,7 @@ Docentes
             scrollbarPadding: false,
             showConfirmButton: true,
           }).then((result) => {
-            if (result.isConfirmed && data.agregados > 0) {
+            if (result.isConfirmed && data.status === 'success' && data.agregados > 0) {
               location.reload(); // Recarga la página para reflejar los cambios
             }
             document.getElementById('form-importar-excel').reset(); // Resetear el formulario
@@ -255,7 +238,7 @@ Docentes
         Swal.fire({
           icon: 'error',
           title: 'Error inesperado',
-          text: 'Ocurrió un error al importar el archivo.',
+          text: 'Ocurrió un error al importar el archivo. Intente nuevamente',
           confirmButtonColor: '#d33',
         });
       });
