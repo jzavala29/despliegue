@@ -4330,3 +4330,931 @@ DEBUG 2025-06-30 10:24:36,501 middleware 31604 11956 Usuario: Anónimo - URL: log
 WARNING 2025-06-30 10:24:36,548 middleware 31604 11956 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
 DEBUG 2025-06-30 10:26:03,074 middleware 31604 11956 Usuario: Anónimo - URL: loguin_index
 WARNING 2025-06-30 10:26:03,109 middleware 31604 11956 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:28:06,137 middleware 29052 28360 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:28:47,687 middleware 29052 28360 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-06-30 12:28:48,254 loguin_views 29052 28360 Login exitoso para usuario: admin1
+DEBUG 2025-06-30 12:28:48,274 middleware 29052 28360 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 12:28:48,276 middleware 29052 28360 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 12:28:48,277 decorators 29052 28360 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 12:28:48,277 core_views 29052 28360 Usuario admin1 accedió al dashboard admin
+DEBUG 2025-06-30 12:28:48,347 middleware 29052 28360 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:28:48,473 middleware 29052 28360 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:28:48,490 middleware 29052 28360 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 12:28:48,498 middleware 29052 24564 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:28:48,530 middleware 29052 24564 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:28:48,792 middleware 29052 17360 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:28:48,793 middleware 29052 17360 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:28:48,800 middleware 29052 17360 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:28:55,435 middleware 29052 28360 Usuario: admin1 - URL: cerrar_sesion
+INFO 2025-06-30 12:28:55,445 loguin_views 29052 28360 Logout exitoso para usuario: admin1
+DEBUG 2025-06-30 12:28:55,453 middleware 29052 28360 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:30:05,404 middleware 29052 28360 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:30:05,405 middleware 29052 28360 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:30:05,412 middleware 29052 28360 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:30:14,975 middleware 29052 28360 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:30:14,976 middleware 29052 28360 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:30:14,982 middleware 29052 28360 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-06-30 12:30:19,466 middleware 29052 28360 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:30:29,077 middleware 29052 28360 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:30:29,079 middleware 29052 28360 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:30:29,087 middleware 29052 28360 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-06-30 12:30:29,123 middleware 29052 28360 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:30:54,031 middleware 29052 28360 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 12:30:54,032 middleware 29052 28360 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 12:30:54,042 middleware 29052 28360 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-06-30 12:30:54,077 middleware 29052 28360 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:31:08,474 middleware 29052 28360 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-06-30 12:31:09,033 loguin_views 29052 28360 Login exitoso para usuario: admin1
+DEBUG 2025-06-30 12:31:09,049 middleware 29052 28360 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 12:31:09,051 middleware 29052 28360 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 12:31:09,053 decorators 29052 28360 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 12:31:09,053 core_views 29052 28360 Usuario admin1 accedió al dashboard admin
+WARNING 2025-06-30 12:31:09,091 middleware 29052 28360 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:31:09,118 middleware 29052 28360 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:31:09,326 middleware 29052 17360 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:31:09,326 middleware 29052 17360 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:31:09,332 middleware 29052 17360 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:31:09,409 middleware 29052 21952 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:31:09,470 middleware 29052 21952 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 12:31:09,521 middleware 29052 21952 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:31:09,559 middleware 29052 21952 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:31:32,674 middleware 29052 19884 Usuario: admin1 - URL: service_worker
+WARNING 2025-06-30 12:31:32,718 middleware 29052 19884 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:31:37,956 middleware 29052 19884 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 12:31:37,957 middleware 29052 19884 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 12:31:37,959 decorators 29052 19884 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 12:31:37,959 core_views 29052 19884 Usuario admin1 accedió al dashboard admin
+WARNING 2025-06-30 12:31:37,997 middleware 29052 19884 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:31:38,033 middleware 29052 19884 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:31:38,242 middleware 29052 17360 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:31:38,242 middleware 29052 17360 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:31:38,250 middleware 29052 17360 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:31:38,548 middleware 29052 31592 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:31:38,566 middleware 29052 31592 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 12:31:44,291 middleware 29052 31592 Usuario: admin1 - URL: cerrar_sesion
+INFO 2025-06-30 12:31:44,303 loguin_views 29052 31592 Logout exitoso para usuario: admin1
+DEBUG 2025-06-30 12:31:44,308 middleware 29052 31592 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:31:53,033 middleware 29052 31592 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-06-30 12:31:53,589 loguin_views 29052 31592 Login exitoso para usuario: admin1
+DEBUG 2025-06-30 12:31:53,607 middleware 29052 31592 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 12:31:53,608 middleware 29052 31592 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 12:31:53,609 decorators 29052 31592 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 12:31:53,611 core_views 29052 31592 Usuario admin1 accedió al dashboard admin
+DEBUG 2025-06-30 12:31:53,666 middleware 29052 31592 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:31:53,711 middleware 29052 31592 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:31:53,716 middleware 29052 17360 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:31:53,717 middleware 29052 17360 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:31:53,730 middleware 29052 28252 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:31:53,731 middleware 29052 17360 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:31:53,737 middleware 29052 31592 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 12:31:53,768 middleware 29052 28252 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:31:57,501 middleware 29052 17360 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:31:57,501 middleware 29052 17360 Usuario no autenticado redirigido desde: manifest
+WARNING 2025-06-30 12:31:57,522 middleware 29052 4328 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:31:57,610 middleware 29052 17360 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:37:31,248 middleware 29052 21856 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 12:37:31,249 middleware 29052 21856 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 12:37:31,251 decorators 29052 21856 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 12:37:31,252 core_views 29052 21856 Usuario admin1 accedió al dashboard admin
+DEBUG 2025-06-30 12:37:31,317 middleware 29052 21856 Usuario: admin1 - URL: None
+WARNING 2025-06-30 12:37:31,357 middleware 29052 21856 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:37:31,617 middleware 29052 13260 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:37:31,638 middleware 29052 13260 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 12:37:31,669 middleware 29052 13260 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:37:31,705 middleware 29052 13260 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:37:31,861 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:37:31,863 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:37:31,873 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:37:58,146 middleware 29052 29844 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 12:37:58,147 middleware 29052 29844 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 12:37:58,149 decorators 29052 29844 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 12:37:58,149 core_views 29052 29844 Usuario admin1 accedió al dashboard admin
+WARNING 2025-06-30 12:37:58,227 middleware 29052 11760 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:37:58,228 middleware 29052 29844 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:37:58,688 middleware 29052 16872 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:37:58,704 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:37:58,707 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:37:58,747 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:37:58,756 middleware 29052 16872 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 12:37:58,757 middleware 29052 31640 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:37:58,806 middleware 29052 31640 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:38:06,801 middleware 29052 31640 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:38:06,834 middleware 29052 31640 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 12:38:06,835 middleware 29052 31640 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 12:38:06,838 decorators 29052 31640 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 12:38:06,839 core_views 29052 31640 Usuario admin1 accedió al dashboard admin
+WARNING 2025-06-30 12:38:06,962 middleware 29052 31640 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:38:07,192 middleware 29052 18164 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:38:07,198 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:38:07,199 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:38:07,203 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:38:07,211 middleware 29052 18164 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 12:38:07,244 middleware 29052 18164 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:38:07,283 middleware 29052 18164 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:38:29,132 middleware 29052 26776 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 12:38:29,134 middleware 29052 26776 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 12:38:29,135 decorators 29052 26776 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 12:38:29,136 core_views 29052 26776 Usuario admin1 accedió al dashboard admin
+DEBUG 2025-06-30 12:38:29,177 middleware 29052 26776 Usuario: admin1 - URL: None
+WARNING 2025-06-30 12:38:29,211 middleware 29052 26776 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:38:29,480 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:38:29,480 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:38:29,484 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:38:29,726 middleware 29052 16996 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:38:29,753 middleware 29052 16996 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 12:38:29,785 middleware 29052 16996 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:38:29,815 middleware 29052 16996 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:39:43,898 middleware 29052 31496 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 12:39:43,901 middleware 29052 31496 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 12:39:43,903 decorators 29052 31496 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 12:39:43,904 core_views 29052 31496 Usuario admin1 accedió al dashboard admin
+DEBUG 2025-06-30 12:39:43,982 middleware 29052 31496 Usuario: admin1 - URL: None
+WARNING 2025-06-30 12:39:44,046 middleware 29052 31496 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:39:44,314 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:39:44,315 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:39:44,318 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:39:44,615 middleware 29052 8740 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:39:44,633 middleware 29052 29676 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:39:44,635 middleware 29052 8740 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 12:39:44,688 middleware 29052 29676 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:39:51,802 middleware 29052 19120 Usuario: admin1 - URL: docente_index
+DEBUG 2025-06-30 12:39:51,805 decorators 29052 19120 Admin acceso: admin1 a index
+WARNING 2025-06-30 12:39:51,896 middleware 29052 19120 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:39:51,910 middleware 29052 29588 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:39:52,131 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:39:52,131 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:39:52,138 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:39:52,144 middleware 29052 780 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:39:52,177 middleware 29052 780 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:39:55,541 middleware 29052 4716 Usuario: admin1 - URL: docente_index
+DEBUG 2025-06-30 12:39:55,543 decorators 29052 4716 Admin acceso: admin1 a index
+WARNING 2025-06-30 12:39:55,613 middleware 29052 4716 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:39:55,639 middleware 29052 4716 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:39:55,837 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:39:55,838 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:39:55,846 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:39:56,116 middleware 29052 24708 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:39:56,179 middleware 29052 24708 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:39:58,184 middleware 29052 30072 Usuario: admin1 - URL: estudiante_index
+DEBUG 2025-06-30 12:39:58,187 decorators 29052 30072 Admin acceso: admin1 a index
+WARNING 2025-06-30 12:39:58,273 middleware 29052 30072 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:39:58,293 middleware 29052 31304 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:39:58,515 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:39:58,516 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:39:58,530 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:39:58,826 middleware 29052 5816 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:39:58,861 middleware 29052 5816 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:40:01,095 middleware 29052 21480 Usuario: admin1 - URL: estudiante_index
+DEBUG 2025-06-30 12:40:01,098 decorators 29052 21480 Admin acceso: admin1 a index
+WARNING 2025-06-30 12:40:01,141 middleware 29052 21480 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:40:01,159 middleware 29052 27844 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:40:01,391 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:40:01,391 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:40:01,395 middleware 29052 29456 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:40:01,411 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:40:01,439 middleware 29052 29456 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:40:04,704 middleware 29052 22868 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 12:40:04,707 middleware 29052 22868 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 12:40:04,710 decorators 29052 22868 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 12:40:04,710 core_views 29052 22868 Usuario admin1 accedió al dashboard admin
+WARNING 2025-06-30 12:40:04,775 middleware 29052 22868 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:40:04,805 middleware 29052 22868 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:40:05,000 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:40:05,000 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:40:05,007 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:40:05,101 middleware 29052 7028 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:40:05,244 middleware 29052 14512 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 12:40:05,492 middleware 29052 12748 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:40:05,548 middleware 29052 12748 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:43:19,460 middleware 29052 11280 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 12:43:19,462 middleware 29052 11280 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 12:43:19,464 decorators 29052 11280 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 12:43:19,464 core_views 29052 11280 Usuario admin1 accedió al dashboard admin
+WARNING 2025-06-30 12:43:19,527 middleware 29052 11280 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:43:19,560 middleware 29052 11280 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:43:19,788 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:43:19,789 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:43:19,793 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:43:19,846 middleware 29052 9884 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:43:19,863 middleware 29052 9884 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 12:43:19,880 middleware 29052 9884 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:43:19,908 middleware 29052 9884 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:43:24,438 middleware 29052 9096 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 12:43:24,440 middleware 29052 9096 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 12:43:24,441 decorators 29052 9096 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 12:43:24,442 core_views 29052 9096 Usuario admin1 accedió al dashboard admin
+WARNING 2025-06-30 12:43:24,510 middleware 29052 9096 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:43:24,555 middleware 29052 9096 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:43:24,806 middleware 29052 9096 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:43:24,831 middleware 29052 9096 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 12:43:24,869 middleware 29052 9096 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:43:24,878 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:43:24,879 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:43:24,906 middleware 29052 17312 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:43:24,908 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:43:33,990 middleware 29052 21084 Usuario: admin1 - URL: estudiante_index
+DEBUG 2025-06-30 12:43:33,992 decorators 29052 21084 Admin acceso: admin1 a index
+WARNING 2025-06-30 12:43:34,106 middleware 29052 21084 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:43:34,267 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:43:34,268 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:43:34,273 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:43:34,630 middleware 29052 25428 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:43:34,664 middleware 29052 25428 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:43:39,380 middleware 29052 30328 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 12:43:39,382 middleware 29052 30328 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 12:43:39,385 decorators 29052 30328 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 12:43:39,386 core_views 29052 30328 Usuario admin1 accedió al dashboard admin
+WARNING 2025-06-30 12:43:39,436 middleware 29052 30328 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:43:39,456 middleware 29052 7012 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:43:39,591 middleware 29052 32508 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:43:39,596 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:43:39,598 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:43:39,605 middleware 29052 24752 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:43:39,613 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:43:39,618 middleware 29052 32508 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 12:43:39,651 middleware 29052 24752 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:43:43,676 middleware 29052 1680 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 12:43:43,677 middleware 29052 1680 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 12:43:43,679 decorators 29052 1680 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 12:43:43,680 core_views 29052 1680 Usuario admin1 accedió al dashboard admin
+WARNING 2025-06-30 12:43:43,734 middleware 29052 1680 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:43:43,746 middleware 29052 17176 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:43:43,858 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:43:43,858 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:43:43,867 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:43:44,142 middleware 29052 17360 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:43:44,178 middleware 29052 17360 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 12:43:44,187 middleware 29052 30476 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:43:44,296 middleware 29052 30476 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:45:54,355 middleware 29052 3320 Usuario: admin1 - URL: estudiante_index
+DEBUG 2025-06-30 12:45:54,357 decorators 29052 3320 Admin acceso: admin1 a index
+WARNING 2025-06-30 12:45:54,463 middleware 29052 3320 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:45:54,550 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:45:54,551 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:45:54,554 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:45:54,850 middleware 29052 84 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:45:54,886 middleware 29052 84 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:45:58,621 middleware 29052 6116 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 12:45:58,622 middleware 29052 6116 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 12:45:58,624 decorators 29052 6116 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 12:45:58,624 core_views 29052 6116 Usuario admin1 accedió al dashboard admin
+DEBUG 2025-06-30 12:45:58,682 middleware 29052 6116 Usuario: admin1 - URL: None
+WARNING 2025-06-30 12:45:58,713 middleware 29052 6116 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:45:58,785 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:45:58,785 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:45:58,790 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:45:58,989 middleware 29052 32452 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:45:59,036 middleware 29052 16760 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 12:45:59,055 middleware 29052 16760 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:45:59,087 middleware 29052 16760 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:46:45,809 middleware 29052 25768 Usuario: admin1 - URL: manifest
+WARNING 2025-06-30 12:46:45,855 middleware 29052 25768 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-06-30 12:46:45,888 middleware 29052 25768 URL no encontrada: /favicon.ico
+DEBUG 2025-06-30 12:48:07,746 middleware 29052 25768 Usuario: admin1 - URL: manifest
+WARNING 2025-06-30 12:48:07,784 middleware 29052 25768 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:48:14,476 middleware 29052 25768 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:48:14,492 middleware 29052 25768 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 12:48:14,493 middleware 29052 25768 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 12:48:14,494 decorators 29052 25768 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 12:48:14,495 core_views 29052 25768 Usuario admin1 accedió al dashboard admin
+WARNING 2025-06-30 12:48:14,533 middleware 29052 25768 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:48:14,560 middleware 29052 25768 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:48:14,721 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:48:14,722 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:48:14,730 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:48:14,864 middleware 29052 20560 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:48:14,991 middleware 29052 8716 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 12:48:15,021 middleware 29052 8716 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:48:15,055 middleware 29052 8716 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 12:48:18,271 middleware 29052 27204 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 12:48:18,273 middleware 29052 27204 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 12:48:18,275 decorators 29052 27204 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 12:48:18,276 core_views 29052 27204 Usuario admin1 accedió al dashboard admin
+WARNING 2025-06-30 12:48:18,316 middleware 29052 27204 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 12:48:18,330 middleware 29052 1288 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:48:18,511 middleware 29052 4328 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 12:48:18,511 middleware 29052 4328 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 12:48:18,517 middleware 29052 4328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 12:48:18,817 middleware 29052 13908 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 12:48:18,832 middleware 29052 22224 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 12:48:18,837 middleware 29052 13908 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 12:48:18,866 middleware 29052 22224 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:28:54,670 middleware 29052 28076 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:28:54,670 middleware 29052 28076 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:28:54,670 middleware 29052 28076 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-06-30 13:28:54,688 middleware 29052 9860 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:28:58,198 middleware 29052 13532 Usuario: admin1 - URL: administrador_index
+DEBUG 2025-06-30 13:28:58,198 decorators 29052 13532 Admin acceso: admin1 a index
+WARNING 2025-06-30 13:28:58,253 middleware 29052 13532 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:28:58,282 middleware 29052 13532 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:28:58,542 middleware 29052 28076 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:28:58,542 middleware 29052 28076 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:28:58,548 middleware 29052 28076 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:28:58,834 middleware 29052 15424 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:28:58,868 middleware 29052 15424 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:29:15,010 middleware 29052 31888 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:29:15,012 decorators 29052 31888 Admin acceso: admin1 a index
+WARNING 2025-06-30 13:29:15,074 middleware 29052 31888 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:29:15,094 middleware 29052 31888 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:29:15,284 middleware 29052 28076 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:29:15,285 middleware 29052 28076 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:29:15,291 middleware 29052 28076 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:29:15,517 middleware 29052 7208 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:29:15,581 middleware 29052 7208 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:29:15,602 middleware 29052 7208 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 13:29:15,603 middleware 29052 7208 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 13:29:15,605 decorators 29052 7208 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 13:29:15,605 core_views 29052 7208 Usuario admin1 accedió al dashboard admin
+DEBUG 2025-06-30 13:29:57,667 middleware 29052 2332 Usuario: admin1 - URL: matricula_index
+DEBUG 2025-06-30 13:29:57,668 decorators 29052 2332 Admin acceso: admin1 a index
+WARNING 2025-06-30 13:29:57,727 middleware 29052 2332 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:29:57,743 middleware 29052 9804 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:29:57,948 middleware 29052 28076 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:29:57,949 middleware 29052 28076 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:29:57,965 middleware 29052 28076 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:29:57,972 middleware 29052 24200 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:29:58,014 middleware 29052 24200 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:29:59,057 middleware 29052 12308 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:29:59,058 decorators 29052 12308 Admin acceso: admin1 a index
+WARNING 2025-06-30 13:29:59,102 middleware 29052 12308 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:29:59,114 middleware 29052 16596 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:29:59,314 middleware 29052 28076 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:29:59,315 middleware 29052 28076 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:29:59,318 middleware 29052 12028 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:29:59,320 middleware 29052 28076 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:29:59,353 middleware 29052 12028 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:30:01,241 middleware 29052 30948 Usuario: admin1 - URL: matricula_index
+DEBUG 2025-06-30 13:30:01,243 decorators 29052 30948 Admin acceso: admin1 a index
+WARNING 2025-06-30 13:30:01,285 middleware 29052 30948 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:30:01,298 middleware 29052 26688 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:30:01,524 middleware 29052 28076 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:30:01,524 middleware 29052 28076 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:30:01,529 middleware 29052 13408 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:30:01,533 middleware 29052 28076 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:30:01,581 middleware 29052 13408 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:30:02,260 middleware 29052 11744 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:30:02,262 decorators 29052 11744 Admin acceso: admin1 a index
+WARNING 2025-06-30 13:30:02,314 middleware 29052 11744 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:30:02,364 middleware 29052 19952 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:30:02,492 middleware 29052 28076 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:30:02,493 middleware 29052 28076 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:30:02,496 middleware 29052 5884 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:30:02,498 middleware 29052 28076 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:30:02,547 middleware 29052 5884 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:31:23,216 middleware 29052 30948 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:31:23,216 decorators 29052 30948 Admin acceso: admin1 a index
+WARNING 2025-06-30 13:31:23,298 middleware 29052 30948 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:31:23,328 middleware 29052 30948 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:31:23,442 middleware 29052 28076 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:31:23,442 middleware 29052 28076 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:31:23,445 middleware 29052 28076 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:31:23,628 middleware 29052 4600 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:31:23,681 middleware 29052 4600 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:31:56,786 middleware 29052 25980 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:31:56,786 decorators 29052 25980 Admin acceso: admin1 a index
+WARNING 2025-06-30 13:31:56,848 middleware 29052 25980 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:31:56,874 middleware 29052 14036 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:31:57,002 middleware 29052 28076 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:31:57,003 middleware 29052 28076 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:31:57,009 middleware 29052 28076 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:31:57,017 middleware 29052 21356 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:31:57,049 middleware 29052 21356 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:32:24,053 middleware 29052 23244 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:32:24,053 decorators 29052 23244 Admin acceso: admin1 a index
+WARNING 2025-06-30 13:32:24,134 middleware 29052 23244 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:32:24,163 middleware 29052 23244 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:32:24,276 middleware 29052 28076 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:32:24,277 middleware 29052 28076 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:32:24,281 middleware 29052 28076 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:32:24,453 middleware 29052 16776 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:32:24,514 middleware 29052 16776 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:35:01,223 middleware 29052 30696 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:35:01,223 decorators 29052 30696 Admin acceso: admin1 a index
+WARNING 2025-06-30 13:35:01,319 middleware 29052 30696 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:35:01,350 middleware 29052 30696 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:35:01,635 middleware 29052 28804 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:35:01,691 middleware 29052 28804 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:35:01,733 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:35:01,734 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:35:01,738 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:36:02,665 middleware 29052 8392 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:36:02,665 decorators 29052 8392 Admin acceso: admin1 a index
+WARNING 2025-06-30 13:36:02,735 middleware 29052 8392 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:36:02,760 middleware 29052 8392 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:36:02,826 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:36:02,826 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:36:02,831 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:36:03,070 middleware 29052 13468 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:36:03,103 middleware 29052 13468 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:36:13,759 middleware 29052 23936 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:36:13,760 decorators 29052 23936 Admin acceso: admin1 a index
+WARNING 2025-06-30 13:36:13,800 middleware 29052 23936 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:36:13,800 middleware 29052 31332 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:36:13,958 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:36:13,959 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:36:13,967 middleware 29052 26372 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:36:13,969 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:36:13,998 middleware 29052 26372 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:36:46,035 middleware 29052 31640 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:36:46,036 decorators 29052 31640 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:36:46,106 middleware 29052 31640 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:36:46,214 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+DEBUG 2025-06-30 13:36:46,215 middleware 29052 31640 Usuario: admin1 - URL: service_worker
+INFO 2025-06-30 13:36:46,215 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:36:46,220 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:36:46,249 middleware 29052 31640 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:36:48,586 middleware 29052 4896 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:36:48,587 decorators 29052 4896 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:36:48,645 middleware 29052 4896 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:36:48,688 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:36:48,689 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:36:48,694 middleware 29052 4896 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:36:48,699 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:36:48,726 middleware 29052 4896 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:36:56,898 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:36:56,898 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:36:56,923 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-06-30 13:36:56,933 middleware 29052 23900 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:37:00,268 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:37:00,269 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:37:00,272 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:37:18,703 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:37:18,703 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:37:18,703 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:37:25,101 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:37:25,101 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:37:25,107 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:37:31,834 middleware 29052 1880 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:37:31,837 decorators 29052 1880 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:37:31,936 middleware 29052 1880 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:37:31,983 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:37:31,983 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:37:31,986 middleware 29052 1880 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:37:31,987 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:37:32,012 middleware 29052 1880 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:37:49,315 middleware 29052 3896 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:37:49,315 decorators 29052 3896 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:37:49,427 middleware 29052 3896 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:37:49,542 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:37:49,543 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:37:49,548 middleware 29052 3896 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:37:49,554 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:37:49,590 middleware 29052 3896 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:38:47,399 middleware 29052 25168 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:38:47,399 decorators 29052 25168 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:38:47,492 middleware 29052 25168 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:38:47,562 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:38:47,563 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:38:47,567 middleware 29052 25168 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:38:47,569 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:38:47,602 middleware 29052 25168 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:39:21,818 middleware 29052 9460 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:39:21,820 decorators 29052 9460 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:39:21,903 middleware 29052 9460 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:39:21,982 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:39:21,983 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:39:21,988 middleware 29052 9460 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:39:21,995 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:39:22,021 middleware 29052 9460 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:39:23,239 middleware 29052 28492 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:39:23,240 decorators 29052 28492 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:39:23,281 middleware 29052 28492 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:39:23,348 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:39:23,349 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:39:23,352 middleware 29052 28492 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:39:23,355 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:39:23,383 middleware 29052 28492 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:39:32,408 middleware 29052 14028 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:39:32,408 decorators 29052 14028 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:39:32,496 middleware 29052 14028 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:39:32,567 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:39:32,568 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:39:32,570 middleware 29052 14028 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:39:32,576 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:39:32,613 middleware 29052 14028 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:39:36,461 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:39:36,461 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:39:36,482 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-06-30 13:39:36,503 middleware 29052 2336 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:40:06,835 middleware 29052 18216 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:40:06,836 decorators 29052 18216 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:40:06,915 middleware 29052 24264 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:40:07,285 middleware 29052 24264 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:40:07,292 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:40:07,294 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:40:07,306 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:40:07,339 middleware 29052 24264 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:40:12,915 middleware 29052 5604 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 13:40:12,916 middleware 29052 5604 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 13:40:12,917 decorators 29052 5604 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 13:40:12,918 core_views 29052 5604 Usuario admin1 accedió al dashboard admin
+DEBUG 2025-06-30 13:40:12,959 middleware 29052 5604 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:40:13,023 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:40:13,023 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:40:13,024 middleware 29052 5604 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:40:13,029 middleware 29052 16952 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:40:13,032 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:40:13,051 middleware 29052 5604 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 13:40:13,105 middleware 29052 16952 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:40:15,458 middleware 29052 5604 Usuario: admin1 - URL: administrador_index
+DEBUG 2025-06-30 13:40:15,460 decorators 29052 5604 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:40:15,498 middleware 29052 5604 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:40:15,554 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:40:15,554 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:40:15,557 middleware 29052 5604 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:40:15,587 middleware 29052 5604 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:40:15,618 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:40:18,312 middleware 29052 26852 Usuario: admin1 - URL: docente_index
+DEBUG 2025-06-30 13:40:18,312 decorators 29052 26852 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:40:18,362 middleware 29052 26852 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:40:18,461 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:40:18,462 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:40:18,465 middleware 29052 26852 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:40:18,468 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:40:18,484 middleware 29052 26852 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:41:39,048 middleware 29052 3628 Usuario: admin1 - URL: docente_index
+DEBUG 2025-06-30 13:41:39,048 decorators 29052 3628 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:41:39,128 middleware 29052 3628 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:41:39,298 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:41:39,308 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:41:39,312 middleware 29052 3628 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:41:39,334 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:41:39,351 middleware 29052 3628 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:41:42,548 middleware 29052 22644 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:41:42,548 decorators 29052 22644 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:41:42,593 middleware 29052 22644 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:41:42,759 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:41:42,759 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:41:42,759 middleware 29052 22644 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:41:42,759 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:41:42,799 middleware 29052 22644 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:41:59,274 middleware 29052 3300 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:41:59,276 decorators 29052 3300 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:41:59,328 middleware 29052 3300 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:41:59,386 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:41:59,388 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:41:59,395 middleware 29052 3300 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:41:59,396 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:41:59,429 middleware 29052 3300 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:42:06,674 middleware 29052 21192 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:42:06,674 decorators 29052 21192 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:42:06,739 middleware 29052 21192 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:42:06,778 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:42:06,778 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:42:06,780 middleware 29052 21192 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:42:06,782 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:42:06,800 middleware 29052 21192 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:42:10,042 middleware 29052 27208 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:42:10,045 decorators 29052 27208 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:42:10,106 middleware 29052 21540 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:42:10,452 middleware 29052 27208 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:42:10,460 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:42:10,462 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:42:10,470 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:42:10,491 middleware 29052 27208 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:42:28,659 middleware 29052 32292 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:42:28,659 decorators 29052 32292 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:42:28,718 middleware 29052 32292 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:42:28,800 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:42:28,800 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:42:28,802 middleware 29052 32292 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:42:28,807 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:42:28,837 middleware 29052 32292 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:42:50,760 middleware 29052 20492 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:42:50,762 decorators 29052 20492 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:42:50,816 middleware 29052 20492 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:42:50,897 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:42:50,897 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:42:50,899 middleware 29052 20492 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:42:50,901 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:42:50,929 middleware 29052 20492 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:42:53,548 middleware 29052 22588 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:42:53,548 decorators 29052 22588 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:42:53,628 middleware 29052 22588 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:42:53,964 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:42:53,965 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:42:53,969 middleware 29052 9852 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:42:53,972 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:42:54,009 middleware 29052 9852 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:43:07,728 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:43:07,728 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+WARNING 2025-06-30 13:43:07,740 middleware 29052 29044 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:43:07,851 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:43:15,464 middleware 29052 860 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:43:15,464 decorators 29052 860 Admin acceso: admin1 a index
+WARNING 2025-06-30 13:43:15,560 middleware 29052 860 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:43:15,610 middleware 29052 860 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:43:15,735 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:43:15,735 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:43:15,743 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:43:15,953 middleware 29052 25848 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:43:16,009 middleware 29052 25848 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:43:16,064 middleware 29052 24360 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 13:43:16,070 middleware 29052 24360 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 13:43:16,075 decorators 29052 24360 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 13:43:16,077 core_views 29052 24360 Usuario admin1 accedió al dashboard admin
+DEBUG 2025-06-30 13:43:53,458 middleware 29052 6012 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:43:53,458 decorators 29052 6012 Admin acceso: admin1 a index
+WARNING 2025-06-30 13:43:53,528 middleware 29052 29848 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:43:53,528 middleware 29052 6012 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:43:53,691 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:43:53,691 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:43:53,698 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:43:53,739 middleware 29052 30016 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:43:53,768 middleware 29052 30016 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:44:31,561 middleware 29052 8664 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:44:31,563 decorators 29052 8664 Admin acceso: admin1 a index
+WARNING 2025-06-30 13:44:31,609 middleware 29052 8664 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:44:31,625 middleware 29052 12764 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:44:31,772 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:44:31,773 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:44:31,780 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:44:31,785 middleware 29052 17360 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:44:31,812 middleware 29052 17360 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:44:41,695 middleware 29052 1652 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:44:41,697 decorators 29052 1652 Admin acceso: admin1 a index
+WARNING 2025-06-30 13:44:41,747 middleware 29052 1652 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:44:41,759 middleware 29052 18608 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:44:41,948 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:44:41,949 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:44:41,956 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:44:41,969 middleware 29052 26416 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:44:41,998 middleware 29052 26416 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:45:05,048 middleware 29052 26088 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:45:05,056 decorators 29052 26088 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:45:05,147 middleware 29052 27224 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:45:05,567 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:45:05,567 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:45:05,569 middleware 29052 27224 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:45:05,576 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:45:05,608 middleware 29052 27224 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:45:21,034 middleware 29052 25716 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:45:21,036 decorators 29052 25716 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:45:21,086 middleware 29052 25716 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:45:21,251 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:45:21,252 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:45:21,257 middleware 29052 25716 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:45:21,260 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:45:21,288 middleware 29052 25716 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:46:30,507 middleware 29052 31468 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:46:30,510 decorators 29052 31468 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:46:30,560 middleware 29052 31468 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:46:30,754 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:46:30,755 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:46:30,761 middleware 29052 31468 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:46:30,766 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:46:30,812 middleware 29052 31468 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:46:32,588 middleware 29052 17312 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:46:32,589 decorators 29052 17312 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:46:32,638 middleware 29052 17312 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:46:32,800 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:46:32,801 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:46:32,808 middleware 29052 17312 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:46:32,812 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:46:32,842 middleware 29052 17312 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:46:34,753 middleware 29052 7004 Usuario: admin1 - URL: nivel_index
+DEBUG 2025-06-30 13:46:34,755 decorators 29052 7004 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:46:34,815 middleware 29052 7004 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:46:34,956 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:46:34,956 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:46:34,973 middleware 29052 7004 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:46:34,978 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:46:35,009 middleware 29052 7004 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:49:07,163 middleware 29052 19244 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:49:07,164 decorators 29052 19244 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:49:07,259 middleware 29052 19244 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:49:07,334 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:49:07,335 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:49:07,338 middleware 29052 19244 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:49:07,342 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:49:07,352 middleware 29052 19244 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:50:08,652 middleware 29052 19516 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:50:08,652 decorators 29052 19516 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:50:08,741 middleware 29052 19516 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:50:08,878 middleware 29052 19516 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:50:08,919 middleware 29052 19516 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:50:08,939 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:50:08,939 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:50:08,948 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:50:29,326 middleware 29052 12372 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:50:29,328 decorators 29052 12372 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:50:29,389 middleware 29052 12372 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:50:29,642 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:50:29,642 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:50:29,660 middleware 29052 12372 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:50:29,662 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:50:29,703 middleware 29052 12372 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:50:30,914 middleware 29052 30776 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:50:30,916 decorators 29052 30776 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:50:30,966 middleware 29052 30776 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:50:31,119 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:50:31,119 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:50:31,119 middleware 29052 30776 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:50:31,119 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:50:31,164 middleware 29052 30776 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:50:35,643 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:50:35,643 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+WARNING 2025-06-30 13:50:35,667 middleware 29052 9052 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:50:35,716 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:51:25,118 middleware 29052 14540 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:51:25,118 decorators 29052 14540 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:51:25,211 middleware 29052 14540 Usuario: admin1 - URL: None
+WARNING 2025-06-30 13:51:25,229 middleware 29052 14540 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:51:25,733 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:51:25,734 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:51:25,743 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:51:25,761 middleware 29052 6460 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:51:25,796 middleware 29052 6460 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:51:37,370 middleware 29052 26768 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-06-30 13:51:37,370 decorators 29052 26768 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:51:37,455 middleware 29052 26768 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:51:37,562 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:51:37,564 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:51:37,568 middleware 29052 26768 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:51:37,569 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:51:37,600 middleware 29052 26768 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:51:40,404 middleware 29052 6532 Usuario: admin1 - URL: docente_index
+DEBUG 2025-06-30 13:51:40,404 decorators 29052 6532 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:51:40,498 middleware 29052 6532 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:51:40,547 middleware 29052 6532 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:51:40,578 middleware 29052 6532 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:51:40,606 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:51:40,606 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:51:40,610 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:51:43,389 middleware 29052 14588 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:51:43,391 decorators 29052 14588 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:51:43,475 middleware 29052 14588 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:51:43,520 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:51:43,520 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:51:43,532 middleware 29052 14588 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:51:43,538 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:51:43,569 middleware 29052 14588 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:51:51,291 middleware 29052 17076 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:51:51,294 decorators 29052 17076 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:51:51,352 middleware 29052 17076 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:51:51,355 decorators 29052 17076 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:51:51,444 middleware 29052 17076 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 13:51:51,500 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:51:51,501 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:51:51,504 middleware 29052 17076 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:51:51,534 middleware 29052 17076 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:51:51,565 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:51:59,738 middleware 29052 15432 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:51:59,739 middleware 29052 15432 Usuario no autenticado redirigido desde: manifest
+WARNING 2025-06-30 13:51:59,756 middleware 29052 14856 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:51:59,824 middleware 29052 15432 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-06-30 13:55:35,926 middleware 24392 9360 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:55:37,445 middleware 24392 26524 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:55:37,445 middleware 24392 26524 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:55:37,517 middleware 24392 26524 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:56:03,285 middleware 24392 26524 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:56:03,286 middleware 24392 26524 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:56:03,293 middleware 24392 26524 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:59:09,924 middleware 8880 26776 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 13:59:09,940 decorators 8880 26776 Admin acceso: admin1 a index
+DEBUG 2025-06-30 13:59:10,044 middleware 8880 26776 Usuario: admin1 - URL: None
+WARNING 2025-06-30 13:59:10,085 middleware 8880 26776 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 13:59:10,524 middleware 8880 32556 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:59:10,524 middleware 8880 32556 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:59:10,524 middleware 8880 32556 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:59:10,734 middleware 8880 16996 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 13:59:10,751 middleware 8880 32556 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:59:10,751 middleware 8880 32556 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:59:10,755 middleware 8880 32556 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:59:10,768 middleware 8880 16996 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-06-30 13:59:10,773 middleware 8880 32740 Usuario: admin1 - URL: manifest
+DEBUG 2025-06-30 13:59:10,790 middleware 8880 32556 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:59:10,792 middleware 8880 32556 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:59:10,797 middleware 8880 32740 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 13:59:10,797 middleware 8880 32556 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:59:10,800 middleware 8880 32740 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 13:59:10,803 decorators 8880 32740 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 13:59:10,803 core_views 8880 32740 Usuario admin1 accedió al dashboard admin
+DEBUG 2025-06-30 13:59:10,827 middleware 8880 32556 Usuario: Anónimo - URL: manifest
+INFO 2025-06-30 13:59:10,827 middleware 8880 32556 Usuario no autenticado redirigido desde: manifest
+DEBUG 2025-06-30 13:59:10,827 middleware 8880 32556 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 13:59:20,293 middleware 8880 32740 Usuario: admin1 - URL: cerrar_sesion
+INFO 2025-06-30 13:59:20,300 loguin_views 8880 32740 Logout exitoso para usuario: admin1
+DEBUG 2025-06-30 13:59:21,355 middleware 8880 32740 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 13:59:21,355 middleware 8880 32740 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 13:59:22,358 middleware 8880 32740 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 13:59:22,358 middleware 8880 32740 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 13:59:28,631 middleware 8880 32740 Usuario: Anónimo - URL: clase_index
+INFO 2025-06-30 13:59:28,631 middleware 8880 32740 Usuario no autenticado redirigido desde: clase_index
+DEBUG 2025-06-30 13:59:29,680 middleware 8880 32740 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 13:59:29,680 middleware 8880 32740 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 13:59:30,690 middleware 8880 32740 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 13:59:30,690 middleware 8880 32740 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 13:59:48,784 middleware 17136 24876 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 13:59:48,784 middleware 17136 24876 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 13:59:50,635 middleware 17136 24876 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 13:59:50,635 middleware 17136 24876 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 13:59:51,924 middleware 17136 24876 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 13:59:51,924 middleware 17136 24876 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 13:59:55,429 middleware 17136 24876 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 13:59:55,429 middleware 17136 24876 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 13:59:56,820 middleware 17136 24876 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 13:59:56,820 middleware 17136 24876 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 13:59:57,827 middleware 17136 24876 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 13:59:57,827 middleware 17136 24876 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:00:02,840 middleware 17136 24876 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:00:02,840 middleware 17136 24876 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:00:20,043 middleware 17136 24876 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:00:20,044 middleware 17136 24876 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:00:21,038 middleware 17136 24876 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:00:21,038 middleware 17136 24876 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:00:24,661 middleware 17136 24876 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:00:24,661 middleware 17136 24876 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:00:25,657 middleware 17136 24876 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:00:25,657 middleware 17136 24876 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:00:30,685 middleware 17136 24876 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:00:30,685 middleware 17136 24876 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:00:52,317 middleware 17136 24876 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:00:52,317 middleware 17136 24876 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:00:53,325 middleware 17136 24876 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:00:53,325 middleware 17136 24876 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:00:58,358 middleware 17136 24876 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:00:58,358 middleware 17136 24876 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:01:13,774 middleware 19928 21440 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:01:13,788 middleware 19928 21440 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:01:16,325 middleware 19928 21440 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:01:16,325 middleware 19928 21440 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:01:46,380 middleware 19928 21440 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:01:46,380 middleware 19928 21440 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:02:46,440 middleware 19928 21440 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:02:46,440 middleware 19928 21440 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:04:06,475 middleware 19928 21440 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:04:06,475 middleware 19928 21440 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:04:07,469 middleware 19928 21440 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:04:07,469 middleware 19928 21440 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:25:30,070 middleware 19928 13080 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:25:30,070 middleware 19928 13080 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:26:05,879 middleware 31200 26300 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:26:05,879 middleware 31200 26300 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:26:06,585 middleware 31200 26300 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:26:06,585 middleware 31200 26300 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:26:11,615 middleware 31200 26300 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:26:11,615 middleware 31200 26300 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:31:07,628 middleware 30076 11656 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:31:07,629 middleware 30076 11656 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:31:08,582 middleware 30076 11656 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:31:08,583 middleware 30076 11656 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:31:38,972 middleware 31332 15416 Usuario: Anónimo - URL: service_worker
+INFO 2025-06-30 14:31:38,976 middleware 31332 15416 Usuario no autenticado redirigido desde: service_worker
+DEBUG 2025-06-30 14:32:24,570 middleware 28932 23204 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-06-30 14:32:42,538 middleware 28932 23204 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-06-30 14:32:42,816 middleware 28932 21064 URL no encontrada: /favicon.ico
+DEBUG 2025-06-30 16:03:21,762 middleware 28932 21676 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-06-30 16:03:21,859 loguin_views 28932 21676 Intento de login fallido: usuario/email 'docente1' no encontrado
+DEBUG 2025-06-30 16:03:23,537 middleware 28932 21676 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-06-30 16:03:33,631 middleware 28932 21676 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-06-30 16:03:34,499 loguin_views 28932 21676 Login exitoso para usuario: admin1
+DEBUG 2025-06-30 16:03:34,555 middleware 28932 21676 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 16:03:34,556 middleware 28932 21676 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 16:03:34,558 decorators 28932 21676 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 16:03:34,559 core_views 28932 21676 Usuario admin1 accedió al dashboard admin
+DEBUG 2025-06-30 16:03:34,752 middleware 28932 21676 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 16:03:35,126 middleware 28932 21676 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 16:03:35,219 middleware 28932 21676 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 16:03:36,783 middleware 28932 21676 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 16:03:40,686 middleware 28932 21676 Usuario: admin1 - URL: docente_index
+DEBUG 2025-06-30 16:03:40,686 decorators 28932 21676 Admin acceso: admin1 a index
+DEBUG 2025-06-30 16:03:42,487 middleware 28932 21676 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 16:03:53,465 middleware 28932 21676 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 16:03:53,469 decorators 28932 21676 Admin acceso: admin1 a index
+DEBUG 2025-06-30 16:03:55,201 middleware 28932 21676 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 16:03:56,413 middleware 28932 21676 Usuario: admin1 - URL: matricula_index
+DEBUG 2025-06-30 16:03:56,415 decorators 28932 21676 Admin acceso: admin1 a index
+DEBUG 2025-06-30 16:03:58,164 middleware 28932 21676 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 16:03:58,234 middleware 28932 21676 Usuario: admin1 - URL: matricula_detalle
+DEBUG 2025-06-30 16:03:58,237 decorators 28932 21676 Admin acceso: admin1 a detalle
+DEBUG 2025-06-30 16:03:58,319 middleware 28932 21676 Usuario: admin1 - URL: matricula_listado
+DEBUG 2025-06-30 16:03:58,321 decorators 28932 21676 Admin acceso: admin1 a vista_tabla_matriculados
+DEBUG 2025-06-30 16:03:59,916 middleware 28932 21676 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 16:04:32,330 middleware 28932 21676 Usuario: admin1 - URL: importar_matricula_excel
+DEBUG 2025-06-30 16:04:32,330 decorators 28932 21676 Admin acceso: admin1 a importar_estudiantes_excel
+DEBUG 2025-06-30 16:04:57,367 middleware 28932 1392 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 16:05:11,805 middleware 28932 1392 Usuario: admin1 - URL: importar_matricula_excel
+DEBUG 2025-06-30 16:05:11,811 decorators 28932 1392 Admin acceso: admin1 a importar_estudiantes_excel
+DEBUG 2025-06-30 16:05:23,225 middleware 28932 1392 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 16:05:24,931 middleware 28932 1392 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 16:05:26,013 middleware 28932 1392 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 16:05:27,688 middleware 28932 1392 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 16:05:28,909 middleware 28932 1392 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 16:18:36,193 middleware 20404 2532 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 16:18:40,584 middleware 20404 2532 Usuario: admin1 - URL: importar_matricula_excel
+DEBUG 2025-06-30 16:18:40,586 decorators 20404 2532 Admin acceso: admin1 a importar_estudiantes_excel
+DEBUG 2025-06-30 16:20:18,703 middleware 20404 2532 Usuario: admin1 - URL: importar_matricula_excel
+DEBUG 2025-06-30 16:20:18,704 decorators 20404 2532 Admin acceso: admin1 a importar_estudiantes_excel
+DEBUG 2025-06-30 16:21:27,629 middleware 20404 2532 Usuario: admin1 - URL: service_worker
+WARNING 2025-06-30 16:21:29,899 middleware 20404 2532 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 16:21:59,420 middleware 20404 23604 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 16:22:02,995 middleware 20404 23604 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 16:22:09,450 middleware 20404 23604 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 16:22:11,638 middleware 20404 23604 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 16:22:13,164 middleware 20404 23604 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 16:22:19,691 middleware 20404 23604 Usuario: admin1 - URL: importar_matricula_excel
+DEBUG 2025-06-30 16:22:19,693 decorators 20404 23604 Admin acceso: admin1 a importar_estudiantes_excel
+DEBUG 2025-06-30 16:23:06,065 middleware 20404 23604 Usuario: admin1 - URL: service_worker
+WARNING 2025-06-30 16:26:21,854 middleware 20404 23604 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 16:28:45,595 middleware 20404 24420 Usuario: admin1 - URL: service_worker

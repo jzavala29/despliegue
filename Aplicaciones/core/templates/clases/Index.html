@@ -82,7 +82,7 @@
         <div class="card-body">
             <div class="table-responsive">
                 
-                <table class="table table-striped" id="tbl-admin" width="100%" cellspacing="0">
+                <table class="table table-striped" id="tbl-clases-admin" width="100%" cellspacing="0">
                     <thead>
                         <tr>
                             <th style="width: 1%;">#</th>
@@ -227,7 +227,7 @@
 
                         {% empty %}
                         <tr>
-                            <td colspan="4">No hay Clases registradas.</td>
+                            <td colspan="6">No hay Clases registradas.</td>
                         </tr>
                         {% endfor %}
                     </tbody>
@@ -238,8 +238,34 @@
     </div>
 </div>
 
-
-{% endblock %}
 {% block js %}
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                recargarTablaClases();
+            })
+
+
+            function recargarTablaClases() {
+                    if ($.fn.DataTable.isDataTable('#tbl-clases-admin')) {
+                    $('#tbl-clases-admin').DataTable().clear().destroy();
+                    }
+                    $('#tbl-clases-admin').DataTable({
+                        language: {
+                            search: "Buscar:",
+                            lengthMenu: "Mostrar _MENU_ registros",
+                            info: "Mostrando del _START_ al _END_ de _TOTAL_ registros",
+                            paginate: {
+                                first: "Primero",
+                                last: "Último",
+                                next: "Siguiente",
+                                previous: "Anterior"
+                            }
+                        }
+                    });
+                }
+        </script>
+
+{% endblock %} 
+
 
 {% endblock %}

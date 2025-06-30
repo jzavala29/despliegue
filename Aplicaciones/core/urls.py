@@ -33,6 +33,8 @@ from .views.master_estudiante import estudiante_modulo_views
 from .views.reportehistorial import historial_intentos_views
 #REPORTE ADMIN
 from .views.reportehistorial import reportes_docente_para_admin_views
+#PWA
+from .views.pwa_views import manifest_json, service_worker
 
 
 
@@ -208,7 +210,11 @@ urlpatterns = [
     ######################################## REPORTE HISTORIAL DE INTENTOS ####################################
     path('reporte-intento/<int:matricula_id>/<int:nivel_id>/', historial_intentos_views.generar_reporte_intento_individual_pdf, name='reporte_intento_individual'),
     path('reporte-intento/admin/<int:matricula_id>/<int:nivel_id>/', historial_intentos_views.generar_reporte_intento_individual_admin_pdf, name='reporte_intento_individual_admin'),
+    
+    #PWA
+    
 
-
+    path('manifest.json', manifest_json, name='manifest'),
+    path('sw.js', service_worker, name='service_worker'),
 
 ]

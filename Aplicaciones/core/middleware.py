@@ -19,6 +19,9 @@ class LoginAndNoCacheMiddleware:
             'admin:logout',       # Admin logout de Django
             'admin:index',        # Admin index de Django
             'error_404',          # Página de error 404
+            'service_worker',
+            'manifest',
+            
         ]
         
         # Mapeo de URLs protegidas y sus roles requeridos

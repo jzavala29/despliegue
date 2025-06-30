@@ -16,8 +16,8 @@ class Command(BaseCommand):
         user = User.objects.create_user(
             username=username,
             password='admin1234',
-            first_name='Edison',
-            last_name='Aimacaña',
+            first_name='Jeremy',
+            last_name='Zabala',
             email='admin@admin.com'
         )
 
