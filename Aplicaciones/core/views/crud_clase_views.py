@@ -46,8 +46,7 @@ def index(request):
         elif 'eliminar_clase' in request.POST:
             clase_id = request.POST.get('cla_id')
             clase = get_object_or_404(Clases, pk=clase_id)
-            clase.cla_estado = False
-            clase.save()
+            clase.delete()
             messages.success(request, 'Clase eliminada correctamente.')
             return redirect('clase_index')
 
