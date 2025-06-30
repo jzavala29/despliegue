@@ -431,3 +431,147 @@ DEBUG 2025-06-30 18:07:59,030 middleware 4844 23784 Usuario: docente1 - URL: tab
 DEBUG 2025-06-30 18:07:59,032 decorators 4844 23784 Docente acceso: docente1 a vista_tabla_matriculados_docente
 DEBUG 2025-06-30 18:07:59,093 middleware 4844 29932 Usuario: docente1 - URL: tabla_matriculados_docente
 DEBUG 2025-06-30 18:07:59,100 decorators 4844 29932 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-06-30 18:24:54,349 middleware 23936 21444 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-06-30 18:24:54,351 decorators 23936 21444 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-06-30 18:24:54,424 middleware 23936 21444 URL no encontrada: /docente/matriculados/2/None
+DEBUG 2025-06-30 18:24:54,494 middleware 23936 21444 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-06-30 18:24:54,496 decorators 23936 21444 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-06-30 18:24:54,537 middleware 23936 21444 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-06-30 18:24:54,539 decorators 23936 21444 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-06-30 18:24:56,061 middleware 23936 21444 Usuario: docente1 - URL: service_worker
+DEBUG 2025-06-30 18:25:18,756 middleware 23936 21444 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-06-30 18:25:18,757 decorators 23936 21444 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-06-30 18:25:18,798 middleware 23936 21444 URL no encontrada: /docente/matriculados/2/None
+DEBUG 2025-06-30 18:25:18,866 middleware 23936 21444 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-06-30 18:25:18,869 decorators 23936 21444 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-06-30 18:25:18,921 middleware 23936 9248 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-06-30 18:25:18,923 decorators 23936 9248 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-06-30 18:25:20,477 middleware 23936 9248 Usuario: docente1 - URL: service_worker
+DEBUG 2025-06-30 18:25:38,649 middleware 23936 9248 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-06-30 18:25:38,652 decorators 23936 9248 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-06-30 18:25:38,705 middleware 23936 9248 URL no encontrada: /docente/matriculados/2/None
+DEBUG 2025-06-30 18:25:38,836 middleware 23936 9248 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-06-30 18:25:38,840 decorators 23936 9248 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-06-30 18:25:38,892 middleware 23936 21444 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-06-30 18:25:38,893 decorators 23936 21444 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-06-30 18:25:40,459 middleware 23936 21444 Usuario: docente1 - URL: service_worker
+DEBUG 2025-06-30 18:29:21,238 middleware 23936 21444 Usuario: docente1 - URL: clase_asignada
+DEBUG 2025-06-30 18:29:21,241 decorators 23936 21444 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-06-30 18:29:21,325 middleware 23936 21444 URL no encontrada: /docente/clase/None
+DEBUG 2025-06-30 18:29:22,923 middleware 23936 21444 Usuario: docente1 - URL: service_worker
+DEBUG 2025-06-30 18:29:23,773 middleware 23936 21444 Usuario: docente1 - URL: docente_ver_niveles_modulo
+DEBUG 2025-06-30 18:29:23,775 decorators 23936 21444 Docente acceso: docente1 a docente_ver_niveles_modulo
+WARNING 2025-06-30 18:29:23,847 middleware 23936 21444 URL no encontrada: /docente/modulo/1/niveles/None
+DEBUG 2025-06-30 18:29:25,459 middleware 23936 21444 Usuario: docente1 - URL: service_worker
+DEBUG 2025-06-30 18:29:25,950 middleware 23936 21444 Usuario: docente1 - URL: clase_asignada
+DEBUG 2025-06-30 18:29:25,953 decorators 23936 21444 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-06-30 18:29:25,997 middleware 23936 21444 URL no encontrada: /docente/clase/None
+DEBUG 2025-06-30 18:29:27,124 middleware 23936 21444 Usuario: docente1 - URL: ver_notas_estudiantes
+DEBUG 2025-06-30 18:29:27,125 decorators 23936 21444 Docente acceso: docente1 a ver_notas_estudiantes
+WARNING 2025-06-30 18:29:27,312 middleware 23936 21444 URL no encontrada: /docente/clase/2/notas/None
+DEBUG 2025-06-30 18:29:27,605 middleware 23936 21444 Usuario: docente1 - URL: service_worker
+DEBUG 2025-06-30 18:29:29,005 middleware 23936 21444 Usuario: docente1 - URL: service_worker
+DEBUG 2025-06-30 18:32:03,592 middleware 13496 21372 Usuario: docente1 - URL: clase_asignada
+DEBUG 2025-06-30 18:32:03,594 decorators 13496 21372 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-06-30 18:32:03,667 middleware 13496 21372 URL no encontrada: /docente/clase/None
+DEBUG 2025-06-30 18:32:04,815 middleware 13496 21372 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-06-30 18:32:04,817 decorators 13496 21372 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-06-30 18:32:04,873 middleware 13496 21372 URL no encontrada: /docente/matriculados/2/None
+DEBUG 2025-06-30 18:32:04,900 middleware 13496 28160 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-06-30 18:32:04,902 decorators 13496 28160 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-06-30 18:32:04,946 middleware 13496 21372 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-06-30 18:32:04,948 decorators 13496 21372 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-06-30 18:32:05,287 middleware 13496 21372 Usuario: docente1 - URL: service_worker
+DEBUG 2025-06-30 18:32:06,486 middleware 13496 21372 Usuario: docente1 - URL: service_worker
+DEBUG 2025-06-30 18:32:11,699 middleware 13496 21372 Usuario: docente1 - URL: importar_estudiantes_excel_docente
+DEBUG 2025-06-30 18:32:11,703 decorators 13496 21372 Docente acceso: docente1 a importar_estudiantes_excel_docente
+DEBUG 2025-06-30 18:32:11,712 middleware 13496 28160 Usuario: docente1 - URL: importar_estudiantes_excel_docente
+DEBUG 2025-06-30 18:32:11,716 decorators 13496 28160 Docente acceso: docente1 a importar_estudiantes_excel_docente
+DEBUG 2025-06-30 18:32:11,984 middleware 13496 28160 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-06-30 18:32:11,987 decorators 13496 28160 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-06-30 18:32:12,089 middleware 13496 21372 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-06-30 18:32:12,092 decorators 13496 21372 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-06-30 18:32:17,857 middleware 13496 21372 Usuario: docente1 - URL: cerrar_sesion
+INFO 2025-06-30 18:32:17,869 loguin_views 13496 21372 Logout exitoso para usuario: docente1
+DEBUG 2025-06-30 18:32:17,884 middleware 13496 21372 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 18:32:19,471 middleware 13496 21372 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-06-30 18:32:56,920 middleware 9788 24224 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-06-30 18:32:57,558 loguin_views 9788 24224 Login exitoso para usuario: admin1
+DEBUG 2025-06-30 18:32:57,656 middleware 9788 24224 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 18:32:57,657 middleware 9788 24224 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 18:32:57,658 decorators 9788 24224 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 18:32:57,659 core_views 9788 24224 Usuario admin1 accedió al dashboard admin
+WARNING 2025-06-30 18:32:57,723 middleware 9788 24224 URL no encontrada: /core/admin/None
+DEBUG 2025-06-30 18:32:57,785 middleware 9788 24224 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 18:32:57,814 middleware 9788 24224 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 18:32:59,420 middleware 9788 24224 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 18:33:02,373 middleware 9788 24224 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 18:33:02,374 decorators 9788 24224 Admin acceso: admin1 a index
+WARNING 2025-06-30 18:33:02,453 middleware 9788 24224 URL no encontrada: /clase/None
+DEBUG 2025-06-30 18:33:04,087 middleware 9788 24224 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 18:33:06,127 middleware 9788 24224 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 18:33:06,130 decorators 9788 24224 Admin acceso: admin1 a index
+DEBUG 2025-06-30 18:33:06,158 middleware 9788 24224 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 18:33:06,158 decorators 9788 24224 Admin acceso: admin1 a index
+WARNING 2025-06-30 18:33:06,227 middleware 9788 24224 URL no encontrada: /clase/None
+DEBUG 2025-06-30 18:33:07,918 middleware 9788 24224 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 18:33:14,406 middleware 9788 24224 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 18:33:14,409 decorators 9788 24224 Admin acceso: admin1 a index
+DEBUG 2025-06-30 18:33:14,466 middleware 9788 24224 Usuario: admin1 - URL: clase_index
+DEBUG 2025-06-30 18:33:14,469 decorators 9788 24224 Admin acceso: admin1 a index
+WARNING 2025-06-30 18:33:14,581 middleware 9788 24224 URL no encontrada: /clase/None
+DEBUG 2025-06-30 18:33:16,271 middleware 9788 24224 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 18:33:19,038 middleware 9788 24224 Usuario: admin1 - URL: matricula_index
+DEBUG 2025-06-30 18:33:19,041 decorators 9788 24224 Admin acceso: admin1 a index
+WARNING 2025-06-30 18:33:19,104 middleware 9788 24224 URL no encontrada: /matricula/None
+DEBUG 2025-06-30 18:33:20,558 middleware 9788 24224 Usuario: admin1 - URL: matricula_detalle
+DEBUG 2025-06-30 18:33:20,560 decorators 9788 24224 Admin acceso: admin1 a detalle
+WARNING 2025-06-30 18:33:20,627 middleware 9788 24224 URL no encontrada: /matricula/detalle/None
+DEBUG 2025-06-30 18:33:20,660 middleware 9788 24224 Usuario: admin1 - URL: matricula_listado
+DEBUG 2025-06-30 18:33:20,662 decorators 9788 24224 Admin acceso: admin1 a vista_tabla_matriculados
+DEBUG 2025-06-30 18:33:20,703 middleware 9788 24224 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 18:33:22,225 middleware 9788 24224 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 18:33:26,587 middleware 9788 24224 Usuario: admin1 - URL: importar_matricula_excel
+DEBUG 2025-06-30 18:33:26,590 decorators 9788 24224 Admin acceso: admin1 a importar_estudiantes_excel
+DEBUG 2025-06-30 18:33:26,961 middleware 9788 24224 Usuario: admin1 - URL: matricula_listado
+DEBUG 2025-06-30 18:33:26,965 decorators 9788 24224 Admin acceso: admin1 a vista_tabla_matriculados
+DEBUG 2025-06-30 18:33:41,732 middleware 9788 24224 Usuario: admin1 - URL: matricula_index
+DEBUG 2025-06-30 18:33:41,733 decorators 9788 24224 Admin acceso: admin1 a index
+WARNING 2025-06-30 18:33:41,788 middleware 9788 24224 URL no encontrada: /matricula/None
+DEBUG 2025-06-30 18:33:43,456 middleware 9788 24224 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 18:33:55,809 middleware 9788 24224 Usuario: admin1 - URL: matricula_detalle
+DEBUG 2025-06-30 18:33:55,812 decorators 9788 24224 Admin acceso: admin1 a detalle
+WARNING 2025-06-30 18:33:55,877 middleware 9788 24224 URL no encontrada: /matricula/detalle/None
+DEBUG 2025-06-30 18:33:55,906 middleware 9788 24224 Usuario: admin1 - URL: matricula_listado
+DEBUG 2025-06-30 18:33:55,908 decorators 9788 24224 Admin acceso: admin1 a vista_tabla_matriculados
+DEBUG 2025-06-30 18:33:57,480 middleware 9788 24224 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 18:33:59,694 middleware 9788 24224 Usuario: admin1 - URL: eliminar_matricula
+DEBUG 2025-06-30 18:33:59,696 decorators 9788 24224 Admin acceso: admin1 a eliminar_matricula
+DEBUG 2025-06-30 18:33:59,738 middleware 9788 24224 Usuario: admin1 - URL: matricula_listado
+DEBUG 2025-06-30 18:33:59,740 decorators 9788 24224 Admin acceso: admin1 a vista_tabla_matriculados
+DEBUG 2025-06-30 18:34:04,199 middleware 9788 24224 Usuario: admin1 - URL: matricula_index
+DEBUG 2025-06-30 18:34:04,201 decorators 9788 24224 Admin acceso: admin1 a index
+WARNING 2025-06-30 18:34:04,295 middleware 9788 24224 URL no encontrada: /matricula/None
+DEBUG 2025-06-30 18:34:05,921 middleware 9788 24224 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 18:34:09,195 middleware 9788 24224 Usuario: admin1 - URL: matricula_detalle
+DEBUG 2025-06-30 18:34:09,197 decorators 9788 24224 Admin acceso: admin1 a detalle
+WARNING 2025-06-30 18:34:09,282 middleware 9788 24224 URL no encontrada: /matricula/detalle/None
+DEBUG 2025-06-30 18:34:09,312 middleware 9788 24224 Usuario: admin1 - URL: matricula_listado
+DEBUG 2025-06-30 18:34:09,315 decorators 9788 24224 Admin acceso: admin1 a vista_tabla_matriculados
+DEBUG 2025-06-30 18:34:10,870 middleware 9788 24224 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 18:34:15,571 middleware 9788 24224 Usuario: admin1 - URL: importar_matricula_excel
+DEBUG 2025-06-30 18:34:15,573 decorators 9788 24224 Admin acceso: admin1 a importar_estudiantes_excel
+DEBUG 2025-06-30 18:34:15,833 middleware 9788 24224 Usuario: admin1 - URL: matricula_listado
+DEBUG 2025-06-30 18:34:15,835 decorators 9788 24224 Admin acceso: admin1 a vista_tabla_matriculados
+DEBUG 2025-06-30 18:34:21,450 middleware 9788 24224 Usuario: admin1 - URL: matricula_index
+DEBUG 2025-06-30 18:34:21,452 decorators 9788 24224 Admin acceso: admin1 a index
+WARNING 2025-06-30 18:34:21,579 middleware 9788 24224 URL no encontrada: /matricula/None
+DEBUG 2025-06-30 18:34:23,221 middleware 9788 24224 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 18:35:06,057 middleware 9788 19260 Usuario: admin1 - URL: administrador_index
+DEBUG 2025-06-30 18:35:06,063 decorators 9788 19260 Admin acceso: admin1 a index
+WARNING 2025-06-30 18:35:06,137 middleware 9788 19260 URL no encontrada: /administrador/None
+DEBUG 2025-06-30 18:35:07,720 middleware 9788 19260 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 18:35:09,651 middleware 9788 19260 Usuario: admin1 - URL: docente_index
+DEBUG 2025-06-30 18:35:09,653 decorators 9788 19260 Admin acceso: admin1 a index
+WARNING 2025-06-30 18:35:09,726 middleware 9788 19260 URL no encontrada: /docente/None
+DEBUG 2025-06-30 18:35:11,440 middleware 9788 19260 Usuario: admin1 - URL: service_worker

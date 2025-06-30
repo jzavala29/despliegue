@@ -221,10 +221,10 @@ def importar_estudiantes_excel(request):
         
         # Recorrer las filas del DataFrame
         for index, row in df.iterrows():
-            nombre = str(row.get('nombre', '')).strip().upper()
-            apellido = str(row.get('apellido', '')).strip().upper()
-            segundo_nombre = str(row.get('segundo_nombre', '')).strip().upper()
-            segundo_apellido = str(row.get('segundo_apellido', '')).strip().upper()
+            nombre = str(row.get('nombre', '')).strip().title()
+            apellido = str(row.get('apellido', '')).strip().title()
+            segundo_nombre = str(row.get('segundo_nombre', '')).strip().title()
+            segundo_apellido = str(row.get('segundo_apellido', '')).strip().title()
             cedula = str(row.get('cedula', '')).strip().replace('.', '').replace(',', '')
             telefono = str(row.get('telefono', '')).strip().replace('.', '').replace(',', '')
             email = row.get('email', f"{cedula}@example.com").strip()
