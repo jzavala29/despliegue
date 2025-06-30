@@ -40,7 +40,6 @@ def index(request):
         elif 'eliminar_nivel' in request.POST:
             nivel_id = request.POST.get('niv_id')
             nivel = get_object_or_404(Niveles, pk=nivel_id)
-
             if not tiene_dependencias_nivel(nivel):
                 nivel.niv_estado = False
                 nivel.save()

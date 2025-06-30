@@ -10,6 +10,7 @@
     <meta name="author" content="">
 
     <title>Sistema Matemáticas</title>
+    <link href="{% static 'vendor/fontawesome-free/css/all.min.css'%}" rel="stylesheet" type="text/css" />
     <link rel="stylesheet" href="{% static 'css/Loguin/loguin-estilo.css' %}">
     
     <!-- Agregar estilos para los mensajes -->
@@ -83,18 +84,21 @@
                     value="{{ request.POST.identificador|default:'' }}" required>
             </div>
             
-            <div class="form-group">
+            <div class="form-group position-relative">
                 <input type="password" class="form-control form-control-user" name="password"
-                       id="password" placeholder="Contraseña" required>
+                    id="password" placeholder="Contraseña" required>
+                <span toggle="#password" class="fa fa-fw fa-eye toggle-password"
+                    style="position: absolute; top: 50%; right: 15px; transform: translateY(-50%);
+                            cursor: pointer; color: #6c757d;"></span>
             </div>
             
-            <div class="checkbox-container">
+            {% comment %} <div class="checkbox-container">
                 <label class="custom-checkbox">
                     <input type="checkbox" id="customCheck">
                     <span class="checkmark"></span>
                 </label>
                 <label class="checkbox-label" for="customCheck">Recordar sesión</label>
-            </div>
+            </div> {% endcomment %}
             
             <button type="submit" class="btn-login">
                 Iniciar sesión
@@ -114,6 +118,19 @@
                         alert.style.display = 'none';
                     }, 500);
                 }, 5000); // 5 segundos
+            });
+        });
+
+        //ver la contraseña
+        document.addEventListener("DOMContentLoaded", function () {
+        const toggle = document.querySelector('.toggle-password');
+        const passwordInput = document.querySelector('#password');
+
+            toggle.addEventListener('click', function () {
+                const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+                passwordInput.setAttribute('type', type);
+                this.classList.toggle('fa-eye');
+                this.classList.toggle('fa-eye-slash');
             });
         });
 
@@ -209,6 +226,6 @@
             addButtonEffects();
             addValidationEffects();
         });
-    </script>
+</script>
 </body>
 </html>
