@@ -201,7 +201,9 @@ def importar_estudiantes_excel(request):
                             per_segundo_apellido=segundo_apellido,
                             per_cedula=cedula,
                             per_telefono=telefono,
-                            per_fecha_nacimiento=None
+                            per_fecha_nacimiento=None,
+                            user_creator=request.user, # Registra el Usuario que crea a los docentes
+                            user_updater=request.user
                         )
                         
                         # Crear estudiante
@@ -347,7 +349,9 @@ def importar(request):
                             per_segundo_apellido=segundo_apellido,
                             per_cedula=cedula,
                             per_telefono=telefono,
-                            per_fecha_nacimiento=fecha_nac
+                            per_fecha_nacimiento=fecha_nac,
+                            user_creator=request.user, # Registra el Usuario que crea a los docentes
+                            user_updater=request.user
                         )
 
                     # Verificar si existe estudiante asociado
@@ -385,7 +389,9 @@ def importar(request):
                     per_segundo_apellido=segundo_apellido,
                     per_cedula=cedula,
                     per_telefono=telefono,
-                    per_fecha_nacimiento=fecha_nac
+                    per_fecha_nacimiento=fecha_nac,
+                    user_creator=request.user, # Registra el Usuario que crea a los docentes
+                    user_updater=request.user
                 )
 
                 estudiante = Estudiantes.objects.create(

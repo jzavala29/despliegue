@@ -59,6 +59,8 @@ urlpatterns = [
     #######################################CRUD ADMINISTRADOR################################
     # Vista Inicial del Administrador
     path('administrador/', crud_administrador_views.index, name='administrador_index'),
+    # Metodo para Exportar Administradores
+    path('administrador/exportar/', crud_administrador_views.exportar_administradores, name='exportar_administradores'),
     # Vista para Crear un Administrador
     path('administrador/create', crud_administrador_views.create_administrador, name='administrador_create'),
     # Metodo para Crear un Nuevo Administrador
@@ -75,10 +77,10 @@ urlpatterns = [
     path('docente/', crud_docente_views.index, name='docente_index'),
     # Metodo para Descargar Plantilla de Docente
     path('docente/plantilla/', crud_docente_views.descargar_plantilla_docentes, name='descargar_plantilla_docentes'),
-    # Metodo para Importar Docentes Masivamente
-    path('docente/importar/', crud_docente_views.importar_docentes_excel, name='importar_docentes_excel'),
     # Metodo para Exportar Docentes
     path('docente/exportar/', crud_docente_views.exportar_docentes, name='exportar_docentes'),
+    # Metodo para Importar Docentes Masivamente
+    path('docente/importar/', crud_docente_views.importar_docentes_excel, name='importar_docentes_excel'),
     # Vista para Crear un Docente
     path('docente/create', crud_docente_views.create_docente, name='docente_create'),
     # Metodo para Crear un Nuevo Docente

@@ -48,7 +48,9 @@ def nuevo_estudiante(request):
                     per_segundo_apellido=request.POST.get('per_segundo_apellido', '').title(),
                     per_fecha_nacimiento=request.POST.get('per_fecha_nacimiento'),
                     per_cedula=request.POST.get('cedula'),
-                    per_telefono=request.POST.get('per_telefono', '')
+                    per_telefono=request.POST.get('per_telefono', ''),
+                    user_creator=request.user, # Registra el Usuario que crea a los docentes
+                    user_updater=request.user
                 )
                 # Campos de Estudiantes
                 estudiante = Estudiantes.objects.create( # Crear registro de tabla Estudiantes
@@ -136,6 +138,7 @@ def actualizar_estudiante(request):
             persona.per_fecha_nacimiento = formPersona.cleaned_data['per_fecha_nacimiento']
             persona.per_cedula = cedula
             persona.per_telefono = formPersona.cleaned_data['per_telefono']
+            persona.user_updater = request.user # Actualliza el dato de User que hizo el cambio
             persona.save()    
             # Obtener los datos para tabla Estudiantes
             if 'fotografia' in request.FILES:
@@ -157,8 +160,10 @@ def actualizar_estudiante(request):
 @admin_required
 def eliminar_estudiante(request, id_estud):
     estudiante = get_object_or_404(Estudiantes, pk=id_estud)  # Obtener el estudiante por su ID
+    persona = estudiante.fk_id_persona # Obtener la persona asociada al estudiante
+    usuario = persona.fk_id_usuario # Obtener el usuario asociado a la persona
     try:
-        estudiante.delete()  # Eliminar usuario
+        usuario.delete()  # Eliminar usuario
     except Exception as e:
         messages.error(request, f'Error al eliminar: {str(e)}')
     

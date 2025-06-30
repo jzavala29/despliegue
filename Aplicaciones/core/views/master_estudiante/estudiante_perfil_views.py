@@ -70,6 +70,7 @@ def actualizar_perfil_estudiante(request):
             persona.per_fecha_nacimiento = formPersona.cleaned_data['per_fecha_nacimiento']
             persona.per_cedula = cedula
             persona.per_telefono = formPersona.cleaned_data['per_telefono']
+            persona.user_updater = request.user # Actualliza el dato de User que hizo el cambio
             persona.save()    
             # Obtener los datos para tabla Estudiantes
             if 'fotografia' in request.FILES:

@@ -7,6 +7,9 @@ class Personas(models.Model):
     per_id = models.AutoField(primary_key=True)
     # Clave foranea User
     fk_id_usuario = models.ForeignKey(User,verbose_name='Usuario',on_delete=models.CASCADE)
+    # Campos de auditoría
+    user_creator = models.ForeignKey(User, related_name='usuario_creators', on_delete=models.SET_NULL, null=True, blank=True)
+    user_updater = models.ForeignKey(User, related_name='usuarios_updaters', on_delete=models.SET_NULL, null=True, blank=True)
     per_segundo_nombre = models.CharField(max_length=50,default="Null",null=False,verbose_name="Segundo nombre:")
     per_segundo_apellido = models.CharField(max_length=50,default="Null",null=False,verbose_name="Segundo apellido:")
     per_fecha_nacimiento = models.DateField(
