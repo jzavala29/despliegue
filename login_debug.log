@@ -4321,3 +4321,12 @@ DEBUG 2025-06-30 10:12:28,726 middleware 20944 2492 Usuario: admin1 - URL: None
 DEBUG 2025-06-30 10:13:09,078 middleware 31516 23424 Usuario: admin1 - URL: cerrar_sesion
 INFO 2025-06-30 10:13:09,090 loguin_views 31516 23424 Logout exitoso para usuario: admin1
 DEBUG 2025-06-30 10:13:09,104 middleware 31516 23424 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 10:21:24,903 middleware 31604 11956 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 10:23:42,240 middleware 31604 11956 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-06-30 10:24:17,402 middleware 31604 11956 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 10:24:20,461 middleware 31604 11956 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-06-30 10:24:20,495 middleware 31604 11956 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 10:24:36,501 middleware 31604 11956 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-06-30 10:24:36,548 middleware 31604 11956 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-06-30 10:26:03,074 middleware 31604 11956 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-06-30 10:26:03,109 middleware 31604 11956 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
