@@ -159,7 +159,7 @@ LOGOUT_REDIRECT_URL = '/loguin/'
 if DEBUG:
     # ===== CONFIGURACIÓN DE DESARROLLO =====
     print("🟢 Ejecutando en modo DESARROLLO")
-    ALLOWED_HOSTS = ['127.0.0.1', 'localhost', '0.0.0.0', '::1']
+    ALLOWED_HOSTS = ['159.69.216.217', 'localhost', '127.0.0.1']
     
     # Seguridad relajada para desarrollo local
     SESSION_COOKIE_SECURE = False
@@ -229,7 +229,7 @@ else:
     # ===== CONFIGURACIÓN DE PRODUCCIÓN =====
     print("🔴 Ejecutando en modo PRODUCCIÓN")
     
-    ALLOWED_HOSTS = ['159.69.216.217', 'localhost', '127.0.0.1']
+    ALLOWED_HOSTS = ['mathe-kids.com','www.mathe-kids.com','159.69.216.217', 'localhost', '127.0.0.1']
     
     # Base de datos PostgreSQL para VPS (si no hay DATABASE_URL)
     if 'DATABASE_URL' not in os.environ:
