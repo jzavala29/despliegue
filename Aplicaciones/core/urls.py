@@ -29,6 +29,7 @@ from .views.master_docente import reportes_docente
 from .views.master_estudiante import estudiante_perfil_views
 from .views.master_estudiante import core_estudiante_views
 from .views.master_estudiante import estudiante_modulo_views
+from .views.master_estudiante import reporte_estudiantes_views
 #REPORTE-HISTORIAL
 from .views.reportehistorial import historial_intentos_views
 #REPORTE ADMIN
@@ -197,6 +198,9 @@ urlpatterns = [
     path('estudiante/perfil/actualizar/',estudiante_perfil_views.actualizar_perfil_estudiante, name='actualizar_perfil_estudiante'),
     path('estudiante/modulo/', estudiante_modulo_views.estudiante_modulo, name='estudiante_modulo'),
     path('modulo/<int:modulo_id>/niveles/', estudiante_modulo_views.ver_niveles_modulo, name='ver_niveles_modulo'),
+    path('reporte-estudiante/index/',reporte_estudiantes_views.reporte_estudiante_index, name='reporte_estudiante_index'),
+    path('reporte-estudiante/pdf/<int:matricula_id>/<int:nivel_id>/', reporte_estudiantes_views.reporte_pdf_nivel, name='reporte_pdf_nivel'),
+
     
     
     ########################################Juego del Modulo  ##################################

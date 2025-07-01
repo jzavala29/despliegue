@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reporte de Intentos - {{ nivel.niv_nombre }}</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 30px;
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 24px;
+            color: #2c3e50;
+        }
+
+        .info p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        thead {
+            background-color: #f2f2f2;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: center;
+        }
+
+        .promedio {
+            font-size: 16px;
+            font-weight: bold;
+            text-align: right;
+            margin-top: 20px;
+            color: #27ae60;
+        }
+
+        .no-intentos {
+            text-align: center;
+            font-size: 15px;
+            color: #c0392b;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Reporte de Intentos</h1>
+        <p><strong>Nivel:</strong> {{ nivel.niv_nombre }}</p>
+    </header>
+
+    <div class="info">
+        <p><strong>Estudiante:</strong> {{ estudiante.fk_id_persona.fk_id_usuario.first_name }} {{ estudiante.fk_id_persona.per_segundo_nombre }} {{ estudiante.fk_id_persona.fk_id_usuario.last_name }} {{ estudiante.fk_id_persona.per_segundo_apellido }}</p>
+        <p><strong>Clase:</strong> {{ matricula.fk_clase.cla_nombre }}</p>
+        <p><strong>Módulo:</strong> {{ nivel.fk_modulo.mod_nombre }}</p>
+        <p><strong>Docente:</strong> {{ matricula.fk_clase.fk_docente.fk_id_persona.fk_id_usuario.first_name }} {{ matricula.fk_clase.fk_docente.fk_id_persona.fk_id_usuario.last_name }} </p>
+
+    </div>
+
+    {% if intentos %}
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Fecha</th>
+                    <th>Nota</th>
+                    <th>Vidas Usadas</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for intento in intentos %}
+                <tr>
+                    <td>{{ forloop.counter }}</td>
+                    <td>{{ intento.in_fecha_creacion|date:"d/m/Y H:i" }}</td>
+                    <td>{{ intento.in_nota }}</td>
+                    <td>{{ intento.in_vidas_usadas }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+        <div class="promedio">
+            Promedio Final: {{ promedio }}
+        </div>
+    {% else %}
+        <div class="no-intentos">
+            <p>No se registraron intentos para este nivel.</p>
+        </div>
+    {% endif %}
+
+</body>
+</html>

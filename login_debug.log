@@ -113,3 +113,632 @@ DEBUG 2025-07-01 11:16:29,668 middleware 22148 13744 Usuario: docente1 - URL: ce
 INFO 2025-07-01 11:16:29,675 loguin_views 22148 13744 Logout exitoso para usuario: docente1
 DEBUG 2025-07-01 11:16:29,686 middleware 22148 13744 Usuario: Anónimo - URL: loguin_index
 DEBUG 2025-07-01 11:16:31,235 middleware 22148 13744 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 12:09:48,974 middleware 10812 6792 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 12:09:49,613 loguin_views 10812 6792 Login exitoso para usuario: docente1
+DEBUG 2025-07-01 12:09:49,638 middleware 10812 6792 Usuario: docente1 - URL: core_docente
+DEBUG 2025-07-01 12:09:49,638 middleware 10812 6792 Usuario docente1 con grupos ['Docentes'] accediendo a core_docente
+DEBUG 2025-07-01 12:09:49,642 decorators 10812 6792 Docente acceso: docente1 a dashboard_docente
+WARNING 2025-07-01 12:09:49,776 middleware 10812 6792 URL no encontrada: /core/docente/None
+DEBUG 2025-07-01 12:09:49,872 middleware 10812 6792 Usuario: docente1 - URL: obtener_datos_dashboard
+DEBUG 2025-07-01 12:09:49,874 decorators 10812 6792 Docente acceso: docente1 a obtener_datos_dashboard
+DEBUG 2025-07-01 12:09:51,474 middleware 10812 6792 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 12:09:53,056 middleware 10812 6792 Usuario: docente1 - URL: clase_asignada
+DEBUG 2025-07-01 12:09:53,059 decorators 10812 6792 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-07-01 12:09:53,113 middleware 10812 6792 URL no encontrada: /docente/clase/None
+DEBUG 2025-07-01 12:09:54,473 middleware 10812 6792 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 12:09:54,474 decorators 10812 6792 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-07-01 12:09:54,675 middleware 10812 6792 URL no encontrada: /docente/matriculados/1/None
+DEBUG 2025-07-01 12:09:54,729 middleware 10812 6792 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 12:09:54,732 decorators 10812 6792 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 12:09:54,788 middleware 10812 11348 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 12:09:54,852 middleware 10812 11348 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 12:09:54,854 decorators 10812 11348 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 12:09:56,354 middleware 10812 11348 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 12:10:04,716 middleware 10812 11348 Usuario: docente1 - URL: cerrar_sesion
+INFO 2025-07-01 12:10:04,727 loguin_views 10812 11348 Logout exitoso para usuario: docente1
+DEBUG 2025-07-01 12:10:04,738 middleware 10812 11348 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 12:10:06,361 middleware 10812 11348 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 12:10:09,256 middleware 10812 11348 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 12:10:10,037 loguin_views 10812 11348 Login exitoso para usuario: 0551134482
+DEBUG 2025-07-01 12:10:10,056 middleware 10812 11348 Usuario: 0551134482 - URL: core_estudiante
+DEBUG 2025-07-01 12:10:10,057 middleware 10812 11348 Usuario 0551134482 con grupos ['Estudiantes'] accediendo a core_estudiante
+DEBUG 2025-07-01 12:10:10,058 decorators 10812 11348 Estudiante acceso: 0551134482 a core_estudiante
+WARNING 2025-07-01 12:10:10,171 middleware 10812 11348 URL no encontrada: /core/estudiante/None
+DEBUG 2025-07-01 12:10:11,744 middleware 10812 11348 Usuario: 0551134482 - URL: service_worker
+DEBUG 2025-07-01 12:31:38,788 middleware 10812 17944 Usuario: 0551134482 - URL: core_estudiante
+DEBUG 2025-07-01 12:31:38,790 middleware 10812 17944 Usuario 0551134482 con grupos ['Estudiantes'] accediendo a core_estudiante
+DEBUG 2025-07-01 12:31:38,791 decorators 10812 17944 Estudiante acceso: 0551134482 a core_estudiante
+WARNING 2025-07-01 12:31:38,867 middleware 10812 17944 URL no encontrada: /core/estudiante/None
+DEBUG 2025-07-01 12:31:40,506 middleware 10812 17944 Usuario: 0551134482 - URL: service_worker
+DEBUG 2025-07-01 12:53:09,992 middleware 10812 21740 Usuario: 0551134482 - URL: cerrar_sesion
+INFO 2025-07-01 12:53:10,010 loguin_views 10812 21740 Logout exitoso para usuario: 0551134482
+DEBUG 2025-07-01 12:53:10,025 middleware 10812 21740 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 12:53:11,618 middleware 10812 21740 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 12:53:17,222 middleware 10812 21740 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 12:53:18,691 loguin_views 10812 21740 Login exitoso para usuario: admin1
+DEBUG 2025-07-01 12:53:18,723 middleware 10812 21740 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-01 12:53:18,726 middleware 10812 21740 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-01 12:53:18,728 decorators 10812 21740 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-01 12:53:18,729 core_views 10812 21740 Usuario admin1 accedió al dashboard admin
+WARNING 2025-07-01 12:53:18,976 middleware 10812 21740 URL no encontrada: /core/admin/None
+DEBUG 2025-07-01 12:53:19,073 middleware 10812 21740 Usuario: admin1 - URL: None
+DEBUG 2025-07-01 12:53:19,104 middleware 10812 21740 Usuario: admin1 - URL: login
+DEBUG 2025-07-01 12:53:20,735 middleware 10812 21740 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 12:53:21,480 middleware 10812 21740 Usuario: admin1 - URL: matricula_index
+DEBUG 2025-07-01 12:53:21,482 decorators 10812 21740 Admin acceso: admin1 a index
+WARNING 2025-07-01 12:53:21,584 middleware 10812 21740 URL no encontrada: /matricula/None
+DEBUG 2025-07-01 12:53:23,228 middleware 10812 21740 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 12:53:47,773 middleware 10812 21740 Usuario: admin1 - URL: cerrar_sesion
+INFO 2025-07-01 12:53:47,786 loguin_views 10812 21740 Logout exitoso para usuario: admin1
+DEBUG 2025-07-01 12:53:47,795 middleware 10812 21740 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 12:53:49,357 middleware 10812 21740 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 12:56:53,982 middleware 10812 21740 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 12:56:54,562 loguin_views 10812 21740 Login exitoso para usuario: admin1
+DEBUG 2025-07-01 12:56:54,582 middleware 10812 21740 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-01 12:56:54,584 middleware 10812 21740 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-01 12:56:54,585 decorators 10812 21740 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-01 12:56:54,585 core_views 10812 21740 Usuario admin1 accedió al dashboard admin
+WARNING 2025-07-01 12:56:54,633 middleware 10812 21740 URL no encontrada: /core/admin/None
+DEBUG 2025-07-01 12:56:54,694 middleware 10812 21740 Usuario: admin1 - URL: None
+DEBUG 2025-07-01 12:56:54,711 middleware 10812 21740 Usuario: admin1 - URL: login
+DEBUG 2025-07-01 12:56:56,273 middleware 10812 21740 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 12:59:24,737 middleware 10812 21740 Usuario: admin1 - URL: None
+DEBUG 2025-07-01 12:59:24,754 middleware 10812 21740 Usuario: admin1 - URL: login
+DEBUG 2025-07-01 13:06:30,025 middleware 10812 17328 Usuario: admin1 - URL: clase_index
+DEBUG 2025-07-01 13:06:30,027 decorators 10812 17328 Admin acceso: admin1 a index
+WARNING 2025-07-01 13:06:30,193 middleware 10812 17328 URL no encontrada: /clase/None
+DEBUG 2025-07-01 13:06:31,667 middleware 10812 17328 Usuario: admin1 - URL: matricula_index
+DEBUG 2025-07-01 13:06:31,668 decorators 10812 17328 Admin acceso: admin1 a index
+WARNING 2025-07-01 13:06:31,720 middleware 10812 17328 URL no encontrada: /matricula/None
+DEBUG 2025-07-01 13:06:31,917 middleware 10812 17328 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 13:06:33,328 middleware 10812 17328 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 13:07:09,311 middleware 10812 17312 Usuario: admin1 - URL: clase_index
+DEBUG 2025-07-01 13:07:09,315 decorators 10812 17312 Admin acceso: admin1 a index
+WARNING 2025-07-01 13:07:09,400 middleware 10812 17312 URL no encontrada: /clase/None
+DEBUG 2025-07-01 13:07:10,253 middleware 10812 17312 Usuario: admin1 - URL: matricula_index
+DEBUG 2025-07-01 13:07:10,255 decorators 10812 17312 Admin acceso: admin1 a index
+WARNING 2025-07-01 13:07:10,299 middleware 10812 17312 URL no encontrada: /matricula/None
+DEBUG 2025-07-01 13:07:11,894 middleware 10812 17312 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 13:07:11,932 middleware 10812 17312 Usuario: admin1 - URL: avance_index
+DEBUG 2025-07-01 13:07:11,933 decorators 10812 17312 Admin acceso: admin1 a index
+WARNING 2025-07-01 13:07:12,129 middleware 10812 17312 URL no encontrada: /avance/1/None
+DEBUG 2025-07-01 13:07:13,762 middleware 10812 17312 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 13:07:38,544 middleware 10812 17312 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-01 13:07:38,544 middleware 10812 17312 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-01 13:07:38,546 decorators 10812 17312 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-01 13:07:38,546 core_views 10812 17312 Usuario admin1 accedió al dashboard admin
+WARNING 2025-07-01 13:07:38,589 middleware 10812 17312 URL no encontrada: /core/admin/None
+DEBUG 2025-07-01 13:07:38,625 middleware 10812 17312 Usuario: admin1 - URL: None
+DEBUG 2025-07-01 13:07:38,645 middleware 10812 17312 Usuario: admin1 - URL: login
+DEBUG 2025-07-01 13:07:40,160 middleware 10812 17312 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 13:08:53,610 middleware 10812 17312 Usuario: admin1 - URL: docente_index
+DEBUG 2025-07-01 13:08:53,612 decorators 10812 17312 Admin acceso: admin1 a index
+WARNING 2025-07-01 13:08:53,732 middleware 10812 17312 URL no encontrada: /docente/None
+DEBUG 2025-07-01 13:08:55,370 middleware 10812 17312 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 13:09:16,027 middleware 10812 17312 Usuario: admin1 - URL: importar_docentes_excel
+DEBUG 2025-07-01 13:09:16,030 decorators 10812 17312 Admin acceso: admin1 a importar_docentes_excel
+DEBUG 2025-07-01 13:10:00,434 middleware 10812 17312 Usuario: admin1 - URL: docente_edit
+DEBUG 2025-07-01 13:10:00,437 decorators 10812 17312 Admin acceso: admin1 a edit_docente
+WARNING 2025-07-01 13:10:00,574 middleware 10812 17312 URL no encontrada: /docente/editar/1/None
+DEBUG 2025-07-01 13:10:00,611 middleware 10812 17312 Usuario: admin1 - URL: docente_edit
+DEBUG 2025-07-01 13:10:00,613 decorators 10812 17312 Admin acceso: admin1 a edit_docente
+DEBUG 2025-07-01 13:10:02,206 middleware 10812 17312 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 13:10:06,047 middleware 10812 17312 Usuario: admin1 - URL: docente_index
+DEBUG 2025-07-01 13:10:06,051 decorators 10812 17312 Admin acceso: admin1 a index
+WARNING 2025-07-01 13:10:06,123 middleware 10812 17312 URL no encontrada: /docente/None
+DEBUG 2025-07-01 13:10:07,766 middleware 10812 17312 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 13:20:59,144 middleware 10812 30884 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-01 13:20:59,147 middleware 10812 30884 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-01 13:20:59,150 decorators 10812 30884 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-01 13:20:59,151 core_views 10812 30884 Usuario admin1 accedió al dashboard admin
+WARNING 2025-07-01 13:20:59,205 middleware 10812 30884 URL no encontrada: /core/admin/None
+DEBUG 2025-07-01 13:20:59,373 middleware 10812 30884 Usuario: admin1 - URL: None
+DEBUG 2025-07-01 13:20:59,399 middleware 10812 30884 Usuario: admin1 - URL: login
+DEBUG 2025-07-01 13:21:00,919 middleware 10812 30884 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 13:21:42,001 middleware 10812 30884 Usuario: admin1 - URL: cerrar_sesion
+INFO 2025-07-01 13:21:42,009 loguin_views 10812 30884 Logout exitoso para usuario: admin1
+DEBUG 2025-07-01 13:21:42,016 middleware 10812 30884 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 13:21:43,591 middleware 10812 30884 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 13:21:51,042 middleware 10812 30884 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 13:21:51,647 loguin_views 10812 30884 Login exitoso para usuario: docente1
+DEBUG 2025-07-01 13:21:51,668 middleware 10812 30884 Usuario: docente1 - URL: core_docente
+DEBUG 2025-07-01 13:21:51,669 middleware 10812 30884 Usuario docente1 con grupos ['Docentes'] accediendo a core_docente
+DEBUG 2025-07-01 13:21:51,670 decorators 10812 30884 Docente acceso: docente1 a dashboard_docente
+WARNING 2025-07-01 13:21:51,720 middleware 10812 30884 URL no encontrada: /core/docente/None
+DEBUG 2025-07-01 13:21:51,770 middleware 10812 30884 Usuario: docente1 - URL: obtener_datos_dashboard
+DEBUG 2025-07-01 13:21:51,773 decorators 10812 30884 Docente acceso: docente1 a obtener_datos_dashboard
+DEBUG 2025-07-01 13:21:53,349 middleware 10812 30884 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 13:22:12,036 middleware 10812 30884 Usuario: docente1 - URL: obtener_datos_dashboard
+DEBUG 2025-07-01 13:22:12,038 decorators 10812 30884 Docente acceso: docente1 a obtener_datos_dashboard
+DEBUG 2025-07-01 13:22:16,099 middleware 10812 30884 Usuario: docente1 - URL: obtener_datos_dashboard
+DEBUG 2025-07-01 13:22:16,102 decorators 10812 30884 Docente acceso: docente1 a obtener_datos_dashboard
+DEBUG 2025-07-01 13:22:17,684 middleware 10812 30884 Usuario: docente1 - URL: obtener_datos_dashboard
+DEBUG 2025-07-01 13:22:17,686 decorators 10812 30884 Docente acceso: docente1 a obtener_datos_dashboard
+DEBUG 2025-07-01 13:22:19,277 middleware 10812 30884 Usuario: docente1 - URL: clase_asignada
+DEBUG 2025-07-01 13:22:19,279 decorators 10812 30884 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-07-01 13:22:19,323 middleware 10812 30884 URL no encontrada: /docente/clase/None
+DEBUG 2025-07-01 13:22:20,897 middleware 10812 30884 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 13:22:25,142 middleware 10812 30884 Usuario: docente1 - URL: ver_notas_estudiantes
+DEBUG 2025-07-01 13:22:25,144 decorators 10812 30884 Docente acceso: docente1 a ver_notas_estudiantes
+WARNING 2025-07-01 13:22:25,300 middleware 10812 30884 URL no encontrada: /docente/clase/1/notas/None
+DEBUG 2025-07-01 13:22:26,988 middleware 10812 30884 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 13:22:36,606 middleware 10812 30884 Usuario: docente1 - URL: core_docente
+DEBUG 2025-07-01 13:22:36,608 middleware 10812 30884 Usuario docente1 con grupos ['Docentes'] accediendo a core_docente
+DEBUG 2025-07-01 13:22:36,611 decorators 10812 30884 Docente acceso: docente1 a dashboard_docente
+WARNING 2025-07-01 13:22:36,655 middleware 10812 30884 URL no encontrada: /core/docente/None
+DEBUG 2025-07-01 13:22:36,695 middleware 10812 30884 Usuario: docente1 - URL: obtener_datos_dashboard
+DEBUG 2025-07-01 13:22:36,696 decorators 10812 30884 Docente acceso: docente1 a obtener_datos_dashboard
+DEBUG 2025-07-01 13:22:38,281 middleware 10812 30884 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 13:22:56,611 middleware 10812 30884 Usuario: docente1 - URL: clase_asignada
+DEBUG 2025-07-01 13:22:56,613 decorators 10812 30884 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-07-01 13:22:56,651 middleware 10812 30884 URL no encontrada: /docente/clase/None
+DEBUG 2025-07-01 13:22:58,268 middleware 10812 30884 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 13:22:59,359 middleware 10812 30884 Usuario: docente1 - URL: core_docente
+DEBUG 2025-07-01 13:22:59,362 middleware 10812 30884 Usuario docente1 con grupos ['Docentes'] accediendo a core_docente
+DEBUG 2025-07-01 13:22:59,363 decorators 10812 30884 Docente acceso: docente1 a dashboard_docente
+WARNING 2025-07-01 13:22:59,435 middleware 10812 30884 URL no encontrada: /core/docente/None
+DEBUG 2025-07-01 13:22:59,476 middleware 10812 30884 Usuario: docente1 - URL: obtener_datos_dashboard
+DEBUG 2025-07-01 13:22:59,480 decorators 10812 30884 Docente acceso: docente1 a obtener_datos_dashboard
+DEBUG 2025-07-01 13:23:01,060 middleware 10812 30884 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 13:23:05,876 middleware 10812 30884 Usuario: docente1 - URL: clase_asignada
+DEBUG 2025-07-01 13:23:05,877 decorators 10812 30884 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-07-01 13:23:05,920 middleware 10812 30884 URL no encontrada: /docente/clase/None
+DEBUG 2025-07-01 13:23:07,512 middleware 10812 30884 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 13:23:07,779 middleware 10812 30884 Usuario: docente1 - URL: core_docente
+DEBUG 2025-07-01 13:23:07,781 middleware 10812 30884 Usuario docente1 con grupos ['Docentes'] accediendo a core_docente
+DEBUG 2025-07-01 13:23:07,783 decorators 10812 30884 Docente acceso: docente1 a dashboard_docente
+WARNING 2025-07-01 13:23:07,839 middleware 10812 30884 URL no encontrada: /core/docente/None
+DEBUG 2025-07-01 13:23:07,883 middleware 10812 30884 Usuario: docente1 - URL: obtener_datos_dashboard
+DEBUG 2025-07-01 13:23:07,884 decorators 10812 30884 Docente acceso: docente1 a obtener_datos_dashboard
+DEBUG 2025-07-01 13:23:09,486 middleware 10812 30884 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 13:23:54,465 middleware 10812 30884 Usuario: docente1 - URL: obtener_datos_dashboard
+DEBUG 2025-07-01 13:23:54,467 decorators 10812 30884 Docente acceso: docente1 a obtener_datos_dashboard
+DEBUG 2025-07-01 13:24:31,095 middleware 10812 30884 Usuario: docente1 - URL: obtener_datos_dashboard
+DEBUG 2025-07-01 13:24:31,097 decorators 10812 30884 Docente acceso: docente1 a obtener_datos_dashboard
+DEBUG 2025-07-01 13:25:19,680 middleware 10812 30884 Usuario: docente1 - URL: cerrar_sesion
+INFO 2025-07-01 13:25:19,688 loguin_views 10812 30884 Logout exitoso para usuario: docente1
+DEBUG 2025-07-01 13:25:19,696 middleware 10812 30884 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 13:25:21,274 middleware 10812 30884 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 15:21:23,694 middleware 23488 31216 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 15:21:24,260 loguin_views 23488 31216 Login exitoso para usuario: docente1
+DEBUG 2025-07-01 15:21:24,290 middleware 23488 31216 Usuario: docente1 - URL: core_docente
+DEBUG 2025-07-01 15:21:24,290 middleware 23488 31216 Usuario docente1 con grupos ['Docentes'] accediendo a core_docente
+DEBUG 2025-07-01 15:21:24,292 decorators 23488 31216 Docente acceso: docente1 a dashboard_docente
+WARNING 2025-07-01 15:21:24,359 middleware 23488 31216 URL no encontrada: /core/docente/None
+DEBUG 2025-07-01 15:21:24,441 middleware 23488 31216 Usuario: docente1 - URL: obtener_datos_dashboard
+DEBUG 2025-07-01 15:21:24,443 decorators 23488 31216 Docente acceso: docente1 a obtener_datos_dashboard
+DEBUG 2025-07-01 15:21:26,053 middleware 23488 31216 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 15:21:31,312 middleware 23488 31216 Usuario: docente1 - URL: clase_asignada
+DEBUG 2025-07-01 15:21:31,313 decorators 23488 31216 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-07-01 15:21:31,359 middleware 23488 31216 URL no encontrada: /docente/clase/None
+DEBUG 2025-07-01 15:21:32,971 middleware 23488 31216 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 15:21:32,983 middleware 23488 8992 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 15:21:32,984 decorators 23488 8992 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-07-01 15:21:33,069 middleware 23488 8992 URL no encontrada: /docente/matriculados/1/None
+DEBUG 2025-07-01 15:21:33,111 middleware 23488 8992 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 15:21:33,113 decorators 23488 8992 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 15:21:33,166 middleware 23488 31216 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 15:21:33,167 decorators 23488 31216 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 15:21:34,715 middleware 23488 31216 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 15:21:41,078 middleware 23488 31216 Usuario: docente1 - URL: cerrar_sesion
+INFO 2025-07-01 15:21:41,084 loguin_views 23488 31216 Logout exitoso para usuario: docente1
+DEBUG 2025-07-01 15:21:41,097 middleware 23488 31216 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 15:21:42,680 middleware 23488 31216 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 15:21:46,137 middleware 23488 31216 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 15:21:46,754 loguin_views 23488 31216 Login exitoso para usuario: 551117955
+DEBUG 2025-07-01 15:21:46,776 middleware 23488 31216 Usuario: 551117955 - URL: core_estudiante
+DEBUG 2025-07-01 15:21:46,777 middleware 23488 31216 Usuario 551117955 con grupos ['Estudiantes'] accediendo a core_estudiante
+DEBUG 2025-07-01 15:21:46,778 decorators 23488 31216 Estudiante acceso: 551117955 a core_estudiante
+DEBUG 2025-07-01 15:21:48,725 middleware 23488 31216 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:21:57,555 middleware 23488 31216 Usuario: 551117955 - URL: core_estudiante
+DEBUG 2025-07-01 15:21:57,556 middleware 23488 31216 Usuario 551117955 con grupos ['Estudiantes'] accediendo a core_estudiante
+DEBUG 2025-07-01 15:21:57,558 decorators 23488 31216 Estudiante acceso: 551117955 a core_estudiante
+DEBUG 2025-07-01 15:21:59,290 middleware 23488 31216 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:22:21,619 middleware 23488 31216 Usuario: 551117955 - URL: core_estudiante
+DEBUG 2025-07-01 15:22:21,620 middleware 23488 31216 Usuario 551117955 con grupos ['Estudiantes'] accediendo a core_estudiante
+DEBUG 2025-07-01 15:22:21,622 decorators 23488 31216 Estudiante acceso: 551117955 a core_estudiante
+WARNING 2025-07-01 15:22:21,666 middleware 23488 31216 URL no encontrada: /core/estudiante/None
+DEBUG 2025-07-01 15:22:23,357 middleware 23488 31216 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:22:23,432 middleware 23488 31216 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:22:23,434 decorators 23488 31216 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:22:23,467 middleware 23488 31216 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:22:26,179 middleware 23488 31216 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:22:37,170 middleware 23488 31216 Usuario: 551117955 - URL: core_estudiante
+DEBUG 2025-07-01 15:22:37,171 middleware 23488 31216 Usuario 551117955 con grupos ['Estudiantes'] accediendo a core_estudiante
+DEBUG 2025-07-01 15:22:37,175 decorators 23488 31216 Estudiante acceso: 551117955 a core_estudiante
+WARNING 2025-07-01 15:22:37,215 middleware 23488 31216 URL no encontrada: /core/estudiante/None
+DEBUG 2025-07-01 15:22:38,609 middleware 23488 31216 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:22:38,610 decorators 23488 31216 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:22:38,662 middleware 23488 31216 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:22:38,800 middleware 23488 31216 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:22:40,431 middleware 23488 31216 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:23:09,004 middleware 23488 31216 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:23:09,005 decorators 23488 31216 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:23:09,076 middleware 23488 31216 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:23:11,999 middleware 23488 31216 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:23:14,314 middleware 23488 31216 Usuario: 551117955 - URL: estudiante_modulo
+DEBUG 2025-07-01 15:23:14,315 decorators 23488 31216 Estudiante acceso: 551117955 a estudiante_modulo
+WARNING 2025-07-01 15:23:14,381 middleware 23488 31216 URL no encontrada: /estudiante/modulo/None
+DEBUG 2025-07-01 15:23:16,079 middleware 23488 31216 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:23:17,418 middleware 23488 31216 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:23:17,422 decorators 23488 31216 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:23:17,481 middleware 23488 31216 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:23:19,202 middleware 23488 31216 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:23:21,691 middleware 23488 31216 Usuario: 551117955 - URL: core_estudiante
+DEBUG 2025-07-01 15:23:21,693 middleware 23488 31216 Usuario 551117955 con grupos ['Estudiantes'] accediendo a core_estudiante
+DEBUG 2025-07-01 15:23:21,694 decorators 23488 31216 Estudiante acceso: 551117955 a core_estudiante
+WARNING 2025-07-01 15:23:21,761 middleware 23488 31216 URL no encontrada: /core/estudiante/None
+DEBUG 2025-07-01 15:23:23,089 middleware 23488 31216 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:23:23,090 decorators 23488 31216 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:23:23,138 middleware 23488 31216 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:23:23,327 middleware 23488 31216 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:23:24,813 middleware 23488 31216 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:23:44,538 middleware 23488 31216 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:23:44,539 decorators 23488 31216 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:23:44,584 middleware 23488 31216 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:23:46,270 middleware 23488 31216 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:26:38,444 middleware 15916 11364 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:26:38,449 decorators 15916 11364 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:26:38,509 middleware 15916 11364 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:26:40,121 middleware 15916 11364 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:28:42,167 middleware 15916 11364 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:28:42,169 decorators 15916 11364 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:28:42,219 middleware 15916 11364 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:28:44,669 middleware 15916 11364 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:31:12,162 middleware 15916 11364 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:31:12,165 decorators 15916 11364 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:31:12,254 middleware 15916 11364 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:31:14,349 middleware 15916 11364 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:32:18,401 middleware 15916 11364 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:32:18,402 decorators 15916 11364 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:32:18,469 middleware 15916 11364 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:32:20,330 middleware 15916 11364 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:35:08,819 middleware 27028 23308 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:35:08,823 decorators 27028 23308 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:35:08,906 middleware 27028 23308 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:35:10,567 middleware 27028 23308 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:36:01,999 middleware 27028 23308 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:36:02,004 decorators 27028 23308 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:36:02,054 middleware 27028 23308 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:36:03,700 middleware 27028 23308 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:37:08,959 middleware 27028 23308 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:37:08,959 decorators 27028 23308 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:37:09,005 middleware 27028 23308 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:37:10,659 middleware 27028 23308 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:37:25,252 middleware 27028 23308 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:37:25,255 decorators 27028 23308 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:37:25,325 middleware 27028 23308 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:37:27,789 middleware 27028 23308 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:42:11,406 middleware 27028 23308 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:42:11,406 decorators 27028 23308 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:42:11,458 middleware 27028 23308 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:42:13,169 middleware 27028 23308 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:42:38,572 middleware 27028 23308 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:42:38,575 decorators 27028 23308 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:42:38,633 middleware 27028 23308 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:42:40,293 middleware 27028 23308 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:43:37,831 middleware 27028 23308 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:43:37,831 decorators 27028 23308 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:43:37,899 middleware 27028 23308 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:43:39,569 middleware 27028 23308 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:44:20,152 middleware 27028 23308 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:44:20,157 decorators 27028 23308 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:44:20,197 middleware 27028 23308 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:44:21,839 middleware 27028 23308 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:44:51,619 middleware 27028 23308 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:44:51,619 decorators 27028 23308 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:44:51,683 middleware 27028 23308 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:44:54,796 middleware 27028 23308 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:45:02,768 middleware 27028 23308 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:45:02,770 decorators 27028 23308 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:45:02,792 middleware 27028 23308 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-01 15:45:32,780 middleware 27028 14608 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:45:32,780 decorators 27028 14608 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:45:32,854 middleware 27028 14608 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:45:35,040 middleware 27028 14608 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:45:55,000 middleware 27028 31584 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:45:55,000 decorators 27028 31584 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:45:55,115 middleware 27028 31584 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:45:57,799 middleware 27028 31584 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:49:14,496 middleware 27028 31584 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:49:14,498 decorators 27028 31584 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:49:14,552 middleware 27028 31584 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:49:16,249 middleware 27028 31584 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:51:31,356 middleware 27028 31584 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:51:31,362 decorators 27028 31584 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:51:31,400 middleware 27028 31584 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:51:33,150 middleware 27028 31584 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:51:44,839 middleware 27028 31584 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:51:44,843 decorators 27028 31584 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:51:44,933 middleware 27028 31584 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:51:47,031 middleware 27028 31584 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:52:02,262 middleware 27028 31584 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:52:02,264 decorators 27028 31584 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:52:02,324 middleware 27028 31584 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:52:04,529 middleware 27028 31584 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:52:13,930 middleware 27028 31584 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:52:13,930 decorators 27028 31584 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:52:14,110 middleware 27028 31584 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:52:14,804 middleware 27028 21072 Usuario: Anónimo - URL: manifest
+DEBUG 2025-07-01 15:53:08,253 middleware 27028 22468 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:53:08,254 decorators 27028 22468 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:53:08,331 middleware 27028 22468 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:53:10,400 middleware 27028 22468 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 15:58:55,690 middleware 27028 30080 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 15:58:55,699 decorators 27028 30080 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 15:58:55,814 middleware 27028 30080 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 15:58:57,839 middleware 27028 30080 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:01:16,254 middleware 27028 30080 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:01:16,257 decorators 27028 30080 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:01:16,282 middleware 27028 30080 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-01 16:01:38,964 middleware 27028 872 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:01:38,967 decorators 27028 872 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:01:39,020 middleware 27028 872 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-01 16:01:39,048 middleware 27028 872 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 16:01:41,307 middleware 27028 28736 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:01:59,525 middleware 27028 14340 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:01:59,533 decorators 27028 14340 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:02:00,071 middleware 27028 14340 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 16:02:02,124 middleware 27028 14340 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:02:42,687 middleware 27028 15452 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:02:42,689 decorators 27028 15452 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:02:42,830 middleware 27028 15452 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 16:02:44,897 middleware 27028 15452 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:02:59,462 middleware 27028 15452 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:02:59,464 decorators 27028 15452 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:02:59,512 middleware 27028 15452 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 16:03:01,152 middleware 27028 15452 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:03:46,378 middleware 27028 15452 Usuario: 551117955 - URL: estudiante_modulo
+DEBUG 2025-07-01 16:03:46,382 decorators 27028 15452 Estudiante acceso: 551117955 a estudiante_modulo
+WARNING 2025-07-01 16:03:46,517 middleware 27028 15452 URL no encontrada: /estudiante/modulo/None
+DEBUG 2025-07-01 16:03:49,096 middleware 27028 15452 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:03:49,099 decorators 27028 15452 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:03:49,167 middleware 27028 15452 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 16:03:49,556 middleware 27028 15452 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:03:50,817 middleware 27028 15452 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:07:05,941 middleware 16532 13240 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:07:05,945 decorators 16532 13240 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:07:06,033 middleware 16532 13240 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 16:07:07,697 middleware 16532 13240 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:11:30,977 middleware 20944 5624 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:11:30,977 decorators 20944 5624 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:11:31,057 middleware 20944 5624 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 16:11:32,455 middleware 20944 5624 Usuario: 551117955 - URL: estudiante_modulo
+DEBUG 2025-07-01 16:11:32,458 decorators 20944 5624 Estudiante acceso: 551117955 a estudiante_modulo
+WARNING 2025-07-01 16:11:32,529 middleware 20944 5624 URL no encontrada: /estudiante/modulo/None
+DEBUG 2025-07-01 16:11:32,681 middleware 20944 5624 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:11:34,232 middleware 20944 5624 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:11:36,408 middleware 20944 5624 Usuario: 551117955 - URL: ver_niveles_modulo
+DEBUG 2025-07-01 16:11:36,409 decorators 20944 5624 Estudiante acceso: 551117955 a ver_niveles_modulo
+WARNING 2025-07-01 16:11:36,475 middleware 20944 5624 URL no encontrada: /modulo/1/niveles/None
+DEBUG 2025-07-01 16:11:38,138 middleware 20944 5624 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:11:41,443 middleware 20944 5624 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:11:41,444 decorators 20944 5624 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:11:41,520 middleware 20944 5624 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 16:11:43,229 middleware 20944 5624 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:11:44,871 middleware 20944 5624 Usuario: 551117955 - URL: estudiante_modulo
+DEBUG 2025-07-01 16:11:44,874 decorators 20944 5624 Estudiante acceso: 551117955 a estudiante_modulo
+WARNING 2025-07-01 16:11:44,925 middleware 20944 5624 URL no encontrada: /estudiante/modulo/None
+DEBUG 2025-07-01 16:11:46,660 middleware 20944 5624 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:12:24,820 middleware 20944 5624 Usuario: 551117955 - URL: estudiante_modulo
+DEBUG 2025-07-01 16:12:24,821 decorators 20944 5624 Estudiante acceso: 551117955 a estudiante_modulo
+WARNING 2025-07-01 16:12:24,888 middleware 20944 5624 URL no encontrada: /estudiante/modulo/None
+DEBUG 2025-07-01 16:12:28,907 middleware 20944 5624 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:19:03,029 middleware 29140 22020 Usuario: 551117955 - URL: estudiante_modulo
+DEBUG 2025-07-01 16:19:03,029 decorators 29140 22020 Estudiante acceso: 551117955 a estudiante_modulo
+WARNING 2025-07-01 16:19:03,107 middleware 29140 22020 URL no encontrada: /estudiante/modulo/None
+DEBUG 2025-07-01 16:19:04,491 middleware 29140 22020 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:19:04,493 decorators 29140 22020 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:19:04,571 middleware 29140 22020 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 16:19:04,817 middleware 29140 22020 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:19:06,038 middleware 29140 22020 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 16:19:06,039 decorators 29140 22020 Estudiante acceso: 551117955 a reporte_pdf_nivel
+WARNING 2025-07-01 16:19:06,107 middleware 29140 22020 URL no encontrada: /favicon.ico
+DEBUG 2025-07-01 16:19:06,222 middleware 29140 22020 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:19:07,631 middleware 29140 22020 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:21:30,459 middleware 29140 22020 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:21:30,462 decorators 29140 22020 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:21:30,504 middleware 29140 22020 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 16:21:31,845 middleware 29140 22020 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 16:21:31,847 decorators 29140 22020 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 16:21:32,149 middleware 29140 22020 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:21:33,418 middleware 29140 22020 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:24:17,317 middleware 8308 32720 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:24:17,317 decorators 8308 32720 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:24:17,399 middleware 8308 32720 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 16:24:18,920 middleware 8308 32720 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 16:24:18,923 decorators 8308 32720 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 16:24:19,077 middleware 8308 32720 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:24:20,496 middleware 8308 32720 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:26:01,527 middleware 8308 32720 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:26:01,527 decorators 8308 32720 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:26:01,578 middleware 8308 32720 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 16:26:02,837 middleware 8308 32720 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 16:26:02,837 decorators 8308 32720 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 16:26:03,237 middleware 8308 32720 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:26:04,416 middleware 8308 32720 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:28:22,547 middleware 12040 15976 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:28:22,549 decorators 12040 15976 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:28:22,622 middleware 12040 15976 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 16:28:24,237 middleware 12040 15976 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 16:28:24,237 decorators 12040 15976 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 16:28:24,307 middleware 12040 32008 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:28:26,350 middleware 12040 15976 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:31:15,487 middleware 26008 5884 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:31:15,497 decorators 26008 5884 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:31:15,562 middleware 26008 5884 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 16:31:16,890 middleware 26008 5884 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 16:31:16,892 decorators 26008 5884 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 16:31:17,257 middleware 26008 14912 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:31:19,057 middleware 26008 5884 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:32:26,917 middleware 26008 5884 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 16:32:26,917 decorators 26008 5884 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 16:32:28,854 middleware 26008 5884 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:33:52,487 middleware 26008 5884 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 16:33:52,488 decorators 26008 5884 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 16:33:54,418 middleware 26008 5884 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:34:22,196 middleware 26008 5884 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:34:22,198 decorators 26008 5884 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:34:22,247 middleware 26008 5884 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 16:34:23,711 middleware 26008 5884 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 16:34:23,712 decorators 26008 5884 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 16:34:24,517 middleware 26008 5884 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:34:25,701 middleware 26008 5884 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:37:43,601 middleware 26008 5884 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 16:37:43,603 decorators 26008 5884 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 16:37:45,677 middleware 26008 5884 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:38:18,167 middleware 26008 5884 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 16:38:18,169 decorators 26008 5884 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 16:38:20,135 middleware 26008 5884 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:38:45,259 middleware 26008 5884 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:38:45,260 decorators 26008 5884 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:38:45,290 middleware 26008 5884 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-01 16:39:29,337 middleware 26008 14340 Usuario: 551117955 - URL: core_estudiante
+DEBUG 2025-07-01 16:39:29,338 middleware 26008 14340 Usuario 551117955 con grupos ['Estudiantes'] accediendo a core_estudiante
+DEBUG 2025-07-01 16:39:29,341 decorators 26008 14340 Estudiante acceso: 551117955 a core_estudiante
+WARNING 2025-07-01 16:39:29,420 middleware 26008 14340 URL no encontrada: /core/estudiante/None
+DEBUG 2025-07-01 16:39:31,058 middleware 26008 14340 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:39:49,225 middleware 26008 14340 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:39:49,226 decorators 26008 14340 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:39:49,273 middleware 26008 14340 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 16:39:50,827 middleware 26008 14340 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 16:39:50,829 decorators 26008 14340 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 16:39:51,448 middleware 26008 14340 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:39:52,827 middleware 26008 14340 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:40:47,637 middleware 26008 14340 Usuario: 551117955 - URL: core_estudiante
+DEBUG 2025-07-01 16:40:47,640 middleware 26008 14340 Usuario 551117955 con grupos ['Estudiantes'] accediendo a core_estudiante
+DEBUG 2025-07-01 16:40:47,642 decorators 26008 14340 Estudiante acceso: 551117955 a core_estudiante
+WARNING 2025-07-01 16:40:47,690 middleware 26008 14340 URL no encontrada: /core/estudiante/None
+DEBUG 2025-07-01 16:40:49,257 middleware 26008 14340 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:41:07,927 middleware 26008 14340 Usuario: 551117955 - URL: core_estudiante
+DEBUG 2025-07-01 16:41:07,928 middleware 26008 14340 Usuario 551117955 con grupos ['Estudiantes'] accediendo a core_estudiante
+DEBUG 2025-07-01 16:41:07,929 decorators 26008 14340 Estudiante acceso: 551117955 a core_estudiante
+WARNING 2025-07-01 16:41:08,014 middleware 26008 14340 URL no encontrada: /core/estudiante/None
+DEBUG 2025-07-01 16:41:09,591 middleware 26008 14340 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:41:09,945 middleware 26008 14340 Usuario: 551117955 - URL: cerrar_sesion
+INFO 2025-07-01 16:41:09,955 loguin_views 26008 14340 Logout exitoso para usuario: 551117955
+DEBUG 2025-07-01 16:41:09,970 middleware 26008 14340 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 16:41:11,585 middleware 26008 14340 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 16:43:04,407 middleware 26008 14340 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 16:43:05,534 loguin_views 26008 14340 Login exitoso para usuario: admin1
+DEBUG 2025-07-01 16:43:05,560 middleware 26008 14340 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-01 16:43:05,563 middleware 26008 14340 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-01 16:43:05,565 decorators 26008 14340 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-01 16:43:05,565 core_views 26008 14340 Usuario admin1 accedió al dashboard admin
+WARNING 2025-07-01 16:43:05,653 middleware 26008 14340 URL no encontrada: /core/admin/None
+DEBUG 2025-07-01 16:43:05,745 middleware 26008 14340 Usuario: admin1 - URL: None
+DEBUG 2025-07-01 16:43:05,780 middleware 26008 14340 Usuario: admin1 - URL: login
+DEBUG 2025-07-01 16:43:07,415 middleware 26008 14340 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 16:43:16,121 middleware 26008 14340 Usuario: admin1 - URL: administrador_index
+DEBUG 2025-07-01 16:43:16,124 decorators 26008 14340 Admin acceso: admin1 a index
+WARNING 2025-07-01 16:43:16,208 middleware 26008 14340 URL no encontrada: /administrador/None
+DEBUG 2025-07-01 16:43:17,835 middleware 26008 14340 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 16:43:24,704 middleware 26008 14340 Usuario: admin1 - URL: administrador_edit
+DEBUG 2025-07-01 16:43:24,708 decorators 26008 14340 Admin acceso: admin1 a edit_administrador
+WARNING 2025-07-01 16:43:24,814 middleware 26008 14340 URL no encontrada: /administrador/editar/1/None
+DEBUG 2025-07-01 16:43:24,847 middleware 26008 14340 Usuario: admin1 - URL: administrador_edit
+DEBUG 2025-07-01 16:43:24,849 decorators 26008 14340 Admin acceso: admin1 a edit_administrador
+DEBUG 2025-07-01 16:43:26,411 middleware 26008 14340 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 16:43:28,639 middleware 26008 14340 Usuario: admin1 - URL: docente_index
+DEBUG 2025-07-01 16:43:28,642 decorators 26008 14340 Admin acceso: admin1 a index
+WARNING 2025-07-01 16:43:28,701 middleware 26008 14340 URL no encontrada: /docente/None
+DEBUG 2025-07-01 16:43:30,395 middleware 26008 14340 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 16:43:36,396 middleware 26008 14340 Usuario: admin1 - URL: nivel_index
+DEBUG 2025-07-01 16:43:36,398 decorators 26008 14340 Admin acceso: admin1 a index
+WARNING 2025-07-01 16:43:36,571 middleware 26008 14340 URL no encontrada: /nivel/None
+DEBUG 2025-07-01 16:43:38,268 middleware 26008 14340 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 16:43:39,410 middleware 26008 14340 Usuario: admin1 - URL: clase_index
+DEBUG 2025-07-01 16:43:39,412 decorators 26008 14340 Admin acceso: admin1 a index
+WARNING 2025-07-01 16:43:39,493 middleware 26008 14340 URL no encontrada: /clase/None
+DEBUG 2025-07-01 16:43:40,842 middleware 26008 14340 Usuario: admin1 - URL: matricula_index
+DEBUG 2025-07-01 16:43:40,846 decorators 26008 14340 Admin acceso: admin1 a index
+WARNING 2025-07-01 16:43:40,928 middleware 26008 14340 URL no encontrada: /matricula/None
+DEBUG 2025-07-01 16:43:41,131 middleware 26008 14340 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 16:43:42,559 middleware 26008 14340 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 16:43:43,967 middleware 26008 14340 Usuario: admin1 - URL: matricula_detalle
+DEBUG 2025-07-01 16:43:43,974 decorators 26008 14340 Admin acceso: admin1 a detalle
+WARNING 2025-07-01 16:43:44,096 middleware 26008 14340 URL no encontrada: /matricula/detalle/None
+DEBUG 2025-07-01 16:43:44,129 middleware 26008 13396 Usuario: admin1 - URL: matricula_listado
+DEBUG 2025-07-01 16:43:44,131 decorators 26008 13396 Admin acceso: admin1 a vista_tabla_matriculados
+DEBUG 2025-07-01 16:43:45,714 middleware 26008 13396 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 16:43:47,258 middleware 26008 13396 Usuario: admin1 - URL: matricula_index
+DEBUG 2025-07-01 16:43:47,262 decorators 26008 13396 Admin acceso: admin1 a index
+WARNING 2025-07-01 16:43:47,508 middleware 26008 13396 URL no encontrada: /matricula/None
+DEBUG 2025-07-01 16:43:48,452 middleware 26008 13396 Usuario: admin1 - URL: avance_index
+DEBUG 2025-07-01 16:43:48,455 decorators 26008 13396 Admin acceso: admin1 a index
+WARNING 2025-07-01 16:43:48,671 middleware 26008 13396 URL no encontrada: /avance/1/None
+DEBUG 2025-07-01 16:43:49,155 middleware 26008 13396 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 16:43:50,339 middleware 26008 13396 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 16:43:54,599 middleware 26008 13396 Usuario: admin1 - URL: historial_intentos_admin
+DEBUG 2025-07-01 16:43:54,600 decorators 26008 13396 Admin acceso: admin1 a historial_intentos_admin
+DEBUG 2025-07-01 16:44:05,219 middleware 26008 13396 Usuario: admin1 - URL: estudiante_index
+DEBUG 2025-07-01 16:44:05,222 decorators 26008 13396 Admin acceso: admin1 a index
+WARNING 2025-07-01 16:44:05,394 middleware 26008 13396 URL no encontrada: /estudiante/None
+DEBUG 2025-07-01 16:44:07,039 middleware 26008 13396 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 16:44:12,347 middleware 26008 13396 Usuario: admin1 - URL: cerrar_sesion
+INFO 2025-07-01 16:44:12,360 loguin_views 26008 13396 Logout exitoso para usuario: admin1
+DEBUG 2025-07-01 16:44:12,372 middleware 26008 13396 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 16:44:13,965 middleware 26008 13396 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 16:44:16,846 middleware 26008 13396 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 16:44:17,721 loguin_views 26008 13396 Login exitoso para usuario: 551117955
+DEBUG 2025-07-01 16:44:17,747 middleware 26008 13396 Usuario: 551117955 - URL: core_estudiante
+DEBUG 2025-07-01 16:44:17,749 middleware 26008 13396 Usuario 551117955 con grupos ['Estudiantes'] accediendo a core_estudiante
+DEBUG 2025-07-01 16:44:17,756 decorators 26008 13396 Estudiante acceso: 551117955 a core_estudiante
+WARNING 2025-07-01 16:44:17,832 middleware 26008 13396 URL no encontrada: /core/estudiante/None
+DEBUG 2025-07-01 16:44:19,415 middleware 26008 13396 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:44:23,381 middleware 26008 13396 Usuario: 551117955 - URL: estudiante_modulo
+DEBUG 2025-07-01 16:44:23,382 decorators 26008 13396 Estudiante acceso: 551117955 a estudiante_modulo
+WARNING 2025-07-01 16:44:23,447 middleware 26008 13396 URL no encontrada: /estudiante/modulo/None
+DEBUG 2025-07-01 16:44:25,217 middleware 26008 13396 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:44:26,326 middleware 26008 13396 Usuario: 551117955 - URL: ver_niveles_modulo
+DEBUG 2025-07-01 16:44:26,330 decorators 26008 13396 Estudiante acceso: 551117955 a ver_niveles_modulo
+WARNING 2025-07-01 16:44:26,430 middleware 26008 13396 URL no encontrada: /modulo/1/niveles/None
+DEBUG 2025-07-01 16:44:28,129 middleware 26008 13396 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:44:29,367 middleware 26008 13396 Usuario: 551117955 - URL: jugar_nivel
+DEBUG 2025-07-01 16:44:29,371 decorators 26008 13396 Estudiante acceso: 551117955 a jugar_nivel
+WARNING 2025-07-01 16:44:29,475 middleware 26008 13396 URL no encontrada: /nivel/1/jugar/None
+DEBUG 2025-07-01 16:44:29,628 middleware 26008 13396 Usuario: 551117955 - URL: get_game_info
+DEBUG 2025-07-01 16:44:31,395 middleware 26008 13396 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:45:19,043 middleware 26008 13396 Usuario: 551117955 - URL: save_attempt
+DEBUG 2025-07-01 16:45:19,112 middleware 26008 13396 Usuario: 551117955 - URL: update_best_score
+DEBUG 2025-07-01 16:45:19,182 middleware 26008 13396 Usuario: 551117955 - URL: ver_niveles_modulo
+DEBUG 2025-07-01 16:45:19,187 decorators 26008 13396 Estudiante acceso: 551117955 a ver_niveles_modulo
+WARNING 2025-07-01 16:45:19,278 middleware 26008 13396 URL no encontrada: /modulo/1/niveles/None
+DEBUG 2025-07-01 16:45:21,012 middleware 26008 13396 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:45:21,744 middleware 26008 13396 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 16:45:21,747 decorators 26008 13396 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 16:45:21,825 middleware 26008 13396 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 16:45:24,235 middleware 26008 13396 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 16:45:24,238 decorators 26008 13396 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 16:45:26,434 middleware 26008 13396 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 16:45:35,349 middleware 26008 13396 Usuario: 551117955 - URL: cerrar_sesion
+INFO 2025-07-01 16:45:35,362 loguin_views 26008 13396 Logout exitoso para usuario: 551117955
+DEBUG 2025-07-01 16:45:35,375 middleware 26008 13396 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 16:45:36,988 middleware 26008 13396 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 16:45:49,329 middleware 26008 24696 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 16:45:50,297 loguin_views 26008 24696 Login exitoso para usuario: docente1
+DEBUG 2025-07-01 16:45:50,324 middleware 26008 24696 Usuario: docente1 - URL: core_docente
+DEBUG 2025-07-01 16:45:50,325 middleware 26008 24696 Usuario docente1 con grupos ['Docentes'] accediendo a core_docente
+DEBUG 2025-07-01 16:45:50,328 decorators 26008 24696 Docente acceso: docente1 a dashboard_docente
+WARNING 2025-07-01 16:45:50,420 middleware 26008 24696 URL no encontrada: /core/docente/None
+DEBUG 2025-07-01 16:45:50,520 middleware 26008 24696 Usuario: docente1 - URL: obtener_datos_dashboard
+DEBUG 2025-07-01 16:45:50,527 decorators 26008 24696 Docente acceso: docente1 a obtener_datos_dashboard
+DEBUG 2025-07-01 16:45:52,167 middleware 26008 24696 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 16:45:57,413 middleware 26008 24696 Usuario: docente1 - URL: obtener_datos_dashboard
+DEBUG 2025-07-01 16:45:57,418 decorators 26008 24696 Docente acceso: docente1 a obtener_datos_dashboard
+DEBUG 2025-07-01 16:46:00,454 middleware 26008 24696 Usuario: docente1 - URL: obtener_datos_dashboard
+DEBUG 2025-07-01 16:46:00,458 decorators 26008 24696 Docente acceso: docente1 a obtener_datos_dashboard
+DEBUG 2025-07-01 16:46:04,672 middleware 26008 24696 Usuario: docente1 - URL: clase_asignada
+DEBUG 2025-07-01 16:46:04,675 decorators 26008 24696 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-07-01 16:46:04,766 middleware 26008 24696 URL no encontrada: /docente/clase/None
+DEBUG 2025-07-01 16:46:06,359 middleware 26008 24696 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 16:46:10,543 middleware 26008 24696 Usuario: docente1 - URL: ver_notas_estudiantes
+DEBUG 2025-07-01 16:46:10,548 decorators 26008 24696 Docente acceso: docente1 a ver_notas_estudiantes
+WARNING 2025-07-01 16:46:10,750 middleware 26008 24696 URL no encontrada: /docente/clase/1/notas/None
+DEBUG 2025-07-01 16:46:12,430 middleware 26008 24696 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 16:46:18,671 middleware 26008 24696 Usuario: docente1 - URL: historial_intentos
+DEBUG 2025-07-01 16:46:18,675 decorators 26008 24696 Docente acceso: docente1 a historial_intentos
+DEBUG 2025-07-01 16:46:33,863 middleware 26008 24696 Usuario: docente1 - URL: cerrar_sesion
+INFO 2025-07-01 16:46:33,876 loguin_views 26008 24696 Logout exitoso para usuario: docente1
+DEBUG 2025-07-01 16:46:33,889 middleware 26008 24696 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 16:46:35,474 middleware 26008 24696 Usuario: Anónimo - URL: service_worker

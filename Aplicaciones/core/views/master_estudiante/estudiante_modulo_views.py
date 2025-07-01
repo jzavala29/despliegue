@@ -9,14 +9,23 @@ from ...decorators import estudiante_required
 def estudiante_modulo(request):
     estudiante = Estudiantes.objects.get(fk_id_persona__fk_id_usuario=request.user)
 
-    # Traer todas las clases del estudiante
-    matriculas = Matriculas.objects.filter(fk_estudiante=estudiante).select_related('fk_clase__fk_modulo')
+    # Traer todas las clases del estudiante con sus módulos relacionados
+    matriculas = Matriculas.objects.filter(
+        fk_estudiante=estudiante
+    ).select_related('fk_clase__fk_modulo')
 
-    # Extraer módulos únicos desde las clases
-    modulos = set(matricula.fk_clase.fk_modulo for matricula in matriculas)
+    # Construir una lista con cada clase y su módulo
+    clases_con_modulos = []
+    for matricula in matriculas:
+        clase = matricula.fk_clase
+        modulo = clase.fk_modulo
+        clases_con_modulos.append({
+            'clase': clase,
+            'modulo': modulo
+        })
 
     contexto = {
-        'modulos': modulos
+        'clases_con_modulos': clases_con_modulos
     }
     return render(request, 'masterestudiante/modulo/Estudiante_Modulo.html', contexto)
 
