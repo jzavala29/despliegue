@@ -788,3 +788,302 @@ DEBUG 2025-07-01 10:08:50,167 middleware 11588 30148 Usuario: admin1 - URL: cerr
 INFO 2025-07-01 10:08:50,179 loguin_views 11588 30148 Logout exitoso para usuario: admin1
 DEBUG 2025-07-01 10:08:50,194 middleware 11588 30148 Usuario: Anónimo - URL: loguin_index
 DEBUG 2025-07-01 10:08:51,823 middleware 11588 30148 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 10:10:27,836 middleware 16952 4708 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 10:10:28,384 loguin_views 16952 4708 Login exitoso para usuario: docente1
+DEBUG 2025-07-01 10:10:28,453 middleware 16952 4708 Usuario: docente1 - URL: core_docente
+DEBUG 2025-07-01 10:10:28,454 middleware 16952 4708 Usuario docente1 con grupos ['Docentes'] accediendo a core_docente
+DEBUG 2025-07-01 10:10:28,455 decorators 16952 4708 Docente acceso: docente1 a dashboard_docente
+WARNING 2025-07-01 10:10:28,652 middleware 16952 4708 URL no encontrada: /core/docente/None
+DEBUG 2025-07-01 10:10:28,777 middleware 16952 4708 Usuario: docente1 - URL: obtener_datos_dashboard
+DEBUG 2025-07-01 10:10:28,778 decorators 16952 4708 Docente acceso: docente1 a obtener_datos_dashboard
+DEBUG 2025-07-01 10:10:30,408 middleware 16952 4708 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:10:31,174 middleware 16952 4708 Usuario: docente1 - URL: clase_asignada
+DEBUG 2025-07-01 10:10:31,176 decorators 16952 4708 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-07-01 10:10:31,263 middleware 16952 4708 URL no encontrada: /docente/clase/None
+DEBUG 2025-07-01 10:10:32,863 middleware 16952 4708 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 10:10:32,866 decorators 16952 4708 Docente acceso: docente1 a matriculados_asignados_docente
+DEBUG 2025-07-01 10:10:32,891 middleware 16952 29244 Usuario: docente1 - URL: service_worker
+WARNING 2025-07-01 10:10:33,121 middleware 16952 4708 URL no encontrada: /docente/matriculados/3/None
+DEBUG 2025-07-01 10:10:33,153 middleware 16952 4708 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:10:33,162 decorators 16952 4708 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:10:33,234 middleware 16952 29244 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:10:33,236 decorators 16952 29244 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:10:34,753 middleware 16952 29244 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:27:29,016 middleware 13548 29224 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 10:27:29,016 decorators 13548 29224 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-07-01 10:27:29,096 middleware 13548 29224 URL no encontrada: /docente/matriculados/3/None
+DEBUG 2025-07-01 10:27:29,179 middleware 13548 29224 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:27:29,180 decorators 13548 29224 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:27:29,260 middleware 13548 29224 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:27:29,261 decorators 13548 29224 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:27:30,768 middleware 13548 29224 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:28:38,100 middleware 13548 29224 Usuario: docente1 - URL: crear_estudiante_docente
+DEBUG 2025-07-01 10:28:38,100 decorators 13548 29224 Docente acceso: docente1 a crear_estudiante_docente
+DEBUG 2025-07-01 10:28:38,171 middleware 13548 29224 Usuario: docente1 - URL: clase_asignada
+DEBUG 2025-07-01 10:28:38,180 decorators 13548 29224 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-07-01 10:28:38,272 middleware 13548 29224 URL no encontrada: /docente/clase/None
+DEBUG 2025-07-01 10:28:39,865 middleware 13548 29224 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:28:46,044 middleware 13548 29224 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 10:28:46,049 decorators 13548 29224 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-07-01 10:28:46,132 middleware 13548 29224 URL no encontrada: /docente/matriculados/3/None
+DEBUG 2025-07-01 10:28:46,167 middleware 13548 29224 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:28:46,171 decorators 13548 29224 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:28:46,245 middleware 13548 29224 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:28:46,250 decorators 13548 29224 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:28:47,788 middleware 13548 29224 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:29:05,452 middleware 13548 29224 Usuario: docente1 - URL: clase_asignada
+DEBUG 2025-07-01 10:29:05,454 decorators 13548 29224 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-07-01 10:29:05,523 middleware 13548 29224 URL no encontrada: /docente/clase/None
+DEBUG 2025-07-01 10:29:07,125 middleware 13548 29224 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:29:07,672 middleware 13548 29224 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 10:29:07,675 decorators 13548 29224 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-07-01 10:29:07,724 middleware 13548 29224 URL no encontrada: /docente/matriculados/3/None
+DEBUG 2025-07-01 10:29:07,767 middleware 13548 29224 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:29:07,768 decorators 13548 29224 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:29:07,825 middleware 13548 2268 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:29:07,827 decorators 13548 2268 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:29:09,354 middleware 13548 2268 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:30:49,499 middleware 25448 29496 Usuario: docente1 - URL: crear_estudiante_docente
+DEBUG 2025-07-01 10:30:49,502 decorators 25448 29496 Docente acceso: docente1 a crear_estudiante_docente
+DEBUG 2025-07-01 10:30:51,243 middleware 25448 29496 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:32:46,889 middleware 25448 29496 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 10:32:46,889 decorators 25448 29496 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-07-01 10:32:46,974 middleware 25448 29496 URL no encontrada: /docente/matriculados/3/None
+DEBUG 2025-07-01 10:32:47,005 middleware 25448 29496 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:32:47,010 decorators 25448 29496 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:32:47,051 middleware 25448 29496 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:32:47,053 decorators 25448 29496 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:32:48,584 middleware 25448 29496 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:32:48,707 middleware 25448 29496 Usuario: docente1 - URL: clase_asignada
+DEBUG 2025-07-01 10:32:48,711 decorators 25448 29496 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-07-01 10:32:48,766 middleware 25448 29496 URL no encontrada: /docente/clase/None
+DEBUG 2025-07-01 10:32:50,361 middleware 25448 29496 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:32:51,306 middleware 25448 29496 Usuario: docente1 - URL: ver_notas_estudiantes
+DEBUG 2025-07-01 10:32:51,308 decorators 25448 29496 Docente acceso: docente1 a ver_notas_estudiantes
+WARNING 2025-07-01 10:32:51,621 middleware 25448 29496 URL no encontrada: /docente/clase/3/notas/None
+DEBUG 2025-07-01 10:32:53,249 middleware 25448 29496 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:33:02,795 middleware 25448 29496 Usuario: docente1 - URL: clase_asignada
+DEBUG 2025-07-01 10:33:02,795 decorators 25448 29496 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-07-01 10:33:02,854 middleware 25448 29496 URL no encontrada: /docente/clase/None
+DEBUG 2025-07-01 10:33:04,478 middleware 25448 29496 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:33:05,555 middleware 25448 29496 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 10:33:05,559 decorators 25448 29496 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-07-01 10:33:05,619 middleware 25448 29496 URL no encontrada: /docente/matriculados/3/None
+DEBUG 2025-07-01 10:33:05,655 middleware 25448 29496 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:33:05,656 decorators 25448 29496 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:33:05,735 middleware 25448 8324 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:33:05,737 decorators 25448 8324 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:33:07,230 middleware 25448 8324 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:36:10,338 middleware 376 26088 Usuario: docente1 - URL: clase_asignada
+DEBUG 2025-07-01 10:36:10,340 decorators 376 26088 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-07-01 10:36:10,409 middleware 376 26088 URL no encontrada: /docente/clase/None
+DEBUG 2025-07-01 10:36:11,610 middleware 376 26088 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 10:36:11,611 decorators 376 26088 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-07-01 10:36:11,653 middleware 376 26088 URL no encontrada: /docente/matriculados/3/None
+DEBUG 2025-07-01 10:36:11,692 middleware 376 26088 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:36:11,694 decorators 376 26088 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:36:11,737 middleware 376 16168 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:36:11,739 decorators 376 16168 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:36:12,001 middleware 376 16168 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:36:13,266 middleware 376 16168 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:36:56,686 middleware 376 15412 Usuario: docente1 - URL: crear_estudiante_docente
+DEBUG 2025-07-01 10:36:56,689 decorators 376 15412 Docente acceso: docente1 a crear_estudiante_docente
+WARNING 2025-07-01 10:36:56,836 middleware 376 15412 URL no encontrada: /docente/crear-estudiante/None
+DEBUG 2025-07-01 10:36:56,876 middleware 376 15412 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:36:56,879 decorators 376 15412 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:36:56,942 middleware 376 22116 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:36:56,953 decorators 376 22116 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:36:58,464 middleware 376 22116 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:37:17,325 middleware 376 22116 Usuario: docente1 - URL: crear_estudiante_docente
+DEBUG 2025-07-01 10:37:17,325 decorators 376 22116 Docente acceso: docente1 a crear_estudiante_docente
+WARNING 2025-07-01 10:37:17,366 middleware 376 22116 URL no encontrada: /docente/crear-estudiante/None
+DEBUG 2025-07-01 10:37:17,425 middleware 376 22116 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:37:17,425 decorators 376 22116 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:37:17,480 middleware 376 15412 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:37:17,480 decorators 376 15412 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:37:19,046 middleware 376 15412 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:37:51,875 middleware 376 15412 Usuario: docente1 - URL: crear_estudiante_docente
+DEBUG 2025-07-01 10:37:51,877 decorators 376 15412 Docente acceso: docente1 a crear_estudiante_docente
+WARNING 2025-07-01 10:37:51,933 middleware 376 15412 URL no encontrada: /docente/crear-estudiante/None
+DEBUG 2025-07-01 10:37:51,994 middleware 376 15412 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:37:51,994 decorators 376 15412 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:37:52,041 middleware 376 22116 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:37:52,044 decorators 376 22116 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:37:53,645 middleware 376 22116 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:38:26,791 middleware 376 22116 Usuario: docente1 - URL: crear_estudiante_docente
+DEBUG 2025-07-01 10:38:26,791 decorators 376 22116 Docente acceso: docente1 a crear_estudiante_docente
+DEBUG 2025-07-01 10:38:27,538 middleware 376 22116 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 10:38:27,538 decorators 376 22116 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-07-01 10:38:27,588 middleware 376 22116 URL no encontrada: /docente/matriculados/3/None
+DEBUG 2025-07-01 10:38:27,647 middleware 376 22116 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:38:27,647 decorators 376 22116 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:38:27,727 middleware 376 15412 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:38:27,729 decorators 376 15412 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:38:29,321 middleware 376 15412 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:39:23,522 middleware 376 15412 Usuario: docente1 - URL: crear_estudiante_docente
+DEBUG 2025-07-01 10:39:23,522 decorators 376 15412 Docente acceso: docente1 a crear_estudiante_docente
+WARNING 2025-07-01 10:39:24,320 middleware 376 15412 URL no encontrada: /docente/crear-estudiante/None
+DEBUG 2025-07-01 10:39:24,373 middleware 376 15412 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:39:24,376 decorators 376 15412 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:39:24,440 middleware 376 22116 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:39:24,447 decorators 376 22116 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:39:25,989 middleware 376 22116 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:44:30,409 middleware 376 21284 Usuario: docente1 - URL: crear_estudiante_docente
+DEBUG 2025-07-01 10:44:30,412 decorators 376 21284 Docente acceso: docente1 a crear_estudiante_docente
+WARNING 2025-07-01 10:44:30,966 middleware 376 21284 URL no encontrada: /docente/crear-estudiante/None
+DEBUG 2025-07-01 10:44:31,068 middleware 376 21284 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:44:31,069 decorators 376 21284 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:44:31,105 middleware 376 1524 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:44:31,105 decorators 376 1524 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:44:32,671 middleware 376 1524 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:46:34,088 middleware 22216 14184 Usuario: docente1 - URL: crear_estudiante_docente
+DEBUG 2025-07-01 10:46:34,090 decorators 22216 14184 Docente acceso: docente1 a crear_estudiante_docente
+WARNING 2025-07-01 10:46:34,705 middleware 22216 14184 URL no encontrada: /docente/crear-estudiante/None
+DEBUG 2025-07-01 10:46:34,804 middleware 22216 14184 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:46:34,804 decorators 22216 14184 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:46:34,852 middleware 22216 14396 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:46:34,853 decorators 22216 14396 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:46:36,449 middleware 22216 14396 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:50:54,594 middleware 22216 14396 Usuario: docente1 - URL: crear_estudiante_docente
+DEBUG 2025-07-01 10:50:54,596 decorators 22216 14396 Docente acceso: docente1 a crear_estudiante_docente
+WARNING 2025-07-01 10:50:55,153 middleware 22216 14396 URL no encontrada: /docente/crear-estudiante/None
+DEBUG 2025-07-01 10:50:55,261 middleware 22216 14396 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:50:55,262 decorators 22216 14396 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:50:55,312 middleware 22216 14184 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:50:55,314 decorators 22216 14184 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:50:56,938 middleware 22216 14184 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:51:02,031 middleware 22216 14184 Usuario: docente1 - URL: crear_estudiante_docente
+DEBUG 2025-07-01 10:51:02,034 decorators 22216 14184 Docente acceso: docente1 a crear_estudiante_docente
+WARNING 2025-07-01 10:51:02,621 middleware 22216 14184 URL no encontrada: /docente/crear-estudiante/None
+DEBUG 2025-07-01 10:51:02,665 middleware 22216 14184 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:51:02,667 decorators 22216 14184 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:51:02,751 middleware 22216 14396 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:51:02,755 decorators 22216 14396 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:51:04,352 middleware 22216 14396 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:51:11,091 middleware 22216 14396 Usuario: docente1 - URL: ajax_datos_estudiante
+DEBUG 2025-07-01 10:51:11,094 decorators 22216 14396 Docente acceso: docente1 a obtener_datos_estudiante
+DEBUG 2025-07-01 10:51:29,727 middleware 22216 14396 Usuario: docente1 - URL: editar_estudiante_docente
+DEBUG 2025-07-01 10:51:29,727 decorators 22216 14396 Docente acceso: docente1 a editar_estudiante_docente
+DEBUG 2025-07-01 10:51:29,769 middleware 22216 14396 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 10:51:29,777 decorators 22216 14396 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-07-01 10:51:29,872 middleware 22216 14396 URL no encontrada: /docente/matriculados/3/None
+DEBUG 2025-07-01 10:51:29,918 middleware 22216 14396 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:51:29,924 decorators 22216 14396 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:51:30,001 middleware 22216 14184 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:51:30,003 decorators 22216 14184 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:51:31,582 middleware 22216 14184 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:52:03,201 middleware 22216 14184 Usuario: docente1 - URL: ajax_datos_estudiante
+DEBUG 2025-07-01 10:52:03,204 decorators 22216 14184 Docente acceso: docente1 a obtener_datos_estudiante
+DEBUG 2025-07-01 10:52:15,282 middleware 22216 14184 Usuario: docente1 - URL: editar_estudiante_docente
+DEBUG 2025-07-01 10:52:15,288 decorators 22216 14184 Docente acceso: docente1 a editar_estudiante_docente
+DEBUG 2025-07-01 10:52:15,330 middleware 22216 14184 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 10:52:15,330 decorators 22216 14184 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-07-01 10:52:15,374 middleware 22216 14184 URL no encontrada: /docente/matriculados/3/None
+DEBUG 2025-07-01 10:52:15,419 middleware 22216 14184 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:52:15,423 decorators 22216 14184 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:52:15,481 middleware 22216 14396 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:52:15,483 decorators 22216 14396 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:52:17,060 middleware 22216 14396 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:54:46,558 middleware 22216 14396 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 10:54:46,558 decorators 22216 14396 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-07-01 10:54:46,622 middleware 22216 14396 URL no encontrada: /docente/matriculados/3/None
+DEBUG 2025-07-01 10:54:46,656 middleware 22216 14396 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:54:46,658 decorators 22216 14396 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:54:46,697 middleware 22216 14184 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:54:46,698 decorators 22216 14184 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:54:48,210 middleware 22216 14184 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:55:13,802 middleware 22216 14184 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 10:55:13,805 decorators 22216 14184 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-07-01 10:55:13,858 middleware 22216 14184 URL no encontrada: /docente/matriculados/3/None
+DEBUG 2025-07-01 10:55:13,911 middleware 22216 14184 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:55:13,911 decorators 22216 14184 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:55:13,958 middleware 22216 14396 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:55:13,959 decorators 22216 14396 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:55:15,523 middleware 22216 14396 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:55:56,588 middleware 24520 31320 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 10:55:56,588 decorators 24520 31320 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-07-01 10:55:56,670 middleware 24520 31320 URL no encontrada: /docente/matriculados/3/None
+DEBUG 2025-07-01 10:55:56,718 middleware 24520 31320 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:55:56,720 decorators 24520 31320 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:55:56,769 middleware 24520 31320 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 10:55:56,770 decorators 24520 31320 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 10:55:58,289 middleware 24520 31320 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 10:56:08,053 middleware 24520 31320 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 10:56:08,070 decorators 24520 31320 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-07-01 10:56:08,084 middleware 24520 772 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-01 11:01:32,188 middleware 24520 8720 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 11:01:32,193 decorators 24520 8720 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-07-01 11:01:32,316 middleware 24520 8720 URL no encontrada: /docente/matriculados/3/None
+WARNING 2025-07-01 11:01:32,373 middleware 24520 8720 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-01 11:01:32,782 middleware 24520 16336 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 11:01:32,784 decorators 24520 16336 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 11:01:32,853 middleware 24520 16336 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 11:01:32,855 decorators 24520 16336 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 11:01:34,204 middleware 24520 16336 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 11:01:37,392 middleware 24520 16336 Usuario: docente1 - URL: ajax_datos_estudiante
+DEBUG 2025-07-01 11:01:37,399 decorators 24520 16336 Docente acceso: docente1 a obtener_datos_estudiante
+DEBUG 2025-07-01 11:01:41,966 middleware 24520 16336 Usuario: docente1 - URL: editar_estudiante_docente
+DEBUG 2025-07-01 11:01:41,966 decorators 24520 16336 Docente acceso: docente1 a editar_estudiante_docente
+DEBUG 2025-07-01 11:01:43,645 middleware 24520 16336 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 11:04:24,045 middleware 3700 24132 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 11:04:24,049 decorators 3700 24132 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-07-01 11:04:24,123 middleware 3700 24132 URL no encontrada: /docente/matriculados/3/None
+DEBUG 2025-07-01 11:04:24,212 middleware 3700 24132 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 11:04:24,214 decorators 3700 24132 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 11:04:24,254 middleware 3700 24132 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 11:04:24,255 decorators 3700 24132 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 11:04:25,784 middleware 3700 24132 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 11:04:27,404 middleware 3700 24132 Usuario: docente1 - URL: ajax_datos_estudiante
+DEBUG 2025-07-01 11:04:27,406 decorators 3700 24132 Docente acceso: docente1 a obtener_datos_estudiante
+DEBUG 2025-07-01 11:04:29,189 middleware 3700 24132 Usuario: docente1 - URL: editar_estudiante_docente
+DEBUG 2025-07-01 11:04:29,189 decorators 3700 24132 Docente acceso: docente1 a editar_estudiante_docente
+WARNING 2025-07-01 11:04:29,280 middleware 3700 24132 URL no encontrada: /editar-estudiante/None
+DEBUG 2025-07-01 11:04:29,320 middleware 3700 24132 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 11:04:29,328 decorators 3700 24132 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 11:04:29,371 middleware 3700 27028 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 11:04:29,371 decorators 3700 27028 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 11:04:30,995 middleware 3700 27028 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 11:04:38,599 middleware 3700 27028 Usuario: docente1 - URL: clase_asignada
+DEBUG 2025-07-01 11:04:38,601 decorators 3700 27028 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-07-01 11:04:38,657 middleware 3700 27028 URL no encontrada: /docente/clase/None
+DEBUG 2025-07-01 11:04:40,233 middleware 3700 27028 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 11:04:40,814 middleware 3700 27028 Usuario: docente1 - URL: matriculados_asignados
+DEBUG 2025-07-01 11:04:40,816 decorators 3700 27028 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-07-01 11:04:40,862 middleware 3700 27028 URL no encontrada: /docente/matriculados/3/None
+DEBUG 2025-07-01 11:04:40,900 middleware 3700 27028 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 11:04:40,900 decorators 3700 27028 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 11:04:40,964 middleware 3700 24132 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 11:04:40,966 decorators 3700 24132 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 11:04:42,487 middleware 3700 24132 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 11:04:50,979 middleware 3700 24132 Usuario: docente1 - URL: eliminar_matricula
+DEBUG 2025-07-01 11:04:50,981 decorators 3700 24132 Docente acceso: docente1 a eliminar_matricula
+DEBUG 2025-07-01 11:04:51,050 middleware 3700 24132 Usuario: docente1 - URL: tabla_matriculados_docente
+DEBUG 2025-07-01 11:04:51,052 decorators 3700 24132 Docente acceso: docente1 a vista_tabla_matriculados_docente
+DEBUG 2025-07-01 11:04:56,502 middleware 3700 24132 Usuario: docente1 - URL: cerrar_sesion
+INFO 2025-07-01 11:04:56,515 loguin_views 3700 24132 Logout exitoso para usuario: docente1
+DEBUG 2025-07-01 11:04:56,528 middleware 3700 24132 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 11:04:58,113 middleware 3700 24132 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 11:05:04,029 middleware 3700 24132 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 11:05:04,794 loguin_views 3700 24132 Login exitoso para usuario: admin1
+DEBUG 2025-07-01 11:05:04,819 middleware 3700 24132 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-01 11:05:04,820 middleware 3700 24132 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-01 11:05:04,822 decorators 3700 24132 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-01 11:05:04,822 core_views 3700 24132 Usuario admin1 accedió al dashboard admin
+WARNING 2025-07-01 11:05:04,908 middleware 3700 24132 URL no encontrada: /core/admin/None
+DEBUG 2025-07-01 11:05:04,956 middleware 3700 24132 Usuario: admin1 - URL: None
+DEBUG 2025-07-01 11:05:04,986 middleware 3700 24132 Usuario: admin1 - URL: login
+DEBUG 2025-07-01 11:05:06,576 middleware 3700 24132 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 11:05:09,547 middleware 3700 24132 Usuario: admin1 - URL: estudiante_index
+DEBUG 2025-07-01 11:05:09,547 decorators 3700 24132 Admin acceso: admin1 a index
+WARNING 2025-07-01 11:05:09,673 middleware 3700 24132 URL no encontrada: /estudiante/None
+DEBUG 2025-07-01 11:05:11,314 middleware 3700 24132 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 11:05:27,194 middleware 3700 24132 Usuario: admin1 - URL: estudiante_eliminar
+DEBUG 2025-07-01 11:05:27,195 decorators 3700 24132 Admin acceso: admin1 a eliminar_estudiante
+DEBUG 2025-07-01 11:05:27,262 middleware 3700 24132 Usuario: admin1 - URL: estudiante_index
+DEBUG 2025-07-01 11:05:27,266 decorators 3700 24132 Admin acceso: admin1 a index
+WARNING 2025-07-01 11:05:27,378 middleware 3700 24132 URL no encontrada: /estudiante/None
+DEBUG 2025-07-01 11:05:29,018 middleware 3700 24132 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 11:05:32,813 middleware 3700 24132 Usuario: admin1 - URL: cerrar_sesion
+INFO 2025-07-01 11:05:32,825 loguin_views 3700 24132 Logout exitoso para usuario: admin1
+DEBUG 2025-07-01 11:05:32,838 middleware 3700 24132 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 11:05:34,428 middleware 3700 24132 Usuario: Anónimo - URL: service_worker

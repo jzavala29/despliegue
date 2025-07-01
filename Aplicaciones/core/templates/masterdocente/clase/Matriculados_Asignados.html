@@ -130,7 +130,7 @@ Clases Docente
               {{ form.cedula.label_tag }}
               {{ form.cedula }}
               {% if form.cedula.errors %}
-              <div class="text-danger">{{ form.cedula.errors.0 }}</div>
+                <div class="text-danger">{{ form.cedula.errors.0 }}</div>
               {% endif %}
             </div>
 
@@ -142,6 +142,9 @@ Clases Docente
             <div class="col-md-6">
               {{ form.fecha_nacimiento.label_tag }}
               {{ form.fecha_nacimiento }}
+              {% if form.fecha_nacimiento.errors %}
+              <div class="text-danger">{{ form.fecha_nacimiento.errors.0 }}</div>
+              {% endif %}
             </div>
 
             <div class="col-md-6">
@@ -170,6 +173,17 @@ Clases Docente
         const modal = new bootstrap.Modal(document.getElementById('modalCrearEstudiante'));
         modal.show();
     });
+</script>
+{% endif %}
+
+{% if estudiante_ya_matriculado %}
+<script>
+  Swal.fire({
+    icon: 'error',
+    title: 'Ya está matriculado',
+    text: 'Este estudiante ya se encuentra matriculado en esta clase.',
+    confirmButtonText: 'Aceptar'
+  });
 </script>
 {% endif %}
 
@@ -273,6 +287,45 @@ Clases Docente
   </div>
 </div>
 
+
+{% if mostrar_modal_editar %}
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const modal = new bootstrap.Modal(document.getElementById('modalEditarEstudiante'));
+    modal.show();
+
+    {% if matricula_id %}
+    // Rellenar los campos con los valores ya enviados (desde Django)
+    document.querySelector('#modalEditarEstudiante input[name="matricula_id"]').value = '{{ matricula_id }}';
+    document.querySelector('#modalEditarEstudiante input[name="nombre"]').value = '{{ form.nombre.value|escapejs }}';
+    document.querySelector('#modalEditarEstudiante input[name="apellido"]').value = '{{ form.apellido.value|escapejs }}';
+    document.querySelector('#modalEditarEstudiante input[name="email"]').value = '{{ form.email.value|escapejs }}';
+    document.querySelector('#modalEditarEstudiante input[name="segundo_nombre"]').value = '{{ form.segundo_nombre.value|escapejs }}';
+    document.querySelector('#modalEditarEstudiante input[name="segundo_apellido"]').value = '{{ form.segundo_apellido.value|escapejs }}';
+    document.querySelector('#modalEditarEstudiante input[name="cedula"]').value = '{{ form.cedula.value|escapejs }}';
+    document.querySelector('#modalEditarEstudiante input[name="telefono"]').value = '{{ form.telefono.value|escapejs }}';
+    document.querySelector('#modalEditarEstudiante input[name="fecha_nacimiento"]').value = '{{ form.fecha_nacimiento.value|escapejs }}';
+    document.querySelector('#modalEditarEstudiante input[name="contacto_emergencia"]').value = '{{ form.contacto_emergencia.value|escapejs }}';
+    document.querySelector('#modalEditarEstudiante input[name="telefono_emergencia"]').value = '{{ form.telefono_emergencia.value|escapejs }}';
+    {% endif %}
+  });
+</script>
+{% endif %}
+
+{% if error_edicion %}
+<script>
+  Swal.fire({
+    icon: 'error',
+    title: 'Error al editar',
+    text: '{{ mensaje_error_edicion }}',
+    confirmButtonText: 'Cerrar'
+  });
+</script>
+{% endif %}
+
+
+
+
 {% comment %} modal para eliminar de esta clase
  <!-- Modal de Confirmación para Eliminar -->
 <div class="modal fade" id="modalEliminarMatricula" tabindex="-1" aria-labelledby="modalEliminarLabel" aria-hidden="true">
@@ -350,7 +403,6 @@ function recargarTablaMatriculados(claseId) {
         });
 }
 
-//funcion para el modal de editar 
 function abrirModalEditar(matriculaId) {
     // Mostrar loading mientras carga los datos
     Swal.fire({
@@ -367,9 +419,8 @@ function abrirModalEditar(matriculaId) {
     fetch(`/ajax/estudiante/${matriculaId}/`)
     .then(response => response.json())
     .then(data => {
-        // Cerrar loading
         Swal.close();
-        
+
         if (data.success) {
             const estudiante = data.data;
             document.querySelector('#modalEditarEstudiante input[name="matricula_id"]').value = estudiante.matricula_id;
@@ -386,7 +437,6 @@ function abrirModalEditar(matriculaId) {
 
             new bootstrap.Modal(document.getElementById('modalEditarEstudiante')).show();
         } else {
-            // Usar SweetAlert en lugar de alert
             Swal.fire({
                 icon: 'error',
                 title: 'Error',
@@ -396,7 +446,6 @@ function abrirModalEditar(matriculaId) {
         }
     })
     .catch(error => {
-        // Cerrar loading y mostrar error
         Swal.close();
         Swal.fire({
             icon: 'error',
@@ -406,6 +455,7 @@ function abrirModalEditar(matriculaId) {
         });
     });
 }
+
 
 //funcion para el modal de eliminacion 
 function abrirModalEliminar(matriculaId) {

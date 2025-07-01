@@ -86,7 +86,6 @@ def crear_estudiante_docente(request):
                     persona = Personas.objects.filter(per_cedula=cedula).first()
 
                     if not user:
-                        # Crear nuevo usuario si no existe
                         user = User.objects.create(
                             username=cedula,
                             email=email,
@@ -98,7 +97,6 @@ def crear_estudiante_docente(request):
                         user.groups.add(grupo_estudiantes)
 
                     if not persona:
-                        # Crear nueva persona si no existe
                         persona = Personas.objects.create(
                             fk_id_usuario=user,
                             per_segundo_nombre=form.cleaned_data['segundo_nombre'].title(),
@@ -108,7 +106,6 @@ def crear_estudiante_docente(request):
                             per_telefono=form.cleaned_data.get('telefono')
                         )
 
-                    # Verificar si ya existe como estudiante
                     estudiante, creado = Estudiantes.objects.get_or_create(
                         fk_id_persona=persona,
                         defaults={
@@ -117,21 +114,22 @@ def crear_estudiante_docente(request):
                         }
                     )
 
-                    # Verificar si ya está matriculado
                     clase = get_object_or_404(Clases, pk=clase_id)
                     ya_matriculado = Matriculas.objects.filter(fk_estudiante=estudiante, fk_clase=clase).exists()
+
                     if not ya_matriculado:
                         Matriculas.objects.create(fk_estudiante=estudiante, fk_clase=clase)
                         messages.success(request, 'Estudiante matriculado correctamente.')
+                        return redirect('matriculados_asignados', clase_id=clase_id)
                     else:
-                        messages.info(request, 'El estudiante ya estaba matriculado en esta clase.')
-
-                    return redirect('matriculados_asignados', clase_id=clase_id)
+                        form.add_error('cedula', 'Este estudiante ya se encuentra matriculado en esta clase.')
+                        estudiante_ya_matriculado = True
+                        raise Exception('Ya matriculado')
 
             except Exception as e:
-                messages.error(request, f'Error al procesar: {e}')
+                pass  # caemos abajo al render con errores
 
-        # Si el formulario es inválido
+        # Renderizar formulario con errores o fallos en la lógica
         clase = get_object_or_404(Clases, pk=clase_id)
         matriculas = Matriculas.objects.filter(fk_clase=clase).select_related('fk_estudiante')
         niveles = Niveles.objects.filter(fk_modulo=clase.fk_modulo).order_by('orden')
@@ -142,9 +140,13 @@ def crear_estudiante_docente(request):
             'clase': clase,
             'matriculas': matriculas,
             'niveles': niveles,
+            'estudiante_ya_matriculado': True
         })
 
-    return redirect('clase_asignada')
+    return redirect('matriculados_asignados', clase_id=clase_id)
+
+
+
 
 
 
@@ -181,9 +183,11 @@ def editar_estudiante_docente(request):
 
     if not matricula_id:
         messages.error(request, "ID de matrícula no recibido.")
-        return redirect('clase_asignada')  # Fallback en caso de error
+        return redirect('clase_asignada')
 
     if form.is_valid():
+        clase_id = form.cleaned_data.get('clase_id')  # ✅ ahora es seguro usar cleaned_data
+
         try:
             with transaction.atomic():
                 matricula = get_object_or_404(Matriculas, pk=matricula_id)
@@ -191,10 +195,22 @@ def editar_estudiante_docente(request):
                 persona = estudiante.fk_id_persona
                 user = persona.fk_id_usuario
 
+                # Validar si la cédula ya existe en otra persona
+                cedula_nueva = form.cleaned_data['cedula']
+                if Personas.objects.exclude(pk=persona.pk).filter(per_cedula=cedula_nueva).exists():
+                    form.add_error('cedula', 'Ya existe otra persona con esta cédula.')
+                    raise Exception("Cédula duplicada")
+
+                # Validar si el email ya está en uso por otro usuario
+                email_nuevo = form.cleaned_data['email']
+                if User.objects.exclude(pk=user.pk).filter(email=email_nuevo).exists():
+                    form.add_error('email', 'Este correo ya está registrado con otro usuario.')
+                    raise Exception("Email duplicado")
+
                 # Actualizar usuario
                 user.first_name = form.cleaned_data['nombre']
                 user.last_name = form.cleaned_data['apellido']
-                user.email = form.cleaned_data['email']
+                user.email = email_nuevo
                 nueva_contraseña = form.cleaned_data.get('password')
                 if nueva_contraseña:
                     user.set_password(nueva_contraseña)
@@ -203,7 +219,7 @@ def editar_estudiante_docente(request):
                 # Actualizar persona
                 persona.per_segundo_nombre = form.cleaned_data['segundo_nombre']
                 persona.per_segundo_apellido = form.cleaned_data['segundo_apellido']
-                persona.per_cedula = form.cleaned_data['cedula']
+                persona.per_cedula = cedula_nueva
                 persona.per_fecha_nacimiento = form.cleaned_data.get('fecha_nacimiento')
                 persona.per_telefono = form.cleaned_data.get('telefono')
                 persona.save()
@@ -214,13 +230,32 @@ def editar_estudiante_docente(request):
                 estudiante.save()
 
                 messages.success(request, "Estudiante actualizado correctamente.")
-        except Exception as e:
-            messages.error(request, f"Error al actualizar estudiante: {str(e)}")
-    else:
-        messages.error(request, "Formulario inválido.")
+                return redirect('matriculados_asignados', clase_id=clase_id)
 
-    clase_id = form.cleaned_data.get('clase_id')
-    return redirect('matriculados_asignados', clase_id=clase_id)
+        except Exception as e:
+            error_mensaje = str(e) or "Error al actualizar estudiante."
+            clase_id = request.POST.get('clase_id')  # fallback por si se necesita más abajo
+
+    else:
+        error_mensaje = "Formulario inválido. Revisa los campos e intenta nuevamente."
+        clase_id = request.POST.get('clase_id')  # ✅ acceso seguro si el form no es válido
+
+    # En caso de error
+    clase = get_object_or_404(Clases, pk=clase_id)
+    matriculas = Matriculas.objects.filter(fk_clase=clase).select_related('fk_estudiante')
+    niveles = Niveles.objects.filter(fk_modulo=clase.fk_modulo).order_by('orden')
+
+    return render(request, 'masterdocente/clase/Matriculados_Asignados.html', {
+        'form': form,
+        'mostrar_modal_editar': True,
+        'error_edicion': True,
+        'mensaje_error_edicion': error_mensaje,
+        'clase': clase,
+        'matriculas': matriculas,
+        'niveles': niveles,
+        'matricula_id': matricula_id
+    })
+
 
 @require_POST
 @docente_required
