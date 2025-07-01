@@ -575,3 +575,31 @@ DEBUG 2025-06-30 18:35:09,651 middleware 9788 19260 Usuario: admin1 - URL: docen
 DEBUG 2025-06-30 18:35:09,653 decorators 9788 19260 Admin acceso: admin1 a index
 WARNING 2025-06-30 18:35:09,726 middleware 9788 19260 URL no encontrada: /docente/None
 DEBUG 2025-06-30 18:35:11,440 middleware 9788 19260 Usuario: admin1 - URL: service_worker
+WARNING 2025-06-30 22:28:21,565 middleware 2556 132 URL no encontrada: /favicon.ico
+DEBUG 2025-06-30 22:29:38,304 middleware 19304 20516 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 22:29:45,535 middleware 19304 20228 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-06-30 22:29:47,423 loguin_views 19304 20228 Login exitoso para usuario: admin1
+DEBUG 2025-06-30 22:29:47,461 middleware 19304 20228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-06-30 22:29:47,473 middleware 19304 20228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-06-30 22:29:47,602 decorators 19304 20228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-06-30 22:29:47,602 core_views 19304 20228 Usuario admin1 accedió al dashboard admin
+WARNING 2025-06-30 22:29:47,799 middleware 19304 20228 URL no encontrada: /core/admin/None
+DEBUG 2025-06-30 22:29:48,031 middleware 19304 15172 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 22:29:48,089 middleware 19304 15712 Usuario: admin1 - URL: None
+DEBUG 2025-06-30 22:29:48,176 middleware 19304 15172 Usuario: admin1 - URL: manifest
+DEBUG 2025-06-30 22:29:48,176 middleware 19304 22360 Usuario: admin1 - URL: login
+DEBUG 2025-06-30 22:29:53,834 middleware 19304 15172 Usuario: admin1 - URL: pdf_dashboard_modulos_admin
+DEBUG 2025-06-30 22:29:53,838 decorators 19304 15172 Admin acceso: admin1 a reporte_dashboard_modulos_admin
+DEBUG 2025-06-30 22:29:55,523 middleware 19304 15172 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 22:30:04,365 middleware 19304 11236 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 22:30:17,369 middleware 19304 15172 Usuario: admin1 - URL: administrador_index
+DEBUG 2025-06-30 22:30:17,377 decorators 19304 15172 Admin acceso: admin1 a index
+WARNING 2025-06-30 22:30:17,534 middleware 19304 15172 URL no encontrada: /administrador/None
+DEBUG 2025-06-30 22:30:18,479 middleware 19304 15172 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 22:30:22,409 middleware 19304 15172 Usuario: admin1 - URL: exportar_administradores
+DEBUG 2025-06-30 22:30:22,417 decorators 19304 15172 Admin acceso: admin1 a exportar_administradores
+DEBUG 2025-06-30 22:30:23,576 middleware 19304 15172 Usuario: admin1 - URL: service_worker
+DEBUG 2025-06-30 22:30:36,197 middleware 19304 15172 Usuario: admin1 - URL: cerrar_sesion
+INFO 2025-06-30 22:30:36,228 loguin_views 19304 15172 Logout exitoso para usuario: admin1
+DEBUG 2025-06-30 22:30:36,246 middleware 19304 15172 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-06-30 22:30:37,262 middleware 19304 15172 Usuario: Anónimo - URL: service_worker
