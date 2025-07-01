@@ -209,7 +209,7 @@
       }
 
     function verIntentos(matriculaId, nivelId) {
-    fetch(`/historial-intentos/?matricula_id=${matriculaId}&nivel_id=${nivelId}`)
+    fetch(`/historial-intentos/admin/?matricula_id=${matriculaId}&nivel_id=${nivelId}`)
         .then(response => response.json())
         .then(data => {
             if (data.success) {
@@ -244,34 +244,51 @@
     new bootstrap.Modal(document.getElementById('modalVidas')).show();
   }
 
+
   document.getElementById('formVidas').addEventListener('submit', function(e) {
-    e.preventDefault();
+  e.preventDefault();
 
-    const csrfToken = document.querySelector('[name=csrfmiddlewaretoken]').value;
-    const formData = new FormData(this);
+  const csrfToken = document.querySelector('[name=csrfmiddlewaretoken]').value;
+  const formData = new FormData(this);
 
-    fetch('{% url "asignar_vidas_docente" %}', {
-      method: 'POST',
-      headers: {
-        'X-CSRFToken': csrfToken
-      },
-      body: formData
-    })
-    .then(response => response.json())
-    .then(data => {
-      if (data.success) {
-        alert(data.message);
+  fetch('{% url "asignar_vidas_admin" %}', {
+    method: 'POST',
+    headers: {
+      'X-CSRFToken': csrfToken
+    },
+    body: formData
+  })
+  .then(response => response.json())
+  .then(data => {
+    if (data.success) {
+      Swal.fire({
+        icon: 'success',
+        title: '¡Éxito!',
+        text: data.message,
+        confirmButtonText: 'Aceptar'
+      }).then(() => {
         bootstrap.Modal.getInstance(document.getElementById('modalVidas')).hide();
-        location.reload(); // Recarga la tabla si deseas
-      } else {
-        alert(data.message || "Error al asignar vidas.");
-      }
-    })
-    .catch(error => {
-      console.error("Error:", error);
-      alert("Ha ocurrido un error inesperado.");
+        location.reload();
+      });
+    } else {
+      Swal.fire({
+        icon: 'error',
+        title: 'Error',
+        text: data.message || "Error al asignar vidas.",
+        confirmButtonText: 'Cerrar'
+      });
+    }
+  })
+  .catch(error => {
+    console.error("Error:", error);
+    Swal.fire({
+      icon: 'error',
+      title: 'Error inesperado',
+      text: 'Ha ocurrido un error inesperado.',
+      confirmButtonText: 'Cerrar'
     });
   });
+});
 </script>
 
 {% endblock %}

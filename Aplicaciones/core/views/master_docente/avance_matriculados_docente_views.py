@@ -1,7 +1,7 @@
 from django.http import JsonResponse
 from django.views.decorators.http import require_GET, require_POST
 from ...models import IntentoNivel, Matriculas, Niveles,Avance_Matriculados, Vidas_Extras
-from ...decorators import docente_required
+from ...decorators import docente_required,admin_required
 
 @require_GET
 @docente_required

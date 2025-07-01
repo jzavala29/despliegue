@@ -575,3 +575,216 @@ DEBUG 2025-06-30 18:35:09,651 middleware 9788 19260 Usuario: admin1 - URL: docen
 DEBUG 2025-06-30 18:35:09,653 decorators 9788 19260 Admin acceso: admin1 a index
 WARNING 2025-06-30 18:35:09,726 middleware 9788 19260 URL no encontrada: /docente/None
 DEBUG 2025-06-30 18:35:11,440 middleware 9788 19260 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 09:37:21,058 middleware 4788 15452 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-01 09:37:21,361 middleware 4788 15452 URL no encontrada: /favicon.ico
+DEBUG 2025-07-01 09:37:22,919 middleware 4788 15452 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 09:37:32,145 middleware 4788 15188 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 09:37:33,738 loguin_views 4788 15188 Login exitoso para usuario: admin1
+DEBUG 2025-07-01 09:37:33,799 middleware 4788 15188 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-01 09:37:33,805 middleware 4788 15188 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-01 09:37:33,811 decorators 4788 15188 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-01 09:37:33,811 core_views 4788 15188 Usuario admin1 accedió al dashboard admin
+WARNING 2025-07-01 09:37:34,017 middleware 4788 15188 URL no encontrada: /core/admin/None
+DEBUG 2025-07-01 09:37:34,206 middleware 4788 15188 Usuario: admin1 - URL: None
+DEBUG 2025-07-01 09:37:34,288 middleware 4788 15188 Usuario: admin1 - URL: login
+DEBUG 2025-07-01 09:37:35,900 middleware 4788 15188 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 09:37:38,601 middleware 4788 15188 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-07-01 09:37:38,606 decorators 4788 15188 Admin acceso: admin1 a index
+WARNING 2025-07-01 09:37:38,752 middleware 4788 15188 URL no encontrada: /modulo/None
+DEBUG 2025-07-01 09:37:40,468 middleware 4788 15188 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 09:37:41,118 middleware 4788 15188 Usuario: admin1 - URL: nivel_index
+DEBUG 2025-07-01 09:37:41,118 decorators 4788 15188 Admin acceso: admin1 a index
+WARNING 2025-07-01 09:37:41,340 middleware 4788 15188 URL no encontrada: /nivel/None
+DEBUG 2025-07-01 09:37:43,090 middleware 4788 15188 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 09:37:45,942 middleware 4788 15188 Usuario: admin1 - URL: clase_index
+DEBUG 2025-07-01 09:37:45,947 decorators 4788 15188 Admin acceso: admin1 a index
+WARNING 2025-07-01 09:37:46,089 middleware 4788 15188 URL no encontrada: /clase/None
+DEBUG 2025-07-01 09:37:47,789 middleware 4788 15188 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 09:37:48,417 middleware 4788 15188 Usuario: admin1 - URL: matricula_index
+DEBUG 2025-07-01 09:37:48,417 decorators 4788 15188 Admin acceso: admin1 a index
+WARNING 2025-07-01 09:37:48,524 middleware 4788 15188 URL no encontrada: /matricula/None
+DEBUG 2025-07-01 09:37:50,191 middleware 4788 15188 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 09:38:02,849 middleware 4788 15188 Usuario: admin1 - URL: avance_index
+DEBUG 2025-07-01 09:38:02,852 decorators 4788 15188 Admin acceso: admin1 a index
+WARNING 2025-07-01 09:38:03,280 middleware 4788 15188 URL no encontrada: /avance/3/None
+DEBUG 2025-07-01 09:38:05,049 middleware 4788 15188 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 09:38:23,313 middleware 4788 15188 Usuario: admin1 - URL: asignar_vidas_docente
+DEBUG 2025-07-01 09:38:23,343 middleware 4788 15188 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-01 09:38:23,369 middleware 4788 15188 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-01 09:38:23,374 middleware 4788 15188 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-01 09:38:23,376 decorators 4788 15188 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-01 09:38:23,376 core_views 4788 15188 Usuario admin1 accedió al dashboard admin
+DEBUG 2025-07-01 09:40:20,709 middleware 20872 12500 Usuario: admin1 - URL: avance_index
+DEBUG 2025-07-01 09:40:20,709 decorators 20872 12500 Admin acceso: admin1 a index
+WARNING 2025-07-01 09:40:20,941 middleware 20872 12500 URL no encontrada: /avance/3/None
+DEBUG 2025-07-01 09:40:22,679 middleware 20872 12500 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 09:40:36,465 middleware 20872 12500 Usuario: admin1 - URL: asignar_vidas_docente
+DEBUG 2025-07-01 09:40:36,465 decorators 20872 12500 Admin acceso: admin1 a asignar_vidas
+DEBUG 2025-07-01 09:40:40,923 middleware 20872 12500 Usuario: admin1 - URL: avance_index
+DEBUG 2025-07-01 09:40:40,931 decorators 20872 12500 Admin acceso: admin1 a index
+WARNING 2025-07-01 09:40:41,318 middleware 20872 12500 URL no encontrada: /avance/3/None
+DEBUG 2025-07-01 09:40:43,047 middleware 20872 12500 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 09:43:01,291 middleware 20872 4940 Usuario: admin1 - URL: historial_intentos
+DEBUG 2025-07-01 09:43:01,315 middleware 20872 4940 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-01 09:43:01,340 middleware 20872 4940 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-01 09:43:01,348 middleware 20872 4940 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-01 09:43:01,348 decorators 20872 4940 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-01 09:43:01,348 core_views 20872 4940 Usuario admin1 accedió al dashboard admin
+DEBUG 2025-07-01 09:43:39,467 middleware 20872 4940 Usuario: admin1 - URL: historial_intentos
+DEBUG 2025-07-01 09:43:39,497 middleware 20872 4940 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-01 09:43:39,535 middleware 20872 4940 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-01 09:43:39,539 middleware 20872 4940 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-01 09:43:39,544 decorators 20872 4940 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-01 09:43:39,546 core_views 20872 4940 Usuario admin1 accedió al dashboard admin
+DEBUG 2025-07-01 09:43:43,426 middleware 20872 4940 Usuario: admin1 - URL: avance_index
+DEBUG 2025-07-01 09:43:43,428 decorators 20872 4940 Admin acceso: admin1 a index
+WARNING 2025-07-01 09:43:43,609 middleware 20872 4940 URL no encontrada: /avance/3/None
+DEBUG 2025-07-01 09:43:45,412 middleware 20872 4940 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 09:43:46,164 middleware 20872 4940 Usuario: admin1 - URL: historial_intentos
+DEBUG 2025-07-01 09:43:46,182 middleware 20872 4940 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-01 09:43:46,208 middleware 20872 4940 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-01 09:43:46,209 middleware 20872 4940 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-01 09:43:46,209 decorators 20872 4940 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-01 09:43:46,214 core_views 20872 4940 Usuario admin1 accedió al dashboard admin
+DEBUG 2025-07-01 09:44:00,494 middleware 20872 4940 Usuario: admin1 - URL: historial_intentos
+DEBUG 2025-07-01 09:44:00,512 middleware 20872 4940 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-01 09:44:00,531 middleware 20872 4940 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-01 09:44:00,535 middleware 20872 4940 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-01 09:44:00,537 decorators 20872 4940 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-01 09:44:00,538 core_views 20872 4940 Usuario admin1 accedió al dashboard admin
+DEBUG 2025-07-01 09:44:06,959 middleware 20872 4940 Usuario: admin1 - URL: avance_index
+DEBUG 2025-07-01 09:44:06,959 decorators 20872 4940 Admin acceso: admin1 a index
+WARNING 2025-07-01 09:44:07,177 middleware 20872 4940 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-01 09:44:12,778 middleware 20872 25504 Usuario: admin1 - URL: historial_intentos
+DEBUG 2025-07-01 09:44:12,806 middleware 20872 25504 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-01 09:44:12,838 middleware 20872 25504 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-01 09:44:12,838 middleware 20872 25504 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-01 09:44:12,843 decorators 20872 25504 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-01 09:44:12,843 core_views 20872 25504 Usuario admin1 accedió al dashboard admin
+DEBUG 2025-07-01 09:44:59,847 middleware 20872 25504 Usuario: admin1 - URL: cerrar_sesion
+INFO 2025-07-01 09:44:59,860 loguin_views 20872 25504 Logout exitoso para usuario: admin1
+DEBUG 2025-07-01 09:44:59,875 middleware 20872 25504 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 09:45:01,504 middleware 20872 25504 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 09:45:12,294 middleware 20872 25504 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 09:45:13,045 loguin_views 20872 25504 Login exitoso para usuario: docente1
+DEBUG 2025-07-01 09:45:13,071 middleware 20872 25504 Usuario: docente1 - URL: core_docente
+DEBUG 2025-07-01 09:45:13,071 middleware 20872 25504 Usuario docente1 con grupos ['Docentes'] accediendo a core_docente
+DEBUG 2025-07-01 09:45:13,071 decorators 20872 25504 Docente acceso: docente1 a dashboard_docente
+WARNING 2025-07-01 09:45:13,161 middleware 20872 25504 URL no encontrada: /core/docente/None
+DEBUG 2025-07-01 09:45:13,216 middleware 20872 25504 Usuario: docente1 - URL: obtener_datos_dashboard
+DEBUG 2025-07-01 09:45:13,219 decorators 20872 25504 Docente acceso: docente1 a obtener_datos_dashboard
+DEBUG 2025-07-01 09:45:14,874 middleware 20872 25504 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 09:45:15,180 middleware 20872 25504 Usuario: docente1 - URL: clase_asignada
+DEBUG 2025-07-01 09:45:15,188 decorators 20872 25504 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-07-01 09:45:15,251 middleware 20872 25504 URL no encontrada: /docente/clase/None
+DEBUG 2025-07-01 09:45:16,883 middleware 20872 25504 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 09:45:16,965 middleware 20872 25504 Usuario: docente1 - URL: ver_notas_estudiantes
+DEBUG 2025-07-01 09:45:16,970 decorators 20872 25504 Docente acceso: docente1 a ver_notas_estudiantes
+WARNING 2025-07-01 09:45:17,362 middleware 20872 25504 URL no encontrada: /docente/clase/3/notas/None
+DEBUG 2025-07-01 09:45:19,053 middleware 20872 25504 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 09:45:21,573 middleware 20872 25504 Usuario: docente1 - URL: historial_intentos
+DEBUG 2025-07-01 09:45:21,573 decorators 20872 25504 Docente acceso: docente1 a historial_intentos
+DEBUG 2025-07-01 09:45:23,944 middleware 20872 25504 Usuario: docente1 - URL: clase_asignada
+DEBUG 2025-07-01 09:45:23,947 decorators 20872 25504 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-07-01 09:45:24,017 middleware 20872 25504 URL no encontrada: /docente/clase/None
+DEBUG 2025-07-01 09:45:25,543 middleware 20872 25504 Usuario: docente1 - URL: docente_ver_niveles_modulo
+DEBUG 2025-07-01 09:45:25,543 decorators 20872 25504 Docente acceso: docente1 a docente_ver_niveles_modulo
+WARNING 2025-07-01 09:45:25,601 middleware 20872 25504 URL no encontrada: /docente/modulo/1/niveles/None
+DEBUG 2025-07-01 09:45:25,633 middleware 20872 25504 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 09:45:27,194 middleware 20872 25504 Usuario: docente1 - URL: docente_probar_nivel
+DEBUG 2025-07-01 09:45:27,194 decorators 20872 25504 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-07-01 09:45:27,262 middleware 20872 25504 URL no encontrada: /docente/nivel/3/probar/None
+DEBUG 2025-07-01 09:45:27,315 middleware 20872 25504 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 09:45:29,500 middleware 20872 25504 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 09:45:42,441 middleware 20872 25504 Usuario: docente1 - URL: docente_ver_niveles_modulo
+DEBUG 2025-07-01 09:45:42,444 decorators 20872 25504 Docente acceso: docente1 a docente_ver_niveles_modulo
+WARNING 2025-07-01 09:45:42,524 middleware 20872 25504 URL no encontrada: /docente/modulo/1/niveles/None
+DEBUG 2025-07-01 09:45:44,175 middleware 20872 25504 Usuario: docente1 - URL: service_worker
+DEBUG 2025-07-01 09:48:18,490 middleware 20872 25504 Usuario: docente1 - URL: cerrar_sesion
+INFO 2025-07-01 09:48:18,498 loguin_views 20872 25504 Logout exitoso para usuario: docente1
+DEBUG 2025-07-01 09:48:18,514 middleware 20872 25504 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 09:48:20,141 middleware 20872 25504 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 09:48:25,723 middleware 20872 25504 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 09:48:26,472 loguin_views 20872 25504 Login exitoso para usuario: admin1
+DEBUG 2025-07-01 09:48:26,496 middleware 20872 25504 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-01 09:48:26,496 middleware 20872 25504 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-01 09:48:26,496 decorators 20872 25504 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-01 09:48:26,496 core_views 20872 25504 Usuario admin1 accedió al dashboard admin
+WARNING 2025-07-01 09:48:26,563 middleware 20872 25504 URL no encontrada: /core/admin/None
+DEBUG 2025-07-01 09:48:26,641 middleware 20872 25504 Usuario: admin1 - URL: None
+DEBUG 2025-07-01 09:48:26,659 middleware 20872 25504 Usuario: admin1 - URL: login
+DEBUG 2025-07-01 09:48:28,260 middleware 20872 25504 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 09:48:30,562 middleware 20872 25504 Usuario: admin1 - URL: nivel_index
+DEBUG 2025-07-01 09:48:30,564 decorators 20872 25504 Admin acceso: admin1 a index
+WARNING 2025-07-01 09:48:30,650 middleware 20872 25504 URL no encontrada: /nivel/None
+DEBUG 2025-07-01 09:48:32,345 middleware 20872 25504 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 09:59:40,296 middleware 22100 31776 Usuario: admin1 - URL: matricula_index
+DEBUG 2025-07-01 09:59:40,296 decorators 22100 31776 Admin acceso: admin1 a index
+WARNING 2025-07-01 09:59:40,421 middleware 22100 31776 URL no encontrada: /matricula/None
+DEBUG 2025-07-01 09:59:42,051 middleware 22100 31776 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 09:59:53,135 middleware 22100 31776 Usuario: admin1 - URL: avance_index
+DEBUG 2025-07-01 09:59:53,137 decorators 22100 31776 Admin acceso: admin1 a index
+WARNING 2025-07-01 09:59:53,244 middleware 22100 31776 URL no encontrada: /avance/3/None
+DEBUG 2025-07-01 09:59:54,960 middleware 22100 31776 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 10:00:39,578 middleware 22100 31776 Usuario: admin1 - URL: avance_index
+DEBUG 2025-07-01 10:00:39,581 decorators 22100 31776 Admin acceso: admin1 a index
+DEBUG 2025-07-01 10:00:42,002 middleware 22100 31776 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 10:01:16,842 middleware 11588 19140 Usuario: admin1 - URL: avance_index
+DEBUG 2025-07-01 10:01:16,842 decorators 11588 19140 Admin acceso: admin1 a index
+WARNING 2025-07-01 10:01:16,984 middleware 11588 19140 URL no encontrada: /avance/3/None
+DEBUG 2025-07-01 10:01:18,709 middleware 11588 19140 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 10:01:28,547 middleware 11588 19140 Usuario: admin1 - URL: asignar_vidas_admin
+DEBUG 2025-07-01 10:01:28,547 decorators 11588 19140 Admin acceso: admin1 a asignar_vidas_admin
+DEBUG 2025-07-01 10:01:30,509 middleware 11588 19140 Usuario: admin1 - URL: avance_index
+DEBUG 2025-07-01 10:01:30,509 decorators 11588 19140 Admin acceso: admin1 a index
+WARNING 2025-07-01 10:01:30,703 middleware 11588 19140 URL no encontrada: /avance/3/None
+DEBUG 2025-07-01 10:01:32,394 middleware 11588 19140 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 10:04:51,894 middleware 11588 19140 Usuario: admin1 - URL: avance_index
+DEBUG 2025-07-01 10:04:51,896 decorators 11588 19140 Admin acceso: admin1 a index
+WARNING 2025-07-01 10:04:51,989 middleware 11588 19140 URL no encontrada: /avance/3/None
+DEBUG 2025-07-01 10:04:53,689 middleware 11588 19140 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 10:05:02,169 middleware 11588 19140 Usuario: admin1 - URL: asignar_vidas_admin
+DEBUG 2025-07-01 10:05:02,172 decorators 11588 19140 Admin acceso: admin1 a asignar_vidas_admin
+DEBUG 2025-07-01 10:05:04,866 middleware 11588 19140 Usuario: admin1 - URL: avance_index
+DEBUG 2025-07-01 10:05:04,870 decorators 11588 19140 Admin acceso: admin1 a index
+WARNING 2025-07-01 10:05:05,075 middleware 11588 19140 URL no encontrada: /avance/3/None
+DEBUG 2025-07-01 10:05:06,723 middleware 11588 19140 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 10:05:13,863 middleware 11588 19140 Usuario: admin1 - URL: historial_intentos
+DEBUG 2025-07-01 10:05:13,889 middleware 11588 19140 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-01 10:05:13,912 middleware 11588 19140 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-01 10:05:13,912 middleware 11588 19140 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-01 10:05:13,922 decorators 11588 19140 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-01 10:05:13,922 core_views 11588 19140 Usuario admin1 accedió al dashboard admin
+DEBUG 2025-07-01 10:06:16,370 middleware 11588 19140 Usuario: admin1 - URL: avance_index
+DEBUG 2025-07-01 10:06:16,371 decorators 11588 19140 Admin acceso: admin1 a index
+WARNING 2025-07-01 10:06:16,481 middleware 11588 19140 URL no encontrada: /avance/3/None
+DEBUG 2025-07-01 10:06:18,205 middleware 11588 19140 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 10:07:15,106 middleware 11588 30148 Usuario: admin1 - URL: avance_index
+DEBUG 2025-07-01 10:07:15,106 decorators 11588 30148 Admin acceso: admin1 a index
+WARNING 2025-07-01 10:07:15,237 middleware 11588 30148 URL no encontrada: /avance/3/None
+DEBUG 2025-07-01 10:07:16,989 middleware 11588 30148 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 10:07:20,067 middleware 11588 30148 Usuario: admin1 - URL: historial_intentos_admin
+DEBUG 2025-07-01 10:07:20,071 decorators 11588 30148 Admin acceso: admin1 a historial_intentos_admin
+DEBUG 2025-07-01 10:07:25,882 middleware 11588 30148 Usuario: admin1 - URL: historial_intentos_admin
+DEBUG 2025-07-01 10:07:25,888 decorators 11588 30148 Admin acceso: admin1 a historial_intentos_admin
+DEBUG 2025-07-01 10:07:29,022 middleware 11588 30148 Usuario: admin1 - URL: reporte_intento_individual_admin
+DEBUG 2025-07-01 10:07:29,022 decorators 11588 30148 Admin acceso: admin1 a generar_reporte_intento_individual_admin_pdf
+DEBUG 2025-07-01 10:07:31,296 middleware 11588 30148 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 10:07:34,906 middleware 11588 30148 Usuario: admin1 - URL: avance_index
+DEBUG 2025-07-01 10:07:34,906 decorators 11588 30148 Admin acceso: admin1 a index
+WARNING 2025-07-01 10:07:35,345 middleware 11588 30148 URL no encontrada: /avance/3/None
+DEBUG 2025-07-01 10:07:36,954 middleware 11588 30148 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 10:08:03,577 middleware 11588 30148 Usuario: admin1 - URL: matricula_index
+DEBUG 2025-07-01 10:08:03,580 decorators 11588 30148 Admin acceso: admin1 a index
+WARNING 2025-07-01 10:08:03,615 middleware 11588 30148 URL no encontrada: /matricula/None
+DEBUG 2025-07-01 10:08:04,922 middleware 11588 30148 Usuario: admin1 - URL: matricula_detalle
+DEBUG 2025-07-01 10:08:04,923 decorators 11588 30148 Admin acceso: admin1 a detalle
+WARNING 2025-07-01 10:08:05,001 middleware 11588 30148 URL no encontrada: /matricula/detalle/None
+DEBUG 2025-07-01 10:08:05,038 middleware 11588 30148 Usuario: admin1 - URL: matricula_listado
+DEBUG 2025-07-01 10:08:05,041 decorators 11588 30148 Admin acceso: admin1 a vista_tabla_matriculados
+DEBUG 2025-07-01 10:08:05,209 middleware 11588 30148 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 10:08:06,614 middleware 11588 30148 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 10:08:50,167 middleware 11588 30148 Usuario: admin1 - URL: cerrar_sesion
+INFO 2025-07-01 10:08:50,179 loguin_views 11588 30148 Logout exitoso para usuario: admin1
+DEBUG 2025-07-01 10:08:50,194 middleware 11588 30148 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 10:08:51,823 middleware 11588 30148 Usuario: Anónimo - URL: service_worker
