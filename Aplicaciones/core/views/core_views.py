@@ -57,9 +57,7 @@ def obtener_datos_admin(request):
     """Obtener datos para gráficos del dashboard admin"""
     try:
         logger.debug(f"Usuario {request.user.username} solicitando datos admin")
-        
-        modulo_id = request.GET.get('modulo_id')
-        
+        modulo_id = request.GET.get('modulo_id') # ID del modulo seleccionado
         # Validar modulo_id si se proporciona
         if modulo_id:
             try:
@@ -70,26 +68,24 @@ def obtener_datos_admin(request):
                 return JsonResponse({'error': 'ID de módulo inválido'}, status=400)
         else:
             clases = Clases.objects.all()
-
         labels, docentes, values = [], [], []
         total, count = 0, 0
-
-        for c in clases:
+        for clase in clases:
             try:
                 # Promedio de la clase
                 prom = Avance_Matriculados.objects.filter(
-                    fk_matricula__fk_clase=c
+                    fk_matricula__fk_clase=clase
                 ).aggregate(promedio=Avg('avm_nota_final'))['promedio']
                 
                 if prom is not None:
-                    labels.append(c.cla_nombre)
+                    labels.append(clase.cla_nombre)
                     # Verificar que el docente y sus relaciones existan
-                    if hasattr(c, 'fk_docente') and c.fk_docente:
-                        if hasattr(c.fk_docente, 'fk_id_persona') and c.fk_docente.fk_id_persona:
-                            if hasattr(c.fk_docente.fk_id_persona, 'fk_id_usuario') and c.fk_docente.fk_id_persona.fk_id_usuario:
-                                docente_nombre = c.fk_docente.fk_id_persona.fk_id_usuario.get_full_name()
+                    if hasattr(clase, 'fk_docente') and clase.fk_docente:
+                        if hasattr(clase.fk_docente, 'fk_id_persona') and clase.fk_docente.fk_id_persona:
+                            if hasattr(clase.fk_docente.fk_id_persona, 'fk_id_usuario') and clase.fk_docente.fk_id_persona.fk_id_usuario:
+                                docente_nombre = clase.fk_docente.fk_id_persona.fk_id_usuario.get_full_name()
                                 if not docente_nombre:
-                                    docente_nombre = c.fk_docente.fk_id_persona.fk_id_usuario.username
+                                    docente_nombre = clase.fk_docente.fk_id_persona.fk_id_usuario.username
                             else:
                                 docente_nombre = "Sin usuario asignado"
                         else:
@@ -100,14 +96,11 @@ def obtener_datos_admin(request):
                     docentes.append(docente_nombre)
                     values.append(round(prom, 2))
                     total += prom
-                    count += 1
-                    
+                    count += 1    
             except Exception as e:
-                logger.warning(f"Error procesando clase {c.id}: {e}")
+                logger.warning(f"Error procesando clase {clase.id}: {e}")
                 continue
-
         promedio_general = round(total / count, 2) if count else 0
-
         response_data = {
             'labels': labels,
             'docentes': docentes,
@@ -115,10 +108,8 @@ def obtener_datos_admin(request):
             'promedio_general': promedio_general,
             'total_clases': count
         }
-        
         logger.debug(f"Datos enviados: {len(labels)} clases procesadas")
         return JsonResponse(response_data)
-        
     except Exception as e:
         logger.error(f"Error en obtener_datos_admin: {e}")
         return JsonResponse({'error': 'Error interno del servidor'}, status=500)
