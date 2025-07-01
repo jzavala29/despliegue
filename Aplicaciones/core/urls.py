@@ -32,6 +32,7 @@ from .views.master_estudiante import estudiante_modulo_views
 #REPORTE-HISTORIAL
 from .views.reportehistorial import historial_intentos_views
 #REPORTE ADMIN
+from .views.reportehistorial  import reporte_dashboard_admin_views
 from .views.reportehistorial import reportes_docente_para_admin_views
 from .views import avance_matriculados_admin_views # para ver y asiganr vidas
 #PWA
@@ -144,7 +145,7 @@ urlpatterns = [
 
     
     
-    ########################################VISTA DOCENTE###################################
+    ########################################VISTA DOCENTE######################################
     # Vista Inicial del Docente
     path('core/docente/', core_docente_views.dashboard_docente, name='core_docente'),
     # Vista Editar Perfil del Docente
@@ -165,6 +166,10 @@ urlpatterns = [
     path('historial-intentos/', avance_matriculados_docente_views.historial_intentos, name='historial_intentos'),
     path('asignar-vidas/', avance_matriculados_docente_views.asignar_vidas, name='asignar_vidas_docente'),
 
+    ########################################REPORTES ADMIN######################################
+    # Metodo para generar un reporte pdf de los dashboards, filtrado de modulos
+    path('pdf/promedio/modulos/',reporte_dashboard_admin_views.reporte_dashboard_modulos_admin, name='pdf_dashboard_modulos_admin'),
+
     #VISTA DE REPORTES DE AVANCES DE LOS ESTUDIANTES PARA EL DOCENTE
     path('pdf/nivel/<int:clase_id>/<int:nivel_id>/', reportes_docente.generar_pdf_nivel, name='pdf_nivel'),
     path('pdf/general/<int:clase_id>/', reportes_docente.generar_pdf_general, name='pdf_general'),
@@ -175,6 +180,7 @@ urlpatterns = [
     
     path('pdf/nivel/admin/<int:clase_id>/<int:nivel_id>/', reportes_docente_para_admin_views.generar_pdf_nivel_admin, name='pdf_nivel_admin'),
     path('pdf/general/admin/<int:clase_id>/', reportes_docente_para_admin_views.generar_pdf_general_admin, name='pdf_general_admin'),
+  
   
 
 
