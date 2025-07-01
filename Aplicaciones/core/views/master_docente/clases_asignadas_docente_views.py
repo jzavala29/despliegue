@@ -224,18 +224,14 @@ def editar_estudiante_docente(request):
 
 @require_POST
 @docente_required
-def eliminar_matricula(request):
-    matricula_id = request.POST.get('matricula_id')
-    clase_id = request.POST.get('clase_id')
-
+def eliminar_matricula(request, matricula_id):
     try:
         matricula = Matriculas.objects.get(pk=matricula_id)
+        clase_id = matricula.fk_clase.pk  # Recuperamos antes de eliminar
         matricula.delete()
-        messages.success(request, 'Estudiante eliminado correctamente de la clase.')
+        return JsonResponse({'success': True, 'message': 'Estudiante eliminado correctamente de la clase.', 'clase_id': clase_id})
     except Matriculas.DoesNotExist:
-        messages.error(request, 'No se pudo eliminar: matrícula no encontrada.')
-
-    return redirect('matriculados_asignados', clase_id=clase_id)
+        return JsonResponse({'success': False, 'message': 'No se pudo eliminar: matrícula no encontrada.'})
 
 
 
@@ -243,171 +239,210 @@ def eliminar_matricula(request):
 @csrf_exempt
 @docente_required
 def importar_estudiantes_excel_docente(request):
-    # Verificar método y archivo
-    if request.method != 'POST':
-        return JsonResponse({'success': False, 'message': 'Método no permitido'})
-    
-    if not request.FILES.get('archivo'):
-        return JsonResponse({'success': False, 'message': 'No se ha seleccionado ningún archivo'})
-    
-    try:
-        archivo_excel = request.FILES['archivo']
-        cla_id = request.POST.get('cla_id')
-        
-        # Verificar que cla_id existe
-        if not cla_id:
-            return JsonResponse({'success': False, 'message': 'ID de clase no proporcionado'})
-        
-        clase = get_object_or_404(Clases, pk=cla_id)
-        
-        # Verificar que el archivo es Excel
-        if not archivo_excel.name.endswith(('.xlsx', '.xls')):
-            return JsonResponse({'success': False, 'message': 'El archivo debe ser un Excel (.xlsx o .xls)'})
-        
-        # Leer el archivo Excel
+    if request.method == 'POST' and request.FILES.get('archivo'):
         try:
+            archivo_excel = request.FILES['archivo']
+            cla_id = request.POST.get('cla_id')
+
+            print(f"DEBUG: cla_id recibido: {cla_id}")
+
+            if not cla_id:
+                return JsonResponse({'success': False, 'message': 'ID de clase no proporcionado'})
+
+            try:
+                clase = Clases.objects.get(pk=cla_id)
+                print(f"DEBUG: Clase encontrada: {clase} (ID: {clase.pk})")
+            except Clases.DoesNotExist:
+                return JsonResponse({'success': False, 'message': f'Clase con ID {cla_id} no existe'})
+
+            if not archivo_excel.name.endswith(('.xlsx', '.xls')):
+                return JsonResponse({'success': False, 'message': 'El archivo debe ser un Excel (.xlsx o .xls)'})
+
             df = pd.read_excel(archivo_excel, dtype=str)
-            
+
+            if df.empty:
+                return JsonResponse({'success': False, 'message': 'El archivo Excel está vacío'})
+
+            print(f"DEBUG: Columnas en Excel: {list(df.columns)}")
+            print(f"DEBUG: Número de filas: {len(df)}")
+
+            columnas_necesarias = ['cedula', 'nombre', 'apellido']
+            for columna in columnas_necesarias:
+                if columna not in df.columns:
+                    return JsonResponse({'success': False, 'message': f'Falta la columna: {columna}'})
+
         except Exception as e:
-            
-            return JsonResponse({'success': False, 'message': f'Error al leer el archivo Excel: {str(e)}'})
-        
-        # Verificar que el DataFrame no esté vacío
-        if df.empty:
-            return JsonResponse({'success': False, 'message': 'El archivo Excel está vacío'})
-        
-        # Verificar columnas requeridas
-        columnas_requeridas = ['cedula', 'nombre', 'apellido']
-        columnas_faltantes = [col for col in columnas_requeridas if col not in df.columns]
-        if columnas_faltantes:
-            return JsonResponse({
-                'success': False, 
-                'message': f'Faltan las siguientes columnas en el Excel: {", ".join(columnas_faltantes)}'
-            })
-        
+            print(f"DEBUG: Error al leer archivo: {str(e)}")
+            return JsonResponse({'success': False, 'message': f'Error al leer el archivo: {str(e)}'})
+
         duplicados = []
+        errores = []
+        registros_temporales = []
         agregados = 0
         matriculados_existentes = 0
-        
+        cedulas_excel = []
+        emails_excel = []
+
         for index, row in df.iterrows():
-            try:
-                # Procesar datos de la fila
-                nombre = str(row.get('nombre', '')).strip().title()
-                apellido = str(row.get('apellido', '')).strip().title()
-                segundo_nombre = str(row.get('segundo_nombre', '')).strip().title()
-                segundo_apellido = str(row.get('segundo_apellido', '')).strip().title()
-                cedula = str(row.get('cedula', '')).strip().replace('.', '').replace(',', '')
-                telefono = str(row.get('telefono', '')).strip().replace('.', '').replace(',', '')
-                email = str(row.get('email', f"{cedula}@example.com")).strip()
-                
-                
-                
-                # Validar datos mínimos
-                if not nombre or not apellido:
-                    duplicados.append(f"Fila {index + 2} - Nombre y apellido son obligatorios")
-                    continue
-                
-                # Validar cédula
-                if len(cedula) < 5 or not cedula.isdigit():
-                    duplicados.append(f"Fila {index + 2} - Cédula inválida: {cedula}")
-                    continue
-                
-                # Usar transacción para cada fila
-                try:
-                    with transaction.atomic():
-                        # Verificar si el usuario ya existe
-                        usuario_existente = User.objects.filter(username=cedula).first()
-                        
-                        if usuario_existente:
-                            # El usuario ya existe, buscar si tiene persona y estudiante
-                            try:
-                                persona = Personas.objects.get(fk_id_usuario=usuario_existente)
-                                estudiante = Estudiantes.objects.get(fk_id_persona=persona)
-                                
-                                # Verificar si ya está matriculado en esta clase
-                                if Matriculas.objects.filter(fk_clase=clase, fk_estudiante=estudiante).exists():
-                                    duplicados.append(f"Fila {index + 2} - Estudiante ya matriculado en esta clase")
-                                    continue
-                                else:
-                                    # Matricular estudiante existente
-                                    Matriculas.objects.create(fk_clase=clase, fk_estudiante=estudiante)
-                                    matriculados_existentes += 1
-                                   
-                                    continue
-                                    
-                            except (Personas.DoesNotExist, Estudiantes.DoesNotExist):
-                                duplicados.append(f"Fila {index + 2} - Usuario existe pero no tiene perfil de estudiante completo")
-                                continue
-                        
-                        # Verificar si existe persona con esta cédula pero sin usuario
-                        persona_existente = Personas.objects.filter(per_cedula=cedula).first()
-                        
-                        if persona_existente and persona_existente.fk_id_usuario is None:
-                            duplicados.append(f"Fila {index + 2} - Existe persona con esta cédula sin usuario asociado")
-                            continue
-                        elif persona_existente and persona_existente.fk_id_usuario:
-                            duplicados.append(f"Fila {index + 2} - Persona ya existe con usuario")
-                            continue
-                        
-                        # Crear nuevo usuario, persona y estudiante
-                        # Crear usuario
-                        usuario = User.objects.create_user(
-                            username=cedula,
-                            first_name=nombre,
-                            last_name=apellido,
-                            email=email,
-                            password=cedula
-                        )
-                        
-                        # Asignar al grupo de estudiantes
-                        grupo_estudiantes, _ = Group.objects.get_or_create(name="Estudiantes")
-                        usuario.groups.add(grupo_estudiantes)
-                        
-                        # Crear persona
-                        persona = Personas.objects.create(
-                            fk_id_usuario=usuario,
-                            per_segundo_nombre=segundo_nombre,
-                            per_segundo_apellido=segundo_apellido,
-                            per_cedula=cedula,
-                            per_telefono=telefono,
-                            per_fecha_nacimiento=None
-                        )
-                        
-                        # Crear estudiante
-                        estudiante = Estudiantes.objects.create(fk_id_persona=persona)
-                        
-                        # Matricular en la clase
-                        Matriculas.objects.create(fk_clase=clase, fk_estudiante=estudiante)
-                        
-                        agregados += 1
-                        
-                        
-                except IntegrityError as ie:
-                    # Error de integridad (usuario duplicado, etc.)
-                    duplicados.append(f"Fila {index + 2} - Error de integridad: Usuario o cédula ya existe")
-                    
-                    continue
-            
-            except Exception as e:
-                duplicados.append(f"Fila {index + 2} - Error inesperado: {str(e)}")
-                
+            nombre = str(row.get('nombre', '')).strip().title()
+            apellido = str(row.get('apellido', '')).strip().title()
+            segundo_nombre = str(row.get('segundo_nombre', '')).strip().title()
+            segundo_apellido = str(row.get('segundo_apellido', '')).strip().title()
+            cedula = str(row.get('cedula', '')).strip().replace('.', '').replace(',', '')
+            telefono = str(row.get('telefono', '')).strip().replace('.', '').replace(',', '')
+            email = row.get('email', f"{cedula}@example.com").strip()
+
+            fila_actual = index + 2
+
+            print(f"DEBUG Fila {fila_actual}: {nombre} {apellido} - Cédula: {cedula}")
+
+            if not nombre or not apellido:
+                errores.append({
+                    'fila': fila_actual,
+                    'errores_usuario': [],
+                    'errores_persona': ["Nombre y apellido son obligatorios"]
+                })
                 continue
-        
-        # Preparar mensaje de respuesta
-        mensaje = f"{agregados} estudiante(s) nuevo(s) importado(s).\n{matriculados_existentes} estudiante(s) existentes fueron matriculados."
-        
-        if duplicados:
-            mensaje += f"\n{len(duplicados)} advertencia(s):\n" + "\n".join(duplicados)
-        
-       
-        
-        return JsonResponse({'success': True, 'message': mensaje})
-    
-    except Exception as e:
-        
-        return JsonResponse({'success': False, 'message': f'Error interno del servidor: {str(e)}'})
-    
-    # Esta línea nunca debería ejecutarse, pero por seguridad
+
+            if len(cedula) < 5 or not cedula.isdigit():
+                errores.append({
+                    'fila': fila_actual,
+                    'errores_usuario': [],
+                    'errores_persona': [f"Cédula inválida: {cedula}"]
+                })
+                continue
+
+            usuario_existente = User.objects.filter(username=cedula).first()
+            if usuario_existente:
+                try:
+                    persona = Personas.objects.get(fk_id_usuario=usuario_existente)
+                    estudiante = Estudiantes.objects.get(fk_id_persona=persona)
+
+                    if Matriculas.objects.filter(fk_clase=clase, fk_estudiante=estudiante).exists():
+                        duplicados.append(f"Fila {fila_actual} - Estudiante ya matriculado en esta clase: {cedula}")
+                        continue
+                    else:
+                        Matriculas.objects.create(fk_clase=clase, fk_estudiante=estudiante)
+                        matriculados_existentes += 1
+                        continue
+
+                except (Personas.DoesNotExist, Estudiantes.DoesNotExist):
+                    duplicados.append(f"Fila {fila_actual} - Usuario existe pero no tiene perfil completo: {cedula}")
+                    continue
+
+            persona_existente = Personas.objects.filter(per_cedula=cedula).first()
+            if persona_existente:
+                if persona_existente.fk_id_usuario is None:
+                    duplicados.append(f"Fila {fila_actual} - Persona con cédula sin usuario: {cedula}")
+                else:
+                    duplicados.append(f"Fila {fila_actual} - Persona ya existe con usuario: {cedula}")
+                continue
+
+            if cedula in cedulas_excel:
+                duplicados.append(f"Fila {fila_actual} - Cédula duplicada en Excel: {cedula}")
+                continue
+            if email in emails_excel:
+                duplicados.append(f"Fila {fila_actual} - Email duplicado en Excel: {email}")
+                continue
+
+            cedulas_excel.append(cedula)
+            emails_excel.append(email)
+
+            user_data = {
+                'username': cedula,
+                'first_name': nombre,
+                'last_name': apellido,
+                'email': email,
+            }
+
+            persona_data = {
+                'per_segundo_nombre': segundo_nombre,
+                'per_segundo_apellido': segundo_apellido,
+                'per_cedula': cedula,
+                'per_telefono': telefono,
+                'per_fecha_nacimiento': None
+            }
+
+            registros_temporales.append({
+                'user_data': user_data,
+                'persona_data': persona_data,
+                'fila': fila_actual
+            })
+
+        if duplicados or errores:
+            mensaje_partes = []
+            if matriculados_existentes > 0:
+                mensaje_partes.append(f"{matriculados_existentes} estudiante(s) existentes fueron matriculados.")
+            if registros_temporales:
+                mensaje_partes.append(f"{len(registros_temporales)} estudiante(s) pendientes de crear.")
+            if duplicados:
+                mensaje_partes.append(f"{len(duplicados)} duplicado(s).")
+            if errores:
+                mensaje_partes.append(f"{len(errores)} error(es).")
+
+            return JsonResponse({
+                'success': True,
+                'status': 'warning',
+                'message': "\n".join(mensaje_partes),
+                'agregados': 0,
+                'matriculados_existentes': matriculados_existentes,
+                'duplicados': duplicados,
+                'errores': errores
+            })
+
+        try:
+            with transaction.atomic():
+                grupo, _ = Group.objects.get_or_create(name='Estudiantes')
+
+                for registro in registros_temporales:
+                    user_data = registro['user_data']
+                    persona_data = registro['persona_data']
+
+                    usuario = User.objects.create_user(
+                        username=user_data['username'],
+                        first_name=user_data['first_name'],
+                        last_name=user_data['last_name'],
+                        email=user_data['email'],
+                        password=user_data['username']
+                    )
+                    usuario.groups.add(grupo)
+
+                    persona = Personas.objects.create(
+                        fk_id_usuario=usuario,
+                        per_segundo_nombre=persona_data['per_segundo_nombre'],
+                        per_segundo_apellido=persona_data['per_segundo_apellido'],
+                        per_cedula=persona_data['per_cedula'],
+                        per_telefono=persona_data['per_telefono'],
+                        per_fecha_nacimiento=persona_data['per_fecha_nacimiento']
+                    )
+
+                    estudiante = Estudiantes.objects.create(fk_id_persona=persona)
+                    Matriculas.objects.create(fk_clase=clase, fk_estudiante=estudiante)
+                    agregados += 1
+
+        except Exception as e:
+            return JsonResponse({'success': False, 'message': f'Error al guardar: {str(e)}'})
+
+        mensaje_final = []
+        if agregados:
+            mensaje_final.append(f"{agregados} estudiante(s) nuevo(s) importado(s) y matriculado(s).")
+        if matriculados_existentes:
+            mensaje_final.append(f"{matriculados_existentes} estudiante(s) existentes fueron matriculados.")
+
+        return JsonResponse({
+            'success': True,
+            'status': 'success',
+            'message': "\n".join(mensaje_final),
+            'agregados': agregados,
+            'matriculados_existentes': matriculados_existentes,
+            'duplicados': [],
+            'errores': [],
+            'debug_info': {
+                'clase_id': clase.pk,
+                'total_matriculas_clase': Matriculas.objects.filter(fk_clase=clase).count()
+            }
+        })
+
     return JsonResponse({'success': False, 'message': 'Solicitud inválida'})
 
 

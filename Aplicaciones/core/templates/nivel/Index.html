@@ -32,7 +32,7 @@
         <div class="card-header"><i class="fas fa-table me-1"></i> Tabla Niveles</div>
         <div class="card-body">
             <div class="table-responsive">
-                <table class="table table-striped" id="tbl-admin" width="100%" cellspacing="0">
+                <table class="table table-striped" id="tbl-niveles-admin" width="100%" cellspacing="0">
                     <thead>
                         <tr>
                             <th style="width: 1%;">#</th>
@@ -290,9 +290,36 @@
         </div>
     </div>
 </div>
-{% endblock %}
+
 
 {% block js %}
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                recargarTablaNiveles();
+            })
 
+
+            function recargarTablaNiveles() {
+                    if ($.fn.DataTable.isDataTable('#tbl-niveles-admin')) {
+                    $('#tbl-niveles-admin').DataTable().clear().destroy();
+                    }
+                    $('#tbl-niveles-admin').DataTable({
+                        language: {
+                            search: "Buscar:",
+                            lengthMenu: "Mostrar _MENU_ registros",
+                            info: "Mostrando del _START_ al _END_ de _TOTAL_ registros",
+                            paginate: {
+                                first: "Primero",
+                                last: "Último",
+                                next: "Siguiente",
+                                previous: "Anterior"
+                            }
+                        }
+                    });
+                }
+        </script>
+
+{% endblock %} 
 
 {% endblock %}
+

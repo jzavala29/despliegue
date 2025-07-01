@@ -204,8 +204,10 @@ function recargarTablaMatriculados(claseId) {
         .then(response => response.text())
         .then(html => {
             contenedorTabla.innerHTML = html;
-
-            $('#tbl-matriculados').DataTable({
+            if ($.fn.DataTable.isDataTable('#tbl-estudiantes-admin')) {
+                $('#tbl-estudiantes-admin').DataTable().destroy();
+            }
+            $('#tbl-matriculados-admin').DataTable({
                 language: {
                     search: "Buscar:",
                     lengthMenu: "Mostrar _MENU_ registros",

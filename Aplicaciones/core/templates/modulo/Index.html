@@ -83,7 +83,7 @@
         </div>
         <div class="card-body">
             <div class="table-responsive">
-                <table class="table table-striped" id="tbl-admin" width="100%" cellspacing="0">
+                <table class="table table-striped" id="tbl-modulos-admin" width="100%" cellspacing="0">
                     <thead>
                         <tr>
                             
@@ -216,12 +216,37 @@
         </div>
 
 
+{% block js %}
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                recargarTablaModulos();
+            })
 
-        {% endblock %}
-        {% block js %}
+
+            function recargarTablaModulos() {
+                    if ($.fn.DataTable.isDataTable('#tbl-modulos-admin')) {
+                    $('#tbl-modulos-admin').DataTable().clear().destroy();
+                    }
+                    $('#tbl-modulos-admin').DataTable({
+                        language: {
+                            search: "Buscar:",
+                            lengthMenu: "Mostrar _MENU_ registros",
+                            info: "Mostrando del _START_ al _END_ de _TOTAL_ registros",
+                            paginate: {
+                                first: "Primero",
+                                last: "Último",
+                                next: "Siguiente",
+                                previous: "Anterior"
+                            }
+                        }
+                    });
+                }
+        </script>
+
+{% endblock %}      
+
+
+{% endblock %}
+
 
         
-
-        
-
-        {% endblock %}

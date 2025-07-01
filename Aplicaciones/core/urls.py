@@ -34,6 +34,8 @@ from .views.reportehistorial import historial_intentos_views
 #REPORTE ADMIN
 from .views.reportehistorial  import reporte_dashboard_admin_views
 from .views.reportehistorial import reportes_docente_para_admin_views
+#PWA
+from .views.pwa_views import manifest_json, service_worker
 
 
 
@@ -156,7 +158,7 @@ urlpatterns = [
     path('docente/crear-estudiante/', clases_asignadas_docente_views.crear_estudiante_docente, name='crear_estudiante_docente'),
     path('ajax/estudiante/<int:matricula_id>/', clases_asignadas_docente_views.obtener_datos_estudiante, name='ajax_datos_estudiante'),
     path('editar-estudiante/', clases_asignadas_docente_views.editar_estudiante_docente, name='editar_estudiante_docente'),
-    path('eliminar-matricula/', clases_asignadas_docente_views.eliminar_matricula, name='eliminar_matricula'),
+    path('eliminar-matricula/<int:matricula_id>/', clases_asignadas_docente_views.eliminar_matricula, name='eliminar_matricula'),
     path('docente/importar-estudiantes/', clases_asignadas_docente_views.importar_estudiantes_excel_docente, name='importar_estudiantes_excel_docente'),
     #vista para ver el avance los  estudiantes a su cargo 
     path('docente/clase/<int:cla_id>/notas/', clases_asignadas_docente_views.ver_notas_estudiantes, name='ver_notas_estudiantes'),
@@ -216,7 +218,11 @@ urlpatterns = [
     ######################################## REPORTE HISTORIAL DE INTENTOS ####################################
     path('reporte-intento/<int:matricula_id>/<int:nivel_id>/', historial_intentos_views.generar_reporte_intento_individual_pdf, name='reporte_intento_individual'),
     path('reporte-intento/admin/<int:matricula_id>/<int:nivel_id>/', historial_intentos_views.generar_reporte_intento_individual_admin_pdf, name='reporte_intento_individual_admin'),
+    
+    #PWA
+    
 
-
+    path('manifest.json', manifest_json, name='manifest'),
+    path('sw.js', service_worker, name='service_worker'),
 
 ]

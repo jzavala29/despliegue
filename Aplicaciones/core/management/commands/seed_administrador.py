@@ -32,8 +32,8 @@ class Command(BaseCommand):
             per_segundo_nombre="David",
             per_segundo_apellido="Yugsi",
             per_fecha_nacimiento="1998-06-22",
-            per_cedula="1234567890",
-            per_telefono="0999999999"
+            per_cedula="0504126962",
+            per_telefono="0998461862"
         )
 
         # Crear administrador
