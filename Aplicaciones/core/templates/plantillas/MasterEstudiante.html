@@ -369,7 +369,15 @@
           });
       </script>
 
-              <!-- PWA JavaScript -->
+             
+
+
+
+
+    {% endif %}
+
+
+       <!-- PWA JavaScript -->
         <script>
         // Registrar Service Worker
         if ('serviceWorker' in navigator) {
@@ -424,10 +432,6 @@
         });
         </script>
 
-
-
-
-    {% endif %}
 
     <!-- Page level custom scripts -->
     {% comment %} <script src="{% static 'js/demo/chart-area-demo.js'%}"></script>
