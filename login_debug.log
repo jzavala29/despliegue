@@ -2192,3 +2192,120 @@ DEBUG 2025-07-01 21:09:38,160 middleware 9756 22852 Usuario: 551117955 - URL: re
 DEBUG 2025-07-01 21:09:38,164 decorators 9756 22852 Estudiante acceso: 551117955 a reporte_estudiante_index
 WARNING 2025-07-01 21:09:38,292 middleware 9756 22852 URL no encontrada: /reporte-estudiante/index/None
 DEBUG 2025-07-01 21:09:40,111 middleware 9756 22852 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:13:01,369 middleware 12204 16628 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-01 21:13:01,539 middleware 12204 16628 URL no encontrada: /favicon.ico
+DEBUG 2025-07-01 21:13:03,066 middleware 12204 16628 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 21:13:11,083 middleware 12204 16628 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 21:13:12,412 loguin_views 12204 16628 Login exitoso para usuario: 551117955
+DEBUG 2025-07-01 21:13:12,448 middleware 12204 16628 Usuario: 551117955 - URL: core_estudiante
+DEBUG 2025-07-01 21:13:12,453 middleware 12204 16628 Usuario 551117955 con grupos ['Estudiantes'] accediendo a core_estudiante
+DEBUG 2025-07-01 21:13:12,453 decorators 12204 16628 Estudiante acceso: 551117955 a core_estudiante
+WARNING 2025-07-01 21:13:12,587 middleware 12204 16628 URL no encontrada: /core/estudiante/None
+DEBUG 2025-07-01 21:13:14,402 middleware 12204 16628 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:13:14,449 middleware 12204 16628 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 21:13:14,449 decorators 12204 16628 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 21:13:14,579 middleware 12204 16628 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 21:13:16,333 middleware 12204 16628 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:13:40,465 middleware 12204 16628 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 21:13:40,475 decorators 12204 16628 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 21:13:40,563 middleware 12204 16628 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 21:13:42,333 middleware 12204 16628 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:14:12,953 middleware 12204 16628 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 21:14:12,953 decorators 12204 16628 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 21:14:13,034 middleware 12204 16628 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 21:14:14,727 middleware 12204 16628 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:16:12,728 middleware 12204 16628 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 21:16:12,733 decorators 12204 16628 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 21:16:12,815 middleware 12204 16628 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 21:16:14,583 middleware 12204 16628 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:16:45,316 middleware 12204 16628 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 21:16:45,324 decorators 12204 16628 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 21:16:45,408 middleware 12204 16628 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 21:16:47,128 middleware 12204 16628 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:17:24,675 middleware 12204 16628 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 21:17:24,678 decorators 12204 16628 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 21:17:24,767 middleware 12204 16628 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 21:17:26,462 middleware 12204 16628 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:17:37,720 middleware 12204 16628 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 21:17:37,728 decorators 12204 16628 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 21:17:37,806 middleware 12204 16628 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 21:17:39,477 middleware 12204 16628 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:22:13,869 middleware 29324 3956 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 21:22:13,869 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 21:22:13,984 middleware 29324 3956 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 21:22:17,210 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:22:18,813 middleware 29324 3956 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 21:22:18,818 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 21:22:21,427 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:22:31,708 middleware 29324 3956 Usuario: 551117955 - URL: estudiante_modulo
+DEBUG 2025-07-01 21:22:31,720 decorators 29324 3956 Estudiante acceso: 551117955 a estudiante_modulo
+WARNING 2025-07-01 21:22:31,785 middleware 29324 3956 URL no encontrada: /estudiante/modulo/None
+DEBUG 2025-07-01 21:22:33,633 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:26:04,441 middleware 29324 3956 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 21:26:04,441 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 21:26:04,581 middleware 29324 3956 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 21:26:06,103 middleware 29324 3956 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 21:26:06,109 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 21:26:06,847 middleware 29324 21156 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:26:32,047 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:26:54,183 middleware 29324 3956 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 21:26:54,188 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 21:27:28,867 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:27:35,522 middleware 29324 3956 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 21:27:35,528 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 21:28:09,396 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:29:01,212 middleware 29324 3956 Usuario: 551117955 - URL: estudiante_modulo
+DEBUG 2025-07-01 21:29:01,214 decorators 29324 3956 Estudiante acceso: 551117955 a estudiante_modulo
+WARNING 2025-07-01 21:29:01,294 middleware 29324 3956 URL no encontrada: /estudiante/modulo/None
+DEBUG 2025-07-01 21:29:02,576 middleware 29324 3956 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 21:29:02,579 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 21:29:02,728 middleware 29324 3956 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 21:29:03,022 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:29:04,386 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:30:27,681 middleware 29324 3956 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 21:30:27,683 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 21:30:58,305 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:34:25,446 middleware 29324 3956 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 21:34:25,446 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 21:34:27,619 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:34:36,347 middleware 29324 3956 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 21:34:36,347 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 21:34:38,633 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:34:44,589 middleware 29324 3956 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 21:34:44,589 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 21:34:46,995 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:34:50,458 middleware 29324 3956 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 21:34:50,461 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 21:34:52,723 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:34:58,547 middleware 29324 3956 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 21:34:58,555 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 21:35:00,855 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:35:03,888 middleware 29324 3956 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 21:35:03,894 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 21:35:05,958 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:35:07,440 middleware 29324 3956 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 21:35:07,445 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 21:35:09,715 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:35:12,940 middleware 29324 3956 Usuario: 551117955 - URL: reporte_pdf_nivel
+DEBUG 2025-07-01 21:35:12,948 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_pdf_nivel
+DEBUG 2025-07-01 21:35:15,104 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:36:19,833 middleware 29324 3956 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 21:36:19,833 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 21:36:19,914 middleware 29324 3956 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 21:36:21,633 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:36:51,037 middleware 29324 3956 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 21:36:51,037 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 21:36:51,144 middleware 29324 3956 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 21:36:54,356 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:37:01,137 middleware 29324 3956 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 21:37:01,137 decorators 29324 3956 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 21:37:01,230 middleware 29324 3956 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 21:37:02,939 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:37:15,388 middleware 29324 3956 Usuario: 551117955 - URL: estudiante_modulo
+DEBUG 2025-07-01 21:37:15,391 decorators 29324 3956 Estudiante acceso: 551117955 a estudiante_modulo
+WARNING 2025-07-01 21:37:15,456 middleware 29324 3956 URL no encontrada: /estudiante/modulo/None
+DEBUG 2025-07-01 21:37:17,183 middleware 29324 3956 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:37:23,970 middleware 29324 3956 Usuario: 551117955 - URL: cerrar_sesion
+INFO 2025-07-01 21:37:23,983 loguin_views 29324 3956 Logout exitoso para usuario: 551117955
+DEBUG 2025-07-01 21:37:23,997 middleware 29324 3956 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 21:37:25,627 middleware 29324 3956 Usuario: Anónimo - URL: service_worker

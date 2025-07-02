@@ -17,55 +17,38 @@
         <li class="breadcrumb-item active">📚 Reportes</li>
     </ol>
 
-    <div class="card mb-4 main-card">
-        <div class="card-header">
-            <i class="fas fa-rocket me-2"></i>
-            🚀 Módulos asignados  🎯
-        </div>
-        <div class="card-body">
-            <div class="row">
-                {% for item in modulos_con_niveles %}
+<div class="card mb-4 main-card">
+    <div class="card-header">
+        <i class="fas fa-rocket me-2"></i> 🚀 Clases 🎯
+    </div>
+    <div class="card-body">
+        <div class="row">
+            {% for item in modulos_con_niveles %}
                 <div class="col-xl-4 col-md-6 mb-4">
-                    <div class="modulo-card">
-                        <div class="card border-left-success shadow h-100 py-2">
-                            <div class="card-body">
-                                <div class="row no-gutters align-items-center">
-                                    <div class="col mr-2">
-                                        <div class="list-group">
-                                        <button type="button" class="list-group-item list-group-item-action active" aria-current="true">
-                                            
-                                                {{ item.clase.cla_nombre }}
-                                            
-                                        </button>
-
-                                        {% for nivel in item.niveles %}
-                                       
-                                            <a href="{% url 'reporte_pdf_nivel' item.matricula.pk nivel.pk %}" target="_blank"
-                                            class="list-group-item list-group-item-action">
-                                            <i class="fas fa-file-pdf"></i> {{ nivel.niv_nombre }}
-                                            </a>
-                                            
-                                        {% endfor %}
-                                        
-                                    </div>
-                                        
-                                
-                                </div>
+                    <div class="card border-left-success shadow h-100 py-2">
+                        <div class="card-body">
+                            <div class="list-group">
+                                <button type="button" class="list-group-item list-group-item-action active" aria-current="true">
+                                    {{ item.clase.cla_nombre }}
+                                </button>
+                                {% for nivel in item.niveles %}
+                                    <a href="{% url 'reporte_pdf_nivel' item.matricula.pk nivel.pk %}" target="_blank"
+                                       class="list-group-item list-group-item-action">
+                                        <i class="fas fa-file-pdf"></i> {{ nivel.niv_nombre }}
+                                    </a>
+                                {% endfor %}
                             </div>
                         </div>
                     </div>
                 </div>
-                {% empty %}
+            {% empty %}
                 <div class="col-12">
                     <div class="alert alert-warning">
                         🎮 ¡Ups! Aún no estás inscrito en ningún módulo.<br>
                         ¡Pronto tendrás aventuras increíbles esperándote! 🚀✨
                     </div>
                 </div>
-                {% endfor %}
-
-
-            </div>
+            {% endfor %}
         </div>
     </div>
 </div>
