@@ -2103,3 +2103,34 @@ DEBUG 2025-07-01 20:53:15,681 middleware 12736 12348 Usuario: Anónimo - URL: ser
 DEBUG 2025-07-01 20:53:31,736 middleware 12736 14016 Usuario: Anónimo - URL: loguin_index
 WARNING 2025-07-01 20:53:32,085 middleware 12736 19112 URL no encontrada: /favicon.ico
 DEBUG 2025-07-01 20:53:33,963 middleware 12736 17140 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 20:55:01,494 middleware 2468 16708 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-01 20:55:01,714 middleware 2468 16708 URL no encontrada: /favicon.ico
+DEBUG 2025-07-01 20:55:03,443 middleware 2468 23024 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 20:55:32,371 middleware 2468 23024 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 20:55:32,875 loguin_views 2468 23024 Login exitoso para usuario: admin1
+DEBUG 2025-07-01 20:55:32,900 middleware 2468 23024 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-01 20:55:32,903 middleware 2468 23024 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-01 20:55:32,905 decorators 2468 23024 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-01 20:55:32,906 core_views 2468 23024 Usuario admin1 accedió al dashboard admin
+WARNING 2025-07-01 20:55:32,962 middleware 2468 23024 URL no encontrada: /core/admin/None
+DEBUG 2025-07-01 20:55:33,301 middleware 2468 23024 Usuario: admin1 - URL: None
+DEBUG 2025-07-01 20:55:33,338 middleware 2468 23024 Usuario: admin1 - URL: login
+DEBUG 2025-07-01 20:55:35,073 middleware 2468 23024 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 20:55:39,038 middleware 2468 23024 Usuario: admin1 - URL: estudiante_index
+DEBUG 2025-07-01 20:55:39,042 decorators 2468 23024 Admin acceso: admin1 a index
+WARNING 2025-07-01 20:55:39,113 middleware 2468 23024 URL no encontrada: /estudiante/None
+DEBUG 2025-07-01 20:55:41,063 middleware 2468 23024 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 20:55:47,867 middleware 2468 23024 Usuario: admin1 - URL: cerrar_sesion
+INFO 2025-07-01 20:55:47,882 loguin_views 2468 23024 Logout exitoso para usuario: admin1
+DEBUG 2025-07-01 20:55:47,890 middleware 2468 23024 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 20:55:49,549 middleware 2468 23024 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 20:55:52,574 middleware 2468 23024 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 20:55:53,070 loguin_views 2468 23024 Login exitoso para usuario: 551117955
+DEBUG 2025-07-01 20:55:53,098 middleware 2468 23024 Usuario: 551117955 - URL: core_estudiante
+DEBUG 2025-07-01 20:55:53,099 middleware 2468 23024 Usuario 551117955 con grupos ['Estudiantes'] accediendo a core_estudiante
+DEBUG 2025-07-01 20:55:53,100 decorators 2468 23024 Estudiante acceso: 551117955 a core_estudiante
+WARNING 2025-07-01 20:55:53,175 middleware 2468 23024 URL no encontrada: /core/estudiante/None
+DEBUG 2025-07-01 20:55:55,059 middleware 2468 23024 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 20:56:01,763 middleware 2468 23024 Usuario: 551117955 - URL: cerrar_sesion
+INFO 2025-07-01 20:56:01,777 loguin_views 2468 23024 Logout exitoso para usuario: 551117955
+DEBUG 2025-07-01 20:56:01,784 middleware 2468 23024 Usuario: Anónimo - URL: loguin_index
