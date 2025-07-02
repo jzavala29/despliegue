@@ -15,7 +15,7 @@ logger = logging.getLogger('Aplicaciones.core.views')
 @admin_required
 @require_http_methods(["GET"])
 def dashboard_admin(request):
-    """Dashboard para administradores"""
+    """Dashboard para Administradores"""
     try:
         logger.info(f"Usuario {request.user.username} accedió al dashboard admin")
         
@@ -115,41 +115,6 @@ def obtener_datos_admin(request):
         return JsonResponse({'error': 'Error interno del servidor'}, status=500)
 
 # ===== VISTAS ADICIONALES PARA OTROS ROLES =====
-
-@docente_required
-def dashboard_docente(request):
-    """Dashboard para docentes"""
-    try:
-        logger.info(f"Usuario {request.user.username} accedió al dashboard docente")
-        
-        contexto = {
-            'user': request.user,
-            'titulo': 'Dashboard Docente',
-        }
-        
-        return render(request, 'docente/dashboard.html', contexto)
-        
-    except Exception as e:
-        logger.error(f"Error en dashboard_docente: {e}")
-        return redirect('loguin_index')
-
-@estudiante_required
-def core_estudiante(request):
-    """Dashboard para estudiantes"""
-    try:
-        logger.info(f"Usuario {request.user.username} accedió al dashboard estudiante")
-        
-        contexto = {
-            'user': request.user,
-            'titulo': 'Dashboard Estudiante',
-        }
-        
-        return render(request, 'estudiante/dashboard.html', contexto)
-        
-    except Exception as e:
-        logger.error(f"Error en core_estudiante: {e}")
-        return redirect('loguin_index')
-
 # ===== VISTA DE MANEJO DE ERRORES =====
 def handle_permission_denied(request):
     """Manejar accesos denegados"""

@@ -1,90 +1,112 @@
 # views.py - Sin cache para que siempre esté actualizado
-
-from django.shortcuts import render
+from django.shortcuts import render, redirect
 from django.http import JsonResponse
 from django.db.models import Count, Avg, Max, Q, Prefetch
-from django.contrib.auth.decorators import login_required
+from django.http import JsonResponse
+from django.contrib import messages
+import logging
 from ...models import *
 import json
 from ...decorators import estudiante_required
 
+# Configurar logger
+logger = logging.getLogger('Aplicaciones.core.views')
+
 @estudiante_required
 def core_estudiante(request):
-    # Obtener el estudiante actual
+    """Dashboard para Estudiantes"""
     try:
-        persona = Personas.objects.select_related('fk_id_usuario').get(fk_id_usuario=request.user)
-        estudiante = Estudiantes.objects.select_related('fk_id_persona__fk_id_usuario').get(fk_id_persona=persona)
-    except (Personas.DoesNotExist, Estudiantes.DoesNotExist):
-        return render(request, 'error.html', {'mensaje': 'Usuario no es estudiante'})
-    
-    # SIN CACHE - Siempre datos frescos
-    # Obtener todas las matrículas del estudiante con prefetch
-    matriculas = Matriculas.objects.select_related(
-        'fk_clase__fk_modulo'
-    ).filter(
-        fk_estudiante=estudiante,
-        mat_estado=True
-    )
-    
-    print(f"DEBUG: Matrículas encontradas: {matriculas.count()}")  # Debug
-    for matricula in matriculas:
-        print(f"DEBUG: Clase: {matricula.fk_clase.cla_nombre}")  # Debug
-    
-    # Datos iniciales (sin filtros) con optimización
-    clases = Clases.objects.select_related('fk_modulo').filter(
-        cla_id__in=matriculas.values_list('fk_clase_id', flat=True)
-    ).distinct()
-    
-    print(f"DEBUG: Clases encontradas: {clases.count()}")  # Debug
-    
-    # Calcular estadísticas generales
-    total_clases = clases.count()
-    
-    # Total de intentos de todas las clases - optimizado
-    total_intentos = IntentoNivel.objects.filter(
-        fk_matricula__in=matriculas.values_list('mat_id', flat=True)
-    ).count()
-    
-    print(f"DEBUG: Total intentos: {total_intentos}")  # Debug
-    
-    # Calcular nota promedio general - optimizado
-    promedio_general = Avance_Matriculados.objects.filter(
-        fk_matricula__in=matriculas.values_list('mat_id', flat=True),
-        avm_nota_final__isnull=False
-    ).aggregate(promedio=Avg('avm_nota_final'))['promedio']
-    
-    promedio_general = round(promedio_general, 2) if promedio_general else 0
-    
-    # Datos para los gráficos (historial general) - limitado y optimizado
-    intentos_generales = IntentoNivel.objects.select_related(
-        'fk_nivel',
-        'fk_matricula__fk_clase'
-    ).filter(
-        fk_matricula__in=matriculas.values_list('mat_id', flat=True)
-    ).order_by('-in_fecha_creacion')[:50]  # Limitar a últimos 50 intentos
-    
-    historial_intentos = []
-    for intento in intentos_generales:
-        historial_intentos.append({
-            'fecha': intento.in_fecha_creacion.strftime('%Y-%m-%d %H:%M'),
-            'nota': float(intento.in_nota) if intento.in_nota else 0,
-            'nivel': intento.fk_nivel.niv_nombre,
-            'clase': intento.fk_matricula.fk_clase.cla_nombre
-        })
-    
-    # Revertir para mostrar cronológicamente
-    historial_intentos.reverse()
-    
-    context = {
-        'total_clases': total_clases,
-        'total_intentos': total_intentos,
-        'promedio_general': promedio_general,
-        'clases': clases,
-        'historial_intentos': json.dumps(historial_intentos),
-    }
-    
-    # SIN CACHE para que siempre esté actualizado
-    return render(request, 'masterestudiante/core/Index.html', context)
+        logger.info(f"Usuario {request.user.username} accedió al dashboard estudiante")
+        # Obtener el estudiante actual
+        try:
+            persona = Personas.objects.select_related('fk_id_usuario').get(fk_id_usuario=request.user)
+            estudiante = Estudiantes.objects.select_related('fk_id_persona__fk_id_usuario').get(fk_id_persona=persona)
+        except (Personas.DoesNotExist, Estudiantes.DoesNotExist):
+            return render(request, 'error.html', {'mensaje': 'Usuario no es estudiante'})
+        
+        # SIN CACHE - Siempre datos frescos
+        # Obtener todas las matrículas del estudiante con prefetch
+        matriculas = Matriculas.objects.select_related(
+            'fk_clase__fk_modulo'
+        ).filter(
+            fk_estudiante=estudiante,
+            mat_estado=True
+        )
+        
+        print(f"DEBUG: Matrículas encontradas: {matriculas.count()}")  # Debug
+        for matricula in matriculas:
+            print(f"DEBUG: Clase: {matricula.fk_clase.cla_nombre}")  # Debug
+        
+        # Datos iniciales (sin filtros) con optimización
+        clases = Clases.objects.select_related('fk_modulo').filter(
+            cla_id__in=matriculas.values_list('fk_clase_id', flat=True)
+        ).distinct()
+        
+        print(f"DEBUG: Clases encontradas: {clases.count()}")  # Debug
+        
+        # Calcular estadísticas generales
+        total_clases = clases.count()
+        
+        # Total de intentos de todas las clases - optimizado
+        total_intentos = IntentoNivel.objects.filter(
+            fk_matricula__in=matriculas.values_list('mat_id', flat=True)
+        ).count()
+        
+        print(f"DEBUG: Total intentos: {total_intentos}")  # Debug
+        
+        # Calcular nota promedio general - optimizado
+        promedio_general = Avance_Matriculados.objects.filter(
+            fk_matricula__in=matriculas.values_list('mat_id', flat=True),
+            avm_nota_final__isnull=False
+        ).aggregate(promedio=Avg('avm_nota_final'))['promedio']
+        
+        promedio_general = round(promedio_general, 2) if promedio_general else 0
+        
+        # Datos para los gráficos (historial general) - limitado y optimizado
+        intentos_generales = IntentoNivel.objects.select_related(
+            'fk_nivel',
+            'fk_matricula__fk_clase'
+        ).filter(
+            fk_matricula__in=matriculas.values_list('mat_id', flat=True)
+        ).order_by('-in_fecha_creacion')[:50]  # Limitar a últimos 50 intentos
+        
+        historial_intentos = []
+        for intento in intentos_generales:
+            historial_intentos.append({
+                'fecha': intento.in_fecha_creacion.strftime('%Y-%m-%d %H:%M'),
+                'nota': float(intento.in_nota) if intento.in_nota else 0,
+                'nivel': intento.fk_nivel.niv_nombre,
+                'clase': intento.fk_matricula.fk_clase.cla_nombre
+            })
+        
+        # Revertir para mostrar cronológicamente
+        historial_intentos.reverse()
+        
+        context = {
+            'total_clases': total_clases,
+            'total_intentos': total_intentos,
+            'promedio_general': promedio_general,
+            'clases': clases,
+            'historial_intentos': json.dumps(historial_intentos),
+            'user': request.user,
+            'titulo': 'Dashboard Estudiante'
+        }
+        # Mensaje de bienvenida seguro
+        try:
+            if not request.session.get('welcome_shown'):
+                messages.success(request, f'Bienvenido al dashboard, {request.user.get_full_name() or request.user.username}')
+                request.session['welcome_shown'] = True
+        except Exception as e:
+            logger.warning(f"No se pudo mostrar mensaje de bienvenida: {e}")
+        # SIN CACHE para que siempre esté actualizado
+        return render(request, 'masterestudiante/core/Index.html', context)
+    except Exception as e:
+        logger.error(f"Error en dashboard_docente: {e}")
+        try:
+            messages.error(request, 'Ocurrió un error al cargar el dashboard')
+        except:
+            pass
+        return redirect('loguin_index')
 
 @estudiante_required
 def obtener_niveles_por_clase(request):
