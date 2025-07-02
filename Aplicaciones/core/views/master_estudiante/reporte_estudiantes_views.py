@@ -61,7 +61,7 @@ def reporte_pdf_nivel(request, matricula_id, nivel_id):
         'fecha_reporte': datetime.now()
     }
 
-    html_string = render_to_string('masterestudiante/reporte/reporte_nivel_pdf.html', context)
+    html_string = render_to_string('masterestudiante/reporte/Reporte_Nivel_pdf.html', context)
     html = HTML(string=html_string, base_url=request.build_absolute_uri())
     pdf = html.write_pdf()
 
