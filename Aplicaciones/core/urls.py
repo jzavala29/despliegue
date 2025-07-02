@@ -192,6 +192,14 @@ urlpatterns = [
     ########################################VISTA ESTUDIANTE##################################
     # Vista Inicial del Estudiante
     path('core/estudiante/', core_estudiante_views.core_estudiante, name='core_estudiante'),
+    
+    # Endpoints AJAX para filtros - con el mismo prefijo
+    path('core/estudiante/obtener-niveles-por-clase/', core_estudiante_views.obtener_niveles_por_clase, name='obtener_niveles_por_clase'),
+    path('core/estudiante/obtener-estadisticas-filtradas/', core_estudiante_views.obtener_estadisticas_filtradas, name='obtener_estadisticas_filtradas'),
+
+
+
+
     # Vista Editar Perfil del Estudiante
     path('estudiante/perfil/', estudiante_perfil_views.editar_perfil_estudiante, name='editar_perfil_estudiante'),
     # Metodo para Actualizar el Perfil del Estudiante

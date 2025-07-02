@@ -1,158 +1,447 @@
 {% extends 'plantillas/MasterEstudiante.html' %}
 {% load static %}
 {% block title %}
-Estudiantes
+Dashboard Estudiante
 {% endblock %}
 
 {% block css %}
 <link href="{% static 'vendor/fontawesome-free/css/all.min.css' %}" rel="stylesheet" type="text/css">
-
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+    .filter-section {
+        background: #f8f9fc;
+        border-radius: 10px;
+        padding: 20px;
+        margin-bottom: 20px;
+        border: 1px solid #e3e6f0;
+    }
+    
+    .card-stats {
+        transition: all 0.3s ease;
+    }
+    
+    .card-stats:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0.75rem 1.5rem rgba(18, 38, 63, 0.03);
+    }
+    
+    .chart-container {
+        background: white;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15);
+        min-height: 500px;
+    }
+    
+    .spinner-border-sm {
+        width: 1rem;
+        height: 1rem;
+    }
+</style>
 {% endblock %}
 
 {% block content %}
 <div class="container-fluid">
-    <!-- Mensajes de exito-->
-    {% if messages %}
-        {% for message in messages %}
-        {% if message.tags == "success" %}
-            <div class="alert alert-success alert-dismissible fade show" role="alert">
-                {{ message }}
-                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    <!-- Page Heading -->
+    <div class="d-sm-flex align-items-center justify-content-between mb-4">
+        <h1 class="h3 mb-0 text-gray-800">Dashboard Estudiante</h1>
+        <button onclick="recargarTodo()" class="btn btn-primary btn-sm">
+            <i class="fas fa-sync-alt"></i> Refrescar
+        </button>
+    </div>
+
+    <!-- Filtros -->
+    <div class="filter-section">
+        <h5 class="mb-3"><i class="fas fa-filter"></i> Filtros</h5>
+        <div class="row">
+            <div class="col-md-6">
+                <label for="filtro_clase" class="form-label">Filtrar por Clase:</label>
+                <select class="form-select" id="filtro_clase" onchange="cambiarClase()">
+                    <option value="">Todas las clases</option>
+                    {% for clase in clases %}
+                        <option value="{{ clase.cla_id }}">{{ clase.cla_nombre }}</option>
+                    {% endfor %}
+                </select>
             </div>
-        {% endif %}
-        {% endfor %}
-    {% endif %}
-  <!-- Page Heading -->
-                    <div class="d-sm-flex align-items-center justify-content-between mb-4">
-                        <h1 class="h3 mb-0 text-gray-800">Dashboard</h1>
-                        
-                    </div>
+            <div class="col-md-6">
+                <label for="filtro_nivel" class="form-label">Filtrar por Nivel:</label>
+                <select class="form-select" id="filtro_nivel" disabled onchange="cambiarNivel()">
+                    <option value="">Selecciona una clase primero</option>
+                </select>
+            </div>
+        </div>
+    </div>
 
-                    <!-- Content Row -->
-                    <div class="row">
-
-                        <!-- TOTAL DE cLASES -->
-                      <div class="col-xl-3 col-md-6 mb-4">
-                          <div class="card border-left-primary shadow h-100 py-2">
-                              <div class="card-body">
-                                  <div class="row no-gutters align-items-center">
-                                      <div class="col mr-2">
-                                          <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">
-                                              Clases Matriculadas</div>
-                                          <div class="h5 mb-0 font-weight-bold text-gray-800">{{ total_clases }}</div>
-                                      </div>
-                                      <div class="col-auto">
-                                          <i class="fas fa-chalkboard fa-2x text-gray-300"></i>
-                                      </div>
-                                  </div>
-                              </div>
-                          </div>
-                      </div>
-
-                        <!-- Modulos disponibles -->
-                      <div class="col-xl-3 col-md-6 mb-4">
-                          <div class="card border-left-success shadow h-100 py-2">
-                              <div class="card-body">
-                                  <div class="row no-gutters align-items-center">
-                                      <div class="col mr-2">
-                                          <div class="text-xs font-weight-bold text-success text-uppercase mb-1">
-                                              Módulos Inscritos</div>
-                                          <div class="h5 mb-0 font-weight-bold text-gray-800">{{ total_modulos }}</div>
-                                      </div>
-                                      <div class="col-auto">
-                                          <i class="fas fa-book-open fa-2x text-gray-300"></i>
-                                      </div>
-                                  </div>
-                              </div>
-                          </div>
-                      </div>
-                        <!-- Clases -->
-                      <div class="col-xl-3 col-md-6 mb-4">
-                          <div class="card border-left-info shadow h-100 py-2">
-                              <div class="card-body">
-                                  <div class="row no-gutters align-items-center">
-                                      <div class="col mr-2">
-                                          <div class="text-xs font-weight-bold text-info text-uppercase mb-1">
-                                              Nota Promedio</div>
-                                          <div class="h5 mb-0 font-weight-bold text-gray-800">{{ promedio }}</div>
-                                      </div>
-                                      <div class="col-auto">
-                                          <i class="fas fa-chart-bar fa-2x text-gray-300"></i>
-                                      </div>
-                                  </div>
-                              </div>
-                          </div>
-                      </div>
-
-
-                        <!-- Nveles aprobados -->
-                      <div class="col-xl-3 col-md-6 mb-4">
-                          <div class="card border-left-warning shadow h-100 py-2">
-                              <div class="card-body">
-                                  <div class="row no-gutters align-items-center">
-                                      <div class="col mr-2">
-                                          <div class="text-xs font-weight-bold text-warning text-uppercase mb-1">
-                                              Niveles Aprobados</div>
-                                          <div class="h5 mb-0 font-weight-bold text-gray-800">{{ niveles_aprobados }}</div>
-                                      </div>
-                                      <div class="col-auto">
-                                          <i class="fas fa-award fa-2x text-gray-300"></i>
-                                      </div>
-                                  </div>
-                              </div>
-                          </div>
-                      </div>
-                    <!-- Content Row -->
-
-                    <div class="row">
-                      <div class="card border-left-purple shadow h-100 py-2 mb-4">
-                        <div class="card-body">
-                          <div class="row no-gutters align-items-center">
-                            <div class="col mr-2">
-                              <div class="text-xs font-weight-bold text-purple text-uppercase mb-1">Logros</div>
-                              <div class="h5 mb-0 font-weight-bold text-gray-800">🏅 Nivel 1 Completado</div>
-                              <div class="text-muted small mt-1">¡Excelente trabajo!</div>
+    <!-- Cards de estadísticas -->
+    <div class="row">
+        <!-- Total de clases -->
+        <div class="col-xl-4 col-md-6 mb-4">
+            <div class="card border-left-primary shadow card-stats h-100 py-2">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">
+                                Clases Matriculadas
                             </div>
-                            <div class="col-auto">
-                              <i class="fas fa-star fa-2x text-gray-300"></i>
+                            <div class="h5 mb-0 font-weight-bold text-gray-800" id="total-clases">
+                                {{ total_clases }}
                             </div>
-                          </div>
                         </div>
-                      </div>
-  
-                    </div>
-
-                    <!-- Content Row -->
-                    <div class="row">
-
-                        <!-- Content Column -->
-                        <div class="col-lg-6 mb-4">
-                            <div class="card bg-success text-white shadow">
-                            <div class="card-body">
-                              ¡Sigue así! Cada día aprendes más 💪
-                              <div class="text-white small">No te detengas. ¡Tu esfuerzo vale oro!</div>
-                            </div>
-                          </div>
-
-
-                        </div>
-
-                        <div class="col-lg-6 mb-4">
-                          <div class="card bg-warning text-white shadow">
-                            <div class="card-body">
-                              Consejo del día 🧠:  
-                              <div class="text-white-50 small">Revisa tus clases todos los días para mantener el ritmo.</div>
-                            </div>
-                          </div>
-
-                            
-
-                            
-
+                        <div class="col-auto">
+                            <i class="fas fa-chalkboard fa-2x text-gray-300"></i>
                         </div>
                     </div>
                 </div>
+            </div>
+        </div>
 
+        <!-- Total de intentos -->
+        <div class="col-xl-4 col-md-6 mb-4">
+            <div class="card border-left-success shadow card-stats h-100 py-2">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-success text-uppercase mb-1">
+                                Total de Intentos
+                                <span id="loading" class="spinner-border spinner-border-sm ms-2 d-none"></span>
+                            </div>
+                            <div class="h5 mb-0 font-weight-bold text-gray-800" id="total-intentos">
+                                {{ total_intentos }}
+                            </div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-play-circle fa-2x text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
 
+        <!-- Nota promedio -->
+        <div class="col-xl-4 col-md-6 mb-4">
+            <div class="card border-left-info shadow card-stats h-100 py-2">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-info text-uppercase mb-1">
+                                <span id="promedio-label">Nota Promedio General</span>
+                            </div>
+                            <div class="h5 mb-0 font-weight-bold text-gray-800" id="nota-promedio">
+                                {{ promedio_general }}
+                            </div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-chart-bar fa-2x text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
+    <!-- Gráfico de historial -->
+    <div class="row">
+        <div class="col-12">
+            <div class="chart-container">
+                <h5 class="mb-3">
+                    <i class="fas fa-chart-line"></i> 
+                    <span id="chart-title">Historial de Intentos - Todas las Clases</span>
+                </h5>
+                <div style="position: relative; height: 400px;">
+                    <canvas id="historialChart" width="400" height="400"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+// Variables globales
+let myChart = null;
+let datosOriginales = {{ historial_intentos|safe }};
+
+// FUNCIONES SIMPLES
+function mostrarLoading(show) {
+    const loading = document.getElementById('loading');
+    if (show) {
+        loading.classList.remove('d-none');
+    } else {
+        loading.classList.add('d-none');
+    }
+}
+
+function recargarTodo() {
+    location.reload();
+}
+
+function cambiarClase() {
+    const claseId = document.getElementById('filtro_clase').value;
+    const nivelSelect = document.getElementById('filtro_nivel');
+    
+    console.log('🔄 CAMBIO DE CLASE:', claseId);
+    
+    // Reset nivel
+    nivelSelect.value = '';
+    nivelSelect.innerHTML = '<option value="">Cargando...</option>';
+    nivelSelect.disabled = true;
+    
+    if (claseId) {
+        // Cargar niveles
+        fetch(`/core/estudiante/obtener-niveles-por-clase/?clase_id=${claseId}`)
+            .then(response => response.json())
+            .then(data => {
+                console.log('📋 NIVELES RECIBIDOS:', data);
+                nivelSelect.innerHTML = '<option value="">Todos los niveles</option>';
+                if (data.niveles) {
+                    data.niveles.forEach(nivel => {
+                        nivelSelect.innerHTML += `<option value="${nivel.id}">${nivel.nombre}</option>`;
+                    });
+                }
+                nivelSelect.disabled = false;
+            })
+            .catch(error => {
+                console.error('❌ ERROR NIVELES:', error);
+                nivelSelect.innerHTML = '<option value="">Error</option>';
+            });
+    } else {
+        nivelSelect.innerHTML = '<option value="">Selecciona una clase primero</option>';
+    }
+    
+    // Actualizar después de 1 segundo
+    setTimeout(actualizar, 1000);
+}
+
+function cambiarNivel() {
+    console.log('🎯 CAMBIO DE NIVEL');
+    setTimeout(actualizar, 500);
+}
+
+function actualizar() {
+    const claseId = document.getElementById('filtro_clase').value;
+    const nivelId = document.getElementById('filtro_nivel').value;
+    
+    console.log('📊 ACTUALIZANDO - Clase:', claseId, 'Nivel:', nivelId);
+    
+    mostrarLoading(true);
+    
+    let url = '/core/estudiante/obtener-estadisticas-filtradas/?';
+    if (claseId) url += `clase_id=${claseId}&`;
+    if (nivelId) url += `nivel_id=${nivelId}&`;
+    
+    console.log('🌐 URL:', url);
+    
+    fetch(url)
+        .then(response => response.json())
+        .then(data => {
+            console.log('✅ DATOS RECIBIDOS:', data);
+            
+            mostrarLoading(false);
+            
+            // Actualizar números
+            document.getElementById('total-intentos').textContent = data.total_intentos;
+            document.getElementById('nota-promedio').textContent = data.promedio;
+            
+            // Actualizar etiquetas
+            const label = document.getElementById('promedio-label');
+            if (nivelId) {
+                label.textContent = 'Mejor Nota del Nivel';
+            } else if (claseId) {
+                label.textContent = 'Promedio de la Clase';
+            } else {
+                label.textContent = 'Nota Promedio General';
+            }
+            
+            // Actualizar título
+            const titulo = document.getElementById('chart-title');
+            if (nivelId) {
+                const nivelNombre = document.getElementById('filtro_nivel').selectedOptions[0].text;
+                titulo.textContent = `Historial de Intentos - ${nivelNombre}`;
+            } else if (claseId) {
+                const claseNombre = document.getElementById('filtro_clase').selectedOptions[0].text;
+                titulo.textContent = `Historial de Intentos - ${claseNombre}`;
+            } else {
+                titulo.textContent = 'Historial de Intentos - Todas las Clases';
+            }
+            
+            // RECREAR GRÁFICO
+            console.log('📈 RECREANDO GRÁFICO');
+            console.log('Datos historial:', data.historial);
+            
+            // Destruir gráfico anterior
+            if (myChart) {
+                myChart.destroy();
+                myChart = null;
+            }
+            
+            // Crear nuevo gráfico
+            crearGrafico(data.historial);
+        })
+        .catch(error => {
+            console.error('❌ ERROR ACTUALIZAR:', error);
+            mostrarLoading(false);
+        });
+}
+
+function crearGrafico(datos) {
+    console.log('🎨 CREANDO GRÁFICO CON:', datos);
+    
+    const ctx = document.getElementById('historialChart').getContext('2d');
+    
+    if (!datos || datos.length === 0) {
+        console.log('📭 SIN DATOS - Gráfico vacío');
+        myChart = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: ['Sin datos'],
+                datasets: [{
+                    label: 'Nota',
+                    data: [0],
+                    borderColor: 'rgb(200, 200, 200)',
+                    backgroundColor: 'rgba(200, 200, 200, 0.1)',
+                    pointRadius: 0
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false }
+                },
+                scales: {
+                    y: { beginAtZero: true, max: 100 },
+                    x: { display: false }
+                }
+            }
+        });
+        return;
+    }
+    
+    // Preparar datos
+    const labels = datos.map(item => {
+        const fecha = new Date(item.fecha);
+        return fecha.toLocaleDateString('es-ES', { 
+            month: 'short', 
+            day: 'numeric',
+            hour: '2-digit',
+            minute: '2-digit'
+        });
+    });
+    
+    const notas = datos.map(item => parseFloat(item.nota) || 0);
+    
+    console.log('📊 Labels:', labels);
+    console.log('📊 Notas:', notas);
+    
+    // Crear gráfico
+    myChart = new Chart(ctx, {
+        type: 'line',
+        data: {
+            labels: labels,
+            datasets: [{
+                label: 'Nota',
+                data: notas,
+                borderColor: 'rgb(54, 162, 235)',
+                backgroundColor: 'rgba(54, 162, 235, 0.2)',
+                tension: 0.3,
+                fill: true,
+                pointRadius: 8,
+                pointHoverRadius: 12,
+                pointBackgroundColor: 'rgb(54, 162, 235)',
+                pointBorderColor: '#fff',
+                pointBorderWidth: 3,
+                pointHoverBackgroundColor: 'rgb(255, 99, 132)',
+                borderWidth: 3
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: {
+                intersect: false,
+                mode: 'nearest'
+            },
+            plugins: {
+                legend: {
+                    display: true,
+                    position: 'top'
+                },
+                tooltip: {
+                    enabled: true,
+                    backgroundColor: 'rgba(0, 0, 0, 0.8)',
+                    titleColor: '#fff',
+                    bodyColor: '#fff',
+                    borderColor: 'rgb(54, 162, 235)',
+                    borderWidth: 2,
+                    cornerRadius: 10,
+                    callbacks: {
+                        title: function(context) {
+                            const index = context[0].dataIndex;
+                            if (datos[index]) {
+                                const fecha = new Date(datos[index].fecha);
+                                return fecha.toLocaleDateString('es-ES', { 
+                                    weekday: 'long',
+                                    year: 'numeric', 
+                                    month: 'long', 
+                                    day: 'numeric',
+                                    hour: '2-digit',
+                                    minute: '2-digit'
+                                });
+                            }
+                            return 'Sin fecha';
+                        },
+                        label: function(context) {
+                            return `📊 Nota: ${context.parsed.y.toFixed(1)}`;
+                        },
+                        afterLabel: function(context) {
+                            const index = context.dataIndex;
+                            if (datos[index]) {
+                                return [
+                                    `📚 Clase: ${datos[index].clase}`,
+                                    `🎯 Nivel: ${datos[index].nivel}`,
+                                    `🔄 Intento: ${index + 1}`
+                                ];
+                            }
+                            return [];
+                        }
+                    }
+                }
+            },
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    max: 100,
+                    title: {
+                        display: true,
+                        text: 'Nota'
+                    },
+                    ticks: {
+                        callback: function(value) {
+                            return value.toFixed(1);
+                        }
+                    }
+                },
+                x: {
+                    title: {
+                        display: true,
+                        text: 'Fecha y Hora'
+                    },
+                    ticks: {
+                        maxTicksLimit: 8,
+                        maxRotation: 45
+                    }
+                }
+            }
+        }
+    });
+    
+    console.log('✅ GRÁFICO CREADO');
+}
+
+// Inicializar al cargar la página
+document.addEventListener('DOMContentLoaded', function() {
+    console.log('🚀 INICIANDO DASHBOARD');
+    console.log('Datos iniciales:', datosOriginales);
+    crearGrafico(datosOriginales);
+});
+</script>
 {% endblock %}

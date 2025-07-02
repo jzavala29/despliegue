@@ -64,9 +64,24 @@ def jugar_nivel(request, nivel_id):
     try:
         persona = Personas.objects.get(fk_id_usuario=request.user)
         estudiante = Estudiantes.objects.get(fk_id_persona=persona)
-        matricula = Matriculas.objects.filter(fk_estudiante=estudiante, mat_estado=True).first()
+        
+        # ✅ PASO 1: Obtener el módulo del nivel actual
+        modulo_del_nivel = nivel.fk_modulo
+        
+        # ✅ PASO 2: Buscar la matrícula del estudiante para una clase que tenga este módulo
+        matricula = Matriculas.objects.filter(
+            fk_estudiante=estudiante, 
+            mat_estado=True,
+            fk_clase__fk_modulo=modulo_del_nivel  # 👈 CLAVE: Buscar clase que tenga este módulo
+        ).first()
+        
         if matricula:
             matricula_id = matricula.mat_id
+        else:
+            return render(request, "masterestudiante/error.html", {
+                "mensaje": f"No tienes matrícula activa para una clase del módulo: {modulo_del_nivel.mod_nombre}"
+            })
+            
     except Personas.DoesNotExist:
         return render(request, "masterestudiante/error.html", {"mensaje": "No se encontró la persona del usuario."})
     except Estudiantes.DoesNotExist:
@@ -81,6 +96,5 @@ def jugar_nivel(request, nivel_id):
         'matricula_id': matricula_id,
         'es_docente': False,
         'modo_prueba': False,
-        'template_base': 'plantillas/MasterEstudiante.html',  # ✅ CLAVE: pasar plantilla base
+        'template_base': 'plantillas/MasterEstudiante.html',
     })
-    

@@ -2734,7 +2734,7 @@
             
             if (orderSequence.length === 5) {
                 answerBtn.disabled = false;
-                updateButtonText('¡VERIFICAR ORDEN!');
+                updateButtonText('¡RESPONDER!');
             } else {
                 answerBtn.disabled = true;
                 updateButtonText();
@@ -2749,7 +2749,7 @@
                 answerBtn.innerHTML = `<i class="fas fa-check mr-2"></i> ${customText}`;
             } else {
                 const remaining = 5 - orderSequence.length;
-                answerBtn.innerHTML = `<i class="fas fa-sort-numeric-down mr-2"></i> Faltan ${remaining} números`;
+                answerBtn.innerHTML = `✔ ¡RESPONDER!`;
             }
         }
 
