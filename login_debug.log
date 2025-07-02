@@ -2134,3 +2134,61 @@ DEBUG 2025-07-01 20:55:55,059 middleware 2468 23024 Usuario: 551117955 - URL: se
 DEBUG 2025-07-01 20:56:01,763 middleware 2468 23024 Usuario: 551117955 - URL: cerrar_sesion
 INFO 2025-07-01 20:56:01,777 loguin_views 2468 23024 Logout exitoso para usuario: 551117955
 DEBUG 2025-07-01 20:56:01,784 middleware 2468 23024 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 21:07:35,290 middleware 10928 14668 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-01 21:07:35,496 middleware 10928 14668 URL no encontrada: /favicon.ico
+DEBUG 2025-07-01 21:07:37,023 middleware 10928 14668 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 21:07:54,637 middleware 10928 14668 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 21:07:57,088 loguin_views 10928 14668 Login exitoso para usuario: admin1
+DEBUG 2025-07-01 21:07:57,132 middleware 10928 14668 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-01 21:07:57,139 middleware 10928 14668 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-01 21:07:57,139 decorators 10928 14668 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-01 21:07:57,139 core_views 10928 14668 Usuario admin1 accedió al dashboard admin
+WARNING 2025-07-01 21:07:57,310 middleware 10928 14668 URL no encontrada: /core/admin/None
+DEBUG 2025-07-01 21:07:57,511 middleware 10928 14668 Usuario: admin1 - URL: None
+DEBUG 2025-07-01 21:07:57,560 middleware 10928 14668 Usuario: admin1 - URL: login
+DEBUG 2025-07-01 21:07:59,169 middleware 10928 14668 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 21:08:03,325 middleware 10928 14668 Usuario: admin1 - URL: estudiante_index
+DEBUG 2025-07-01 21:08:03,325 decorators 10928 14668 Admin acceso: admin1 a index
+WARNING 2025-07-01 21:08:03,454 middleware 10928 14668 URL no encontrada: /estudiante/None
+DEBUG 2025-07-01 21:08:05,183 middleware 10928 14668 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-01 21:08:13,292 middleware 10928 14668 Usuario: admin1 - URL: cerrar_sesion
+INFO 2025-07-01 21:08:13,306 loguin_views 10928 14668 Logout exitoso para usuario: admin1
+DEBUG 2025-07-01 21:08:13,317 middleware 10928 14668 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-01 21:08:14,935 middleware 10928 14668 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-01 21:08:17,562 middleware 10928 14668 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-01 21:08:19,950 loguin_views 10928 14668 Login exitoso para usuario: 551117955
+DEBUG 2025-07-01 21:08:19,970 middleware 10928 14668 Usuario: 551117955 - URL: core_estudiante
+DEBUG 2025-07-01 21:08:19,970 middleware 10928 14668 Usuario 551117955 con grupos ['Estudiantes'] accediendo a core_estudiante
+DEBUG 2025-07-01 21:08:19,982 decorators 10928 14668 Estudiante acceso: 551117955 a core_estudiante
+WARNING 2025-07-01 21:08:20,097 middleware 10928 14668 URL no encontrada: /core/estudiante/None
+DEBUG 2025-07-01 21:08:21,903 middleware 10928 14668 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:08:31,560 middleware 10928 14668 Usuario: 551117955 - URL: obtener_niveles_por_clase
+DEBUG 2025-07-01 21:08:31,565 decorators 10928 14668 Estudiante acceso: 551117955 a obtener_niveles_por_clase
+DEBUG 2025-07-01 21:08:32,563 middleware 10928 14668 Usuario: 551117955 - URL: obtener_estadisticas_filtradas
+DEBUG 2025-07-01 21:08:32,566 decorators 10928 14668 Estudiante acceso: 551117955 a obtener_estadisticas_filtradas
+DEBUG 2025-07-01 21:08:34,170 middleware 10928 14668 Usuario: 551117955 - URL: obtener_estadisticas_filtradas
+DEBUG 2025-07-01 21:08:34,170 decorators 10928 14668 Estudiante acceso: 551117955 a obtener_estadisticas_filtradas
+DEBUG 2025-07-01 21:08:37,242 middleware 10928 14668 Usuario: 551117955 - URL: obtener_estadisticas_filtradas
+DEBUG 2025-07-01 21:08:37,243 decorators 10928 14668 Estudiante acceso: 551117955 a obtener_estadisticas_filtradas
+DEBUG 2025-07-01 21:08:38,726 middleware 10928 14668 Usuario: 551117955 - URL: obtener_niveles_por_clase
+DEBUG 2025-07-01 21:08:38,734 decorators 10928 14668 Estudiante acceso: 551117955 a obtener_niveles_por_clase
+DEBUG 2025-07-01 21:08:39,733 middleware 10928 14668 Usuario: 551117955 - URL: obtener_estadisticas_filtradas
+DEBUG 2025-07-01 21:08:39,739 decorators 10928 14668 Estudiante acceso: 551117955 a obtener_estadisticas_filtradas
+DEBUG 2025-07-01 21:08:40,895 middleware 10928 14668 Usuario: 551117955 - URL: obtener_estadisticas_filtradas
+DEBUG 2025-07-01 21:08:40,901 decorators 10928 14668 Estudiante acceso: 551117955 a obtener_estadisticas_filtradas
+DEBUG 2025-07-01 21:08:43,608 middleware 10928 14668 Usuario: 551117955 - URL: obtener_estadisticas_filtradas
+DEBUG 2025-07-01 21:08:43,612 decorators 10928 14668 Estudiante acceso: 551117955 a obtener_estadisticas_filtradas
+DEBUG 2025-07-01 21:08:47,456 middleware 10928 14668 Usuario: 551117955 - URL: obtener_estadisticas_filtradas
+DEBUG 2025-07-01 21:08:47,460 decorators 10928 14668 Estudiante acceso: 551117955 a obtener_estadisticas_filtradas
+DEBUG 2025-07-01 21:08:55,915 middleware 10928 14668 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 21:08:55,917 decorators 10928 14668 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 21:08:55,987 middleware 10928 14668 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 21:08:57,749 middleware 10928 14668 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:09:33,898 middleware 9756 22852 Usuario: 551117955 - URL: estudiante_modulo
+DEBUG 2025-07-01 21:09:33,910 decorators 9756 22852 Estudiante acceso: 551117955 a estudiante_modulo
+WARNING 2025-07-01 21:09:34,056 middleware 9756 22852 URL no encontrada: /estudiante/modulo/None
+DEBUG 2025-07-01 21:09:36,047 middleware 9756 22852 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-01 21:09:38,160 middleware 9756 22852 Usuario: 551117955 - URL: reporte_estudiante_index
+DEBUG 2025-07-01 21:09:38,164 decorators 9756 22852 Estudiante acceso: 551117955 a reporte_estudiante_index
+WARNING 2025-07-01 21:09:38,292 middleware 9756 22852 URL no encontrada: /reporte-estudiante/index/None
+DEBUG 2025-07-01 21:09:40,111 middleware 9756 22852 Usuario: 551117955 - URL: service_worker
