@@ -1,9 +1,13 @@
-from django.shortcuts import render
+from django.shortcuts import render, redirect
 from django.db.models import Count, Avg
 from django.http import JsonResponse
+from django.contrib import messages
+import logging
 from ...models import *
 from ...decorators import docente_required
 
+# Configurar logger
+logger = logging.getLogger('Aplicaciones.core.views')
 
 # Vista para obtener los datos dinámicos del dashboard (llamada por AJAX)
 @docente_required
@@ -47,27 +51,41 @@ def obtener_datos_dashboard(request):
 
 
 # Dashboard Docente Principal
-
 @docente_required
 def dashboard_docente(request):
-    docente = Docentes.objects.get(fk_id_persona__fk_id_usuario=request.user)
-
-    total_clases = Clases.objects.filter(fk_docente=docente).count()
-
-    total_estudiantes = Matriculas.objects.filter(
-        fk_clase__fk_docente=docente
-    ).values('fk_estudiante').distinct().count()
-
-    modulos = Modulos.objects.all()
-
-    promedio_estudiantes = Avance_Matriculados.objects.filter(
-        fk_matricula__fk_clase__fk_docente=docente
-    ).aggregate(promedio=Avg('avm_nota_final'))['promedio']
-
-    context = {
-        'total_clases': total_clases,
-        'total_estudiantes': total_estudiantes,
-        'promedio_estudiantes': float(promedio_estudiantes) if promedio_estudiantes else 0,
-        'modulos': modulos
-    }
-    return render(request, 'masterdocente/core/Index.html', context)
+    """Dashboard para Docentes"""
+    try: 
+        logger.info(f"Usuario {request.user.username} accedió al dashboard docente")
+        # Tu lógica original
+        docente = Docentes.objects.get(fk_id_persona__fk_id_usuario=request.user)
+        total_clases = Clases.objects.filter(fk_docente=docente).count()
+        total_estudiantes = Matriculas.objects.filter(
+            fk_clase__fk_docente=docente
+        ).values('fk_estudiante').distinct().count()
+        modulos = Modulos.objects.all()
+        promedio_estudiantes = Avance_Matriculados.objects.filter(
+            fk_matricula__fk_clase__fk_docente=docente
+        ).aggregate(promedio=Avg('avm_nota_final'))['promedio']
+        context = {
+            'total_clases': total_clases,
+            'total_estudiantes': total_estudiantes,
+            'promedio_estudiantes': float(promedio_estudiantes) if promedio_estudiantes else 0,
+            'modulos': modulos,
+            'user': request.user,
+            'titulo': 'Dashboard Docente'
+        }
+        # Mensaje de bienvenida seguro
+        try:
+            if not request.session.get('welcome_shown'):
+                messages.success(request, f'Bienvenido al dashboard, {request.user.get_full_name() or request.user.username}')
+                request.session['welcome_shown'] = True
+        except Exception as e:
+            logger.warning(f"No se pudo mostrar mensaje de bienvenida: {e}")
+        return render(request, 'masterdocente/core/Index.html', context)
+    except Exception as e:
+        logger.error(f"Error en dashboard_docente: {e}")
+        try:
+            messages.error(request, 'Ocurrió un error al cargar el dashboard')
+        except:
+            pass
+        return redirect('loguin_index')
