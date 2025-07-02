@@ -26,7 +26,7 @@ def index(request):
         # Editar clase
         elif 'editar_clase' in request.POST:
             clase_id = request.POST.get('cla_id')
-            print("🔧 Editando clase ID:", clase_id)  # debug
+            
             clase = get_object_or_404(Clases, pk=clase_id)
 
             form_editar = ClasesForm(request.POST, instance=clase)

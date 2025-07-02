@@ -37,7 +37,7 @@ from .views.reportehistorial  import reporte_dashboard_admin_views
 from .views.reportehistorial import reportes_docente_para_admin_views
 from .views import avance_matriculados_admin_views # para ver y asiganr vidas
 #PWA
-from .views.pwa_views import manifest_json, service_worker
+from .views.pwa_views import manifest_json, service_worker, offline_view
 
 
 
@@ -246,5 +246,6 @@ urlpatterns = [
 
     path('manifest.json', manifest_json, name='manifest'),
     path('sw.js', service_worker, name='service_worker'),
+    path('offline/', offline_view, name='offline'),
 
 ]

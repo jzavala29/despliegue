@@ -2309,3 +2309,134 @@ DEBUG 2025-07-01 21:37:23,970 middleware 29324 3956 Usuario: 551117955 - URL: ce
 INFO 2025-07-01 21:37:23,983 loguin_views 29324 3956 Logout exitoso para usuario: 551117955
 DEBUG 2025-07-01 21:37:23,997 middleware 29324 3956 Usuario: Anónimo - URL: loguin_index
 DEBUG 2025-07-01 21:37:25,627 middleware 29324 3956 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-02 09:26:51,685 middleware 14176 30216 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-02 09:26:51,945 middleware 14176 30216 URL no encontrada: /favicon.ico
+DEBUG 2025-07-02 09:26:53,475 middleware 14176 30216 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-02 09:27:00,678 middleware 14176 30216 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-02 09:27:02,133 loguin_views 14176 30216 Login exitoso para usuario: admin1
+DEBUG 2025-07-02 09:27:02,185 middleware 14176 30216 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-02 09:27:02,191 middleware 14176 30216 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-02 09:27:02,195 decorators 14176 30216 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-02 09:27:02,195 core_views 14176 30216 Usuario admin1 accedió al dashboard admin
+WARNING 2025-07-02 09:27:02,340 middleware 14176 30216 URL no encontrada: /core/admin/None
+DEBUG 2025-07-02 09:27:02,576 middleware 14176 30216 Usuario: admin1 - URL: None
+DEBUG 2025-07-02 09:27:02,635 middleware 14176 30216 Usuario: admin1 - URL: login
+DEBUG 2025-07-02 09:27:04,255 middleware 14176 30216 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:27:08,889 middleware 14176 30216 Usuario: admin1 - URL: cerrar_sesion
+INFO 2025-07-02 09:27:08,906 loguin_views 14176 30216 Logout exitoso para usuario: admin1
+DEBUG 2025-07-02 09:27:08,915 middleware 14176 30216 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-02 09:27:10,525 middleware 14176 30216 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-02 09:27:11,457 middleware 14176 30216 Usuario: Anónimo - URL: core_admin
+INFO 2025-07-02 09:27:11,457 middleware 14176 30216 Usuario no autenticado redirigido desde: core_admin
+DEBUG 2025-07-02 09:27:11,472 middleware 14176 30216 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-02 09:27:12,815 middleware 14176 30216 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-02 09:27:13,075 middleware 14176 30216 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-02 09:27:14,456 middleware 14176 30216 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-02 09:27:23,910 middleware 14176 30216 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-02 09:27:25,616 loguin_views 14176 30216 Login exitoso para usuario: admin1
+DEBUG 2025-07-02 09:27:25,645 middleware 14176 30216 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-02 09:27:25,645 middleware 14176 30216 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-02 09:27:25,651 decorators 14176 30216 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-02 09:27:25,651 core_views 14176 30216 Usuario admin1 accedió al dashboard admin
+WARNING 2025-07-02 09:27:25,735 middleware 14176 30216 URL no encontrada: /core/admin/None
+DEBUG 2025-07-02 09:27:25,849 middleware 14176 30216 Usuario: admin1 - URL: None
+DEBUG 2025-07-02 09:27:25,885 middleware 14176 30216 Usuario: admin1 - URL: login
+DEBUG 2025-07-02 09:27:27,511 middleware 14176 30216 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:27:39,039 middleware 14176 30216 Usuario: admin1 - URL: clase_index
+DEBUG 2025-07-02 09:27:39,042 decorators 14176 30216 Admin acceso: admin1 a index
+WARNING 2025-07-02 09:27:39,205 middleware 14176 30216 URL no encontrada: /clase/None
+DEBUG 2025-07-02 09:27:40,955 middleware 14176 30216 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:33:31,168 middleware 17560 18680 Usuario: admin1 - URL: clase_index
+DEBUG 2025-07-02 09:33:31,168 decorators 17560 18680 Admin acceso: admin1 a index
+WARNING 2025-07-02 09:33:31,303 middleware 17560 18680 URL no encontrada: /clase/None
+DEBUG 2025-07-02 09:33:32,973 middleware 17560 18680 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:35:40,494 middleware 17560 18680 Usuario: admin1 - URL: clase_index
+DEBUG 2025-07-02 09:35:40,494 decorators 17560 18680 Admin acceso: admin1 a index
+WARNING 2025-07-02 09:35:40,594 middleware 17560 18680 URL no encontrada: /clase/None
+DEBUG 2025-07-02 09:35:42,307 middleware 17560 18680 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:36:07,330 middleware 17560 18680 Usuario: admin1 - URL: clase_index
+DEBUG 2025-07-02 09:36:07,330 decorators 17560 18680 Admin acceso: admin1 a index
+WARNING 2025-07-02 09:36:07,411 middleware 17560 18680 URL no encontrada: /clase/None
+DEBUG 2025-07-02 09:36:09,206 middleware 17560 18680 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:37:28,771 middleware 17560 18680 Usuario: admin1 - URL: clase_index
+DEBUG 2025-07-02 09:37:28,778 decorators 17560 18680 Admin acceso: admin1 a index
+WARNING 2025-07-02 09:37:28,903 middleware 17560 18680 URL no encontrada: /clase/None
+DEBUG 2025-07-02 09:37:30,790 middleware 17560 18680 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:37:31,214 middleware 17560 18680 Usuario: admin1 - URL: nivel_index
+DEBUG 2025-07-02 09:37:31,214 decorators 17560 18680 Admin acceso: admin1 a index
+WARNING 2025-07-02 09:37:31,441 middleware 17560 18680 URL no encontrada: /nivel/None
+DEBUG 2025-07-02 09:37:33,118 middleware 17560 18680 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:39:08,948 middleware 24220 31760 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-07-02 09:39:08,948 decorators 24220 31760 Admin acceso: admin1 a index
+DEBUG 2025-07-02 09:39:08,968 middleware 24220 12760 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:39:09,293 middleware 24220 31760 Usuario: admin1 - URL: service_worker
+WARNING 2025-07-02 09:39:09,335 middleware 24220 31760 URL no encontrada: /modulo/None
+DEBUG 2025-07-02 09:39:11,028 middleware 24220 31760 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:39:18,301 middleware 24220 31760 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-07-02 09:39:18,309 decorators 24220 31760 Admin acceso: admin1 a index
+DEBUG 2025-07-02 09:39:18,368 middleware 24220 31760 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-07-02 09:39:18,375 decorators 24220 31760 Admin acceso: admin1 a index
+WARNING 2025-07-02 09:39:18,479 middleware 24220 31760 URL no encontrada: /modulo/None
+DEBUG 2025-07-02 09:39:20,268 middleware 24220 31760 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:39:23,658 middleware 24220 31760 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-07-02 09:39:23,663 decorators 24220 31760 Admin acceso: admin1 a index
+DEBUG 2025-07-02 09:39:23,730 middleware 24220 31760 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-07-02 09:39:23,736 decorators 24220 31760 Admin acceso: admin1 a index
+WARNING 2025-07-02 09:39:23,838 middleware 24220 31760 URL no encontrada: /modulo/None
+DEBUG 2025-07-02 09:39:25,635 middleware 24220 31760 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:40:19,779 middleware 24220 31760 Usuario: admin1 - URL: modulo_index
+DEBUG 2025-07-02 09:40:19,782 decorators 24220 31760 Admin acceso: admin1 a index
+WARNING 2025-07-02 09:40:19,863 middleware 24220 31760 URL no encontrada: /modulo/None
+DEBUG 2025-07-02 09:40:20,994 middleware 24220 31760 Usuario: admin1 - URL: clase_index
+DEBUG 2025-07-02 09:40:20,994 decorators 24220 31760 Admin acceso: admin1 a index
+WARNING 2025-07-02 09:40:21,207 middleware 24220 31760 URL no encontrada: /clase/None
+DEBUG 2025-07-02 09:40:21,533 middleware 24220 31760 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:40:22,862 middleware 24220 31760 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:40:29,513 middleware 24220 31760 Usuario: admin1 - URL: clase_index
+DEBUG 2025-07-02 09:40:29,522 decorators 24220 31760 Admin acceso: admin1 a index
+DEBUG 2025-07-02 09:40:29,592 middleware 24220 31760 Usuario: admin1 - URL: clase_index
+DEBUG 2025-07-02 09:40:29,594 decorators 24220 31760 Admin acceso: admin1 a index
+WARNING 2025-07-02 09:40:29,732 middleware 24220 31760 URL no encontrada: /clase/None
+DEBUG 2025-07-02 09:40:31,553 middleware 24220 31760 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:40:44,400 middleware 24220 31760 Usuario: admin1 - URL: clase_index
+DEBUG 2025-07-02 09:40:44,403 decorators 24220 31760 Admin acceso: admin1 a index
+DEBUG 2025-07-02 09:40:44,486 middleware 24220 31760 Usuario: admin1 - URL: clase_index
+DEBUG 2025-07-02 09:40:44,486 decorators 24220 31760 Admin acceso: admin1 a index
+WARNING 2025-07-02 09:40:44,610 middleware 24220 31760 URL no encontrada: /clase/None
+DEBUG 2025-07-02 09:40:46,385 middleware 24220 31760 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:41:19,233 middleware 24220 31760 Usuario: admin1 - URL: matricula_index
+DEBUG 2025-07-02 09:41:19,235 decorators 24220 31760 Admin acceso: admin1 a index
+WARNING 2025-07-02 09:41:19,334 middleware 24220 31760 URL no encontrada: /matricula/None
+DEBUG 2025-07-02 09:41:21,006 middleware 24220 31760 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:41:28,611 middleware 24220 31760 Usuario: admin1 - URL: administrador_index
+DEBUG 2025-07-02 09:41:28,613 decorators 24220 31760 Admin acceso: admin1 a index
+WARNING 2025-07-02 09:41:28,718 middleware 24220 31760 URL no encontrada: /administrador/None
+DEBUG 2025-07-02 09:41:30,335 middleware 24220 31760 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:41:32,656 middleware 24220 31760 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-02 09:41:32,656 middleware 24220 31760 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-02 09:41:32,663 decorators 24220 31760 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-02 09:41:32,664 core_views 24220 31760 Usuario admin1 accedió al dashboard admin
+WARNING 2025-07-02 09:41:32,805 middleware 24220 31760 URL no encontrada: /core/admin/None
+DEBUG 2025-07-02 09:41:32,897 middleware 24220 31760 Usuario: admin1 - URL: None
+DEBUG 2025-07-02 09:41:32,942 middleware 24220 31760 Usuario: admin1 - URL: login
+DEBUG 2025-07-02 09:41:34,435 middleware 24220 31760 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-02 09:41:39,194 middleware 24220 31760 Usuario: admin1 - URL: cerrar_sesion
+INFO 2025-07-02 09:41:39,208 loguin_views 24220 31760 Logout exitoso para usuario: admin1
+DEBUG 2025-07-02 09:41:39,225 middleware 24220 31760 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-02 09:41:40,928 middleware 24220 31760 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-02 09:41:41,728 middleware 24220 31760 Usuario: Anónimo - URL: core_admin
+INFO 2025-07-02 09:41:41,729 middleware 24220 31760 Usuario no autenticado redirigido desde: core_admin
+DEBUG 2025-07-02 09:41:41,743 middleware 24220 31760 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-02 09:41:43,373 middleware 24220 31760 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-02 09:41:44,504 middleware 24220 31760 Usuario: Anónimo - URL: administrador_index
+INFO 2025-07-02 09:41:44,508 middleware 24220 31760 Usuario no autenticado redirigido desde: administrador_index
+DEBUG 2025-07-02 09:41:44,526 middleware 24220 31760 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-02 09:41:45,945 middleware 24220 31760 Usuario: Anónimo - URL: matricula_index
+INFO 2025-07-02 09:41:45,945 middleware 24220 31760 Usuario no autenticado redirigido desde: matricula_index
+DEBUG 2025-07-02 09:41:45,963 middleware 24220 31760 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-02 09:41:46,143 middleware 24220 31760 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-02 09:41:47,565 middleware 24220 31760 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-02 09:41:49,244 middleware 24220 31760 Usuario: Anónimo - URL: clase_index
+INFO 2025-07-02 09:41:49,244 middleware 24220 31760 Usuario no autenticado redirigido desde: clase_index
+DEBUG 2025-07-02 09:41:49,264 middleware 24220 31760 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-02 09:41:50,913 middleware 24220 31760 Usuario: Anónimo - URL: service_worker
