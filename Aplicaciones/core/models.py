@@ -18,7 +18,7 @@ class Personas(models.Model):
         verbose_name="Fecha de nacimiento:"
     )
     per_cedula = models.CharField(max_length=15,default="Null",null=False,verbose_name="Cédula:")
-    per_telefono = models.CharField(max_length=15,default="Null",null=True,verbose_name="Teléfono:")
+    per_telefono = models.CharField(max_length=15,default="Null",null=True,verbose_name="Celular:")
     per_fecha_actualizacion = models.DateTimeField(auto_now=True,verbose_name='Actualizado el:')
     # Mejorar presentacion de los datos
     def __str__(self):
@@ -59,7 +59,8 @@ class Estudiantes(models.Model):
     # Clave foranea Persona
     fk_id_persona = models.ForeignKey(Personas,verbose_name='Persona',on_delete=models.CASCADE)
     est_contacto_emergencia = models.CharField(max_length=50,default="Null",null=True,verbose_name="Contacto de emergencia:")
-    est_telefono_emergencia = models.CharField(max_length=15,default="Null",null=True,verbose_name="Teléfono de emergencia:")
+    est_parentesco = models.CharField(max_length=20,default="",null=True,verbose_name="Parentesco:")
+    est_telefono_emergencia = models.CharField(max_length=15,default="",null=True,verbose_name="Teléfono de emergencia:")
     est_fotografia = models.ImageField(upload_to='estudiantes/',default=None,null=True,blank=True,verbose_name="Fotografía:")
     est_estado = models.BooleanField(default=True,verbose_name='Estado:')
     def __str__(self):

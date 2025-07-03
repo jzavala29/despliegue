@@ -52,12 +52,17 @@ urlpatterns = [
     path('iniciar_sesion/', loguin_views.iniciar_sesion, name='iniciar_sesion'),
     path('cerrar_sesion/', loguin_views.cerrar_sesion, name='cerrar_sesion'),
     
-    
-    # urrl del core  administrador
+    #######################################DASHBOARD ADMINISTRADOR#################################
+    # Vista Principal del Administrador
     path('core/admin/', core_views.dashboard_admin, name='core_admin'),
-    path('admin/dashboard/data/', core_views.obtener_datos_admin, name='obtener_datos_admin'),
+    # Metodo para Obtener el Top10 Mejores Clases y Promedio Total de los Modulos
+    path('dashboard/admin/data/', core_views.obtener_datos_dashboard_admin, name='obtener_datos_dashboard_admin'),
+    # Metodo para Obtener las Clases por Modulo
+    path('dashboard/admin/clases/<int:modulo_id>/', core_views.obtener_clases_por_modulo, name='obtener_clases_modulo'),
+    # Metodo para Obtener los Estudiantes por Clase y Top5 de los Mejores Estudiantes
+    path('dashboard/admin/estudiantes/<int:clase_id>/', core_views.obtener_estudiantes_por_clase, name ='obtener_estudiantes_clase'),
 
-    ########################################CAMBIO DE CONTRASEÑA################################ no  toque
+    ########################################CAMBIO DE CONTRASEÑA################################
     # Vista para Cambiar la Contraseña del Usuario
     path('cambiar_contrasena/', PasswordChangeView.as_view(template_name='usuarios/cambiar_contrasena.html'), name='cambiar_contrasena'),
     

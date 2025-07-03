@@ -87,7 +87,7 @@ Docentes
                 <td>{{docente.fk_id_persona.fk_id_usuario.email}}</td>
                 <td>{{docente.fk_id_persona.fk_id_usuario.username}}</td>
                 <td>{{docente.fk_id_persona.per_telefono}}</td>
-                {% if docente.doc_estado %}
+                {% if docente.fk_id_persona.fk_id_usuario.is_active %}
                   <td class="text-success">Activo</td>
                 {% else %}
                   <td class="text-danger">Inactivo</td>
