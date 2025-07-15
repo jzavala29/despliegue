@@ -5,7 +5,12 @@ from .models import Administradores, Docentes, Estudiantes, Personas
 def foto_perfil_usuario(request):
     if request.user.is_authenticated:
         try:
-            persona = Personas.objects.get(fk_id_usuario=request.user)
+            # CAMBIO PRINCIPAL: usar filter().first() en lugar de get()
+            persona = Personas.objects.filter(fk_id_usuario=request.user).first()
+            
+            # Si no hay persona, retornar None
+            if not persona:
+                return {'foto_perfil': None}
         except Personas.DoesNotExist:
             return {'foto_perfil': None}
 
