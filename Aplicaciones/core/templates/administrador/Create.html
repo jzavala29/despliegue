@@ -16,9 +16,6 @@ Crear Administrador
 
     <div class="d-sm-flex align-items-center justify-content-between mb-4">
         <h1 class="h3 mb-0 text-gray-800">Administradores</h1>
-        <a href="#" class="d-none d-sm-inline-block btn btn-sm btn-primary shadow-sm">
-            <i class="fas fa-upload fa-sm text-white-50"></i> Importar Administradores
-        </a>
     </div>
 
     <ol class="breadcrumb mb-4">
@@ -31,8 +28,14 @@ Crear Administrador
             <form method="post" enctype="multipart/form-data" action="{% url 'administrador_nuevo' %}">
                 {% csrf_token %}
                 <div class="row g-4">
-                    {% include 'includes/IncludeCreateUserForm.html' %}
-                    {% include 'includes/IncludeCreatePersonaForm.html'  %}
+                    <!-- FORMULARIO DE USER -->
+                    <div class="col-md-6">
+                        {% include 'includes/IncludeCreateUserForm.html' %}
+                    </div>
+                    <!-- FORMULARIO DE PERSONA -->
+                    <div class="col-md-6">
+                        {% include 'includes/IncludeCreatePersonaForm.html'  %}
+                    </div>
                 </div>
                 <div class="col-md-12 text-center mt-5">
                     <button class="btn btn-primary " type="submit">Crear Administrador</button>

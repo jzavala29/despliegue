@@ -1,4 +1,5 @@
 {% extends 'plantillas/MasterAdmin.html'%}
+{% load widget_tweaks %}
 {% block title %}
 Crear Administrador
 {% endblock %}
@@ -14,8 +15,6 @@ Crear Administrador
 <div class="container-fluid">
     <div class="d-sm-flex align-items-center justify-content-between mb-4">
         <h1 class="h3 mb-0 text-gray-800">Estudiantes</h1>
-        <a href="#" class="d-none d-sm-inline-block btn btn-sm btn-primary shadow-sm"><i
-                class="fas fa-upload fa-sm text-white-50"></i> Importar Estudiantes </a>
     </div>
 
     <ol class="breadcrumb mb-4">
@@ -28,9 +27,55 @@ Crear Administrador
             <form method="post" enctype="multipart/form-data" action="{% url 'estudiante_nuevo' %}">
                 {% csrf_token %}
                 <div class="row g-4">
-                    {% include 'includes/IncludeCreateUserForm.html' %}
-                    {% include 'includes/IncludeCreatePersonaForm.html'  %}
-                </div>       
+                    <!-- FORMULARIO DE USER -->
+                    <div class="col-md-6">
+                        {% include 'includes/IncludeCreateUserForm.html' %}
+                    </div>
+                    <!-- FORMULARIO DE PERSONA -->
+                    <div class="col-md-6">
+                        {% include 'includes/IncludeCreatePersonaForm.html'  %}
+                    </div>
+                </div>
+                <!-- FORMULARIO DE ESTUDIANTE -->
+                <div class="row g-4">
+                    <div class="mt-5 text-center text-danger">
+                        <h3 style="font-weight: bold;">DATOS DE EMERGENCIA (OPCIONAL)</h3>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="contacto_emergencia" class="form-label">
+                            <b>Contacto de Emergencia:</b>
+                        </label>
+                        <div class="input-group mb-2">
+                            <span class="input-group-text"><i class="fa-solid fa-address-book"></i></span>
+                            {{ formEstudiante.est_contacto_emergencia|add_class:'form-control' }}
+                        </div>
+                        {% if formEstudiante.est_contacto_emergencia.errors %}
+                            <div class="text-danger">{{ formEstudiante.est_contacto_emergencia.errors.0 }}</div>
+                        {% endif %}
+                        <label for="telefono_emergencia" class="form-label">
+                            <b>Télefono de Emergencia:</b>
+                        </label>
+                        <div class="input-group mb-2">
+                            <span class="input-group-text"><i class="fa-solid fa-phone"></i></span>
+                            {{ formEstudiante.est_telefono_emergencia|add_class:'form-control' }}
+                        </div>
+                        {% if formEstudiante.est_telefono_emergencia.errors %}
+                            <div class="text-danger">{{ formEstudiante.est_telefono_emergencia.errors.0 }}</div>
+                        {% endif %}
+                    </div>   
+                    <div class="col-md-6">
+                        <label for="parentesco" class="form-label">
+                            <b>Parentesco:</b>
+                        </label>
+                        <div class="input-group mb-2">
+                            <span class="input-group-text"><i class="fa-solid fa-person-breastfeeding"></i></span>
+                            {{ formEstudiante.est_parentesco|add_class:'form-control' }}
+                        </div>
+                        {% if formEstudiante.est_parentesco.errors %}
+                            <div class="text-danger">{{ formEstudiante.est_parentesco.errors.0 }}</div>
+                        {% endif %}
+                    </div>           
+                </div>
                 <div class="col-md-12 text-center mt-5">
                     <button class="btn btn-primary " type="submit">Crear Estudiante</button>
                 </div>

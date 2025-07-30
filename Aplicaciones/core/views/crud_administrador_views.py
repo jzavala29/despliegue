@@ -200,6 +200,7 @@ def actualizar_administrador(request):
             usuario.first_name = usuario.first_name.title()
             usuario.last_name = usuario.last_name.title()
             nueva_contrasena = request.POST.get('password')
+            usuario.is_active = True if request.POST.get('estado') == 'True' else False
             if nueva_contrasena:
                 usuario.set_password(nueva_contrasena)
             usuario.save()
@@ -214,7 +215,6 @@ def actualizar_administrador(request):
             # Obtener los datos para tablaAdministradores
             if 'fotografia' in request.FILES:
                 administrador.adm_fotografia = request.FILES['fotografia']           
-            administrador.adm_estado = True if request.POST.get('estado') == 'True' else False
             administrador.save()  # Actualizar los datos de Administradores
             messages.success(request, 'Administrador actualizado exitosamente.')
             return redirect('administrador_index')

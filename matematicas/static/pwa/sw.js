@@ -3,7 +3,8 @@ const urlsToCache = [
 
   '/manifest.json',
   '/static/pwa/icon-192x192.png',
-  '/static/pwa/icon-512x512.png'
+  '/static/pwa/icon-512x512.png',
+  '/offline/',
 ];
 
 // Instalar Service Worker
@@ -71,7 +72,7 @@ self.addEventListener('fetch', function(event) {
         })
         .catch(function() {
           // Solo si no hay internet, usar cache
-          return caches.match(event.request);
+          return caches.match('/offline/');
         })
     );
   }

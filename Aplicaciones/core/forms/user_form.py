@@ -3,7 +3,6 @@ from django.contrib.auth.forms import UserCreationForm # Importar modelo para cr
 from django.contrib.auth.models import User # Importar clase User
 from django.core.validators import RegexValidator,MinLengthValidator # Importar modelo para validaciones
 from django.core.exceptions import ValidationError # Importar modelo de validación de errores
-from django.utils import timezone # Importar modelo de zona horaria
 from datetime import date # Importar modelo de fecha
 import re # Importar expresiones regulares para validaciones
 
@@ -49,7 +48,7 @@ class UserCreateForm(UserCreationForm):
     # Validar correo electrónico
     def clean_email(self):
         email = self.cleaned_data.get('email')
-        dominios_validos = ['gmail.com', 'hotmail.com', 'outlook.com', 'yahoo.com']
+        dominios_validos = ['gmail.com', 'hotmail.com', 'outlook.com', 'yahoo.com', 'eva.semillasdevida.edu.ec']
         if email:
             dominio = email.split('@')[-1]
             if dominio.lower() not in dominios_validos:
@@ -99,7 +98,7 @@ class UserUpdateForm(forms.ModelForm):
     # Validar email cuando cambie
     def clean_email(self):
         email = self.cleaned_data.get('email')
-        dominios_validos = ['gmail.com', 'hotmail.com', 'outlook.com', 'yahoo.com']
+        dominios_validos = ['gmail.com', 'hotmail.com', 'outlook.com', 'yahoo.com', 'eva.semillasdevida.edu.ec']
         if email:
             dominio = email.split('@')[-1]
             if dominio.lower() not in dominios_validos:
@@ -146,8 +145,8 @@ class PersonaCreateForm(forms.Form):
         max_length=10
     )
     per_telefono = forms.CharField(
-        label='Teléfono',
-        widget=forms.TextInput(attrs={'class': 'form-control', 'placeholder': 'Ingrese su número de teléfono'}),
+        label='Celular',
+        widget=forms.TextInput(attrs={'class': 'form-control', 'placeholder': 'Ingrese un número de teléfono'}),
         max_length=10,
         validators=[
             RegexValidator('^[0-9]+$', 'El teléfono solo debe contener números.')
@@ -208,3 +207,69 @@ class PersonaCreateForm(forms.Form):
             verificador = 0
         return verificador == digitos[9]
  
+# VALIDACIONES PARA CAMPOS DE LA TABLA ESTUDIANTES
+OPCIONES_PARENTESCO = [
+    ('', 'Seleccione el parentesco'),  # Opción vacía que obliga a elegir otra
+    ('Padre', 'Padre'),
+    ('Madre', 'Madre'),
+    ('Hermano', 'Hermano'),
+    ('Hermana', 'Hermana'),
+    ('Tío', 'Tío'),
+    ('Tía', 'Tía'),
+    ('Abuelo', 'Abuelo'),
+    ('Abuela', 'Abuela'),
+    ('Otro', 'Otro'),
+]
+class EstudianteForm(forms.Form):
+    est_contacto_emergencia = forms.CharField(
+        label='Contacto de Emergencia',
+        widget=forms.TextInput(attrs={'class': 'form-control', 'placeholder': 'Ingrese los nombres de la persona'}),
+        required=False,
+        validators=[
+            MinLengthValidator(8, 'El nombre es muy corto.'),
+            RegexValidator('^[A-Za-ñÑáéíóúÁÉÍÓÚ ]+$', 'El nombre no puede tener caracteres especiales ni números.')
+        ]
+    )
+    est_parentesco = forms.ChoiceField(
+        label='Parentesco',
+        choices=OPCIONES_PARENTESCO,
+        required=False,
+        widget=forms.Select(attrs={'class': 'form-control'})
+    )
+    est_telefono_emergencia = forms.CharField(
+        label='Télefono de Emergencia',
+        widget=forms.TextInput(attrs={'class': 'form-control', 'placeholder': 'Ingrese el número de teléfono'}),
+        required=False,
+        max_length=10,
+        validators=[
+            RegexValidator('^[0-9]+$', 'El teléfono solo debe contener números.')
+        ]
+    )
+    # Validaciones de numero de teléfono
+    def clean_est_telefono_emergencia(self):
+        telefono = self.cleaned_data['est_telefono_emergencia']
+        if telefono:
+            if not telefono.isdigit():
+                raise ValidationError("El teléfono solo debe contener números.")
+            if len(telefono) != 10:
+                raise ValidationError("El número de celular debe tener exactamente 10 dígitos.")
+            if not telefono.startswith('09'):
+                raise ValidationError("El número de celular debe comenzar con '09'.")
+        return telefono
+    # Validación cruzada: si uno se llena, los demás son obligatorios
+    def clean(self):
+        cleaned_data = super().clean()
+        contacto = cleaned_data.get('est_contacto_emergencia')
+        parentesco = cleaned_data.get('est_parentesco')
+        telefono = cleaned_data.get('est_telefono_emergencia')
+
+        # Si cualquiera está lleno, todos deben estar llenos
+        if contacto or parentesco or telefono:
+            if not contacto:
+                self.add_error('est_contacto_emergencia', 'Debe ingresar el nombre del contacto de emergencia.')
+            if not parentesco or parentesco == '':
+                self.add_error('est_parentesco', 'Debe seleccionar un parentesco.')
+            if not telefono:
+                self.add_error('est_telefono_emergencia', 'Debe ingresar un teléfono de emergencia.')
+
+        return cleaned_data

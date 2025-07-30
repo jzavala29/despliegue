@@ -54,7 +54,7 @@ Administradores
                 <td>{{admin.fk_id_persona.fk_id_usuario.email}}</td>
                 <td>{{admin.fk_id_persona.fk_id_usuario.username}}</td>
                 <td>{{admin.fk_id_persona.per_telefono}}</td>
-                {% if admin.adm_estado %}
+                {% if  admin.fk_id_persona.fk_id_usuario.is_active %}
                   <td class="text-success">Activo</td>
                 {% else %}
                   <td class="text-danger">Inactivo</td>

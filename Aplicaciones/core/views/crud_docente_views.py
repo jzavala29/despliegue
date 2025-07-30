@@ -94,7 +94,7 @@ def exportar_docentes(request):
             persona.per_cedula,
             persona.per_telefono,
             usuario.email,
-            'Activo' if docente.doc_estado else 'Inactivo',  # Estado (mostrar como texto)
+            'Activo' if usuario.is_active else 'Inactivo',  # Estado (mostrar como texto)
             datos_user_creator,  # Admin Responsable de la creacion
             usuario.date_joined.strftime('%Y-%m-%d-%H:%M:%S') if usuario.date_joined else '', # Fecha de Creación
             datos_user_updater,  # Admin Responsable de la actualización
@@ -410,6 +410,7 @@ def actualizar_docente(request):
             usuario.first_name = usuario.first_name.title()
             usuario.last_name = usuario.last_name.title()
             nueva_contrasena = request.POST.get('password')
+            usuario.is_active = True if request.POST.get('estado') == 'True' else False
             if nueva_contrasena:
                 usuario.set_password(nueva_contrasena)
             usuario.save()
@@ -424,7 +425,6 @@ def actualizar_docente(request):
             # Obtener los datos para tabla Docentes
             if 'fotografia' in request.FILES:
                 docente.doc_fotografia = request.FILES['fotografia']
-            docente.doc_estado = True if request.POST.get('estado') == 'True' else False
             docente.save()  # Actualizar los datos de Docentes
             messages.success(request, 'Docente actualizado exitosamente.')
             return redirect('docente_index')
