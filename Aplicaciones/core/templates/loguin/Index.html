@@ -12,8 +12,10 @@
     <title>Sistema Matemáticas</title>
     <link href="{% static 'vendor/fontawesome-free/css/all.min.css'%}" rel="stylesheet" type="text/css" />
     <link rel="stylesheet" href="{% static 'css/Loguin/loguin-estilo.css' %}">
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}" />
+    <!-- Toastr CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
     
-    <!-- Agregar estilos para los mensajes -->
     <style>
         .alert {
             padding: 15px;
@@ -50,6 +52,155 @@
         .message-container {
             margin-bottom: 1rem;
         }
+
+        .recover-link {
+            font-size: 14px;
+            color: #007BFF;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .recover-link:hover {
+            color: #0056b3;
+            text-decoration: underline;
+        }
+
+        .error-message {
+            color: red;
+            font-size: 14px;
+        }
+
+        /* Estilos para el modal mejorado */
+        .modal-content {
+            border-radius: 15px;
+            border: none;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .modal-header {
+            border-bottom: 1px solid #e9ecef;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 15px 15px 0 0;
+        }
+
+        .modal-title {
+            font-weight: 600;
+            font-size: 1.25rem;
+        }
+
+        .btn-close {
+            filter: brightness(0) invert(1);
+        }
+
+        .step-container {
+            padding: 1.5rem;
+            min-height: 200px;
+        }
+
+        .step-title {
+            color: #495057;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .form-control {
+            border-radius: 10px;
+            border: 2px solid #e9ecef;
+            padding: 0.75rem 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-control:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+        }
+
+        .btn-recovery {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            border-radius: 10px;
+            padding: 0.75rem 1.5rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            color: white;
+        }
+
+        .btn-recovery:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+            color: white;
+        }
+
+        .btn-recovery:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .loading-spinner {
+            display: none;
+            width: 20px;
+            height: 20px;
+            border: 2px solid #ffffff;
+            border-top: 2px solid transparent;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .user-info {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 1rem;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .user-info h6 {
+            margin: 0;
+            color: #495057;
+            font-weight: 600;
+        }
+
+        .code-input {
+            font-size: 1.5rem;
+            text-align: center;
+            letter-spacing: 0.5rem;
+            font-weight: 600;
+        }
+
+        .password-strength {
+            margin-top: 0.5rem;
+            font-size: 0.875rem;
+        }
+
+        .strength-weak { color: #dc3545; }
+        .strength-medium { color: #ffc107; }
+        .strength-strong { color: #28a745; }
+
+        /* Toastr custom styles */
+        .toast-success {
+            background-color: #51A351 !important;
+        }
+        
+        .toast-error {
+            background-color: #BD362F !important;
+        }
+        
+        .toast-info {
+            background-color: #2F96B4 !important;
+        }
+        
+        .toast-warning {
+            background-color: #F89406 !important;
+        }
     </style>
 </head>
 
@@ -61,7 +212,6 @@
         <div class="login-header">
             <h1 class="login-title">Bienvenido</h1>
             <p class="login-subtitle">Inicia sesión en tu cuenta</p>
-            
         </div>
 
         <!-- Contenedor para mensajes -->
@@ -92,13 +242,9 @@
                             cursor: pointer; color: #6c757d;"></span>
             </div>
             
-            {% comment %} <div class="checkbox-container">
-                <label class="custom-checkbox">
-                    <input type="checkbox" id="customCheck">
-                    <span class="checkmark"></span>
-                </label>
-                <label class="checkbox-label" for="customCheck">Recordar sesión</label>
-            </div> {% endcomment %}
+            <div class="recover-container" style="text-align: center; margin-bottom: 1rem;">
+                <a href="#" class="recover-link" onclick="openModal()">¿Olvidaste tu contraseña?</a>
+            </div>
             
             <button type="submit" class="btn-login">
                 Iniciar sesión
@@ -106,7 +252,126 @@
         </form>
     </div>
 
+    <!-- Modal de recuperación mejorado -->
+    <div class="modal fade" id="recoverModal" tabindex="-1" aria-labelledby="recoverModalLabel" aria-hidden="true" data-bs-backdrop="static">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="recoverModalLabel">
+                        <i class="fas fa-key me-2"></i>Recuperar contraseña
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar" onclick="closeModal()"></button>
+                </div>
+                
+                <div class="modal-body">
+                    <!-- Paso 1: Verificar email -->
+                    <div id="step1" class="step-container">
+                        <div class="step-title">
+                            <i class="fas fa-envelope me-2"></i>Paso 1: Verificar tu correo electrónico
+                        </div>
+                        <p class="text-muted mb-3">Ingresa tu correo electrónico registrado para enviarte un código de verificación.</p>
+                        
+                        <div class="mb-3">
+                            <input type="email" id="emailInput" class="form-control" 
+                                   placeholder="ejemplo@correo.com" required>
+                        </div>
+                        
+                        <button class="btn btn-recovery w-100" onclick="verificarCorreo()" id="btnEnviarCodigo">
+                            <span class="loading-spinner me-2" id="spinner1"></span>
+                            <i class="fas fa-paper-plane me-2" id="icon1"></i>
+                            <span id="btnText1">Enviar código de verificación</span>
+                        </button>
+                    </div>
+
+                    <!-- Paso 2: Verificar código -->
+                    <div id="step2" class="step-container" style="display:none;">
+                        <div class="step-title">
+                            <i class="fas fa-shield-alt me-2"></i>Paso 2: Verificar código
+                        </div>
+                        
+                        <div class="user-info" id="userInfo">
+                            <h6 id="usuarioNombre"></h6>
+                            <small class="text-muted">Hemos enviado un código de 6 dígitos a tu correo</small>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <input type="text" id="codigoInput" class="form-control code-input" 
+                                   placeholder="000000" maxlength="6" required>
+                            <small class="text-muted">Ingresa el código de 6 dígitos que recibiste por correo</small>
+                        </div>
+                        
+                        <button class="btn btn-recovery w-100" onclick="verificarCodigo()" id="btnVerificarCodigo">
+                            <span class="loading-spinner me-2" id="spinner2"></span>
+                            <i class="fas fa-check me-2" id="icon2"></i>
+                            <span id="btnText2">Verificar código</span>
+                        </button>
+                        
+                        <div class="text-center mt-3">
+                            <button type="button" class="btn btn-link text-muted" onclick="reenviarCodigo()">
+                                <i class="fas fa-redo me-1"></i>¿No recibiste el código? Reenviar
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Paso 3: Nueva contraseña -->
+                    <div id="step3" class="step-container" style="display:none;">
+                        <div class="step-title">
+                            <i class="fas fa-lock me-2"></i>Paso 3: Nueva contraseña
+                        </div>
+                        <p class="text-muted mb-3">Crea una nueva contraseña segura para tu cuenta.</p>
+                        
+                        <div class="mb-3">
+                            <input type="password" id="newPass1" class="form-control" 
+                                   placeholder="Nueva contraseña" required>
+                            <div class="password-strength" id="passwordStrength"></div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <input type="password" id="newPass2" class="form-control" 
+                                   placeholder="Confirmar nueva contraseña" required>
+                        </div>
+                        
+                        <button class="btn btn-recovery w-100" onclick="cambiarContrasena()" id="btnCambiarPass">
+                            <span class="loading-spinner me-2" id="spinner3"></span>
+                            <i class="fas fa-save me-2" id="icon3"></i>
+                            <span id="btnText3">Cambiar contraseña</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{% static 'vendor/bootstrap/js/bootstrap.bundle.min.js'%}"></script>
+    <!-- jQuery DEBE ir antes que otros scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="{% static 'js/bootstrap.min.js'%}"></script> 
+    <!-- Toastr JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+
     <script>
+        // Configuración de Toastr
+        toastr.options = {
+            "closeButton": true,
+            "debug": false,
+            "newestOnTop": true,
+            "progressBar": true,
+            "positionClass": "toast-top-right",
+            "preventDuplicates": false,
+            "onclick": null,
+            "showDuration": "300",
+            "hideDuration": "1000",
+            "timeOut": "5000",
+            "extendedTimeOut": "1000",
+            "showEasing": "swing",
+            "hideEasing": "linear",
+            "showMethod": "fadeIn",
+            "hideMethod": "fadeOut"
+        };
+
+
+        console.log('Script iniciado correctamente'); // Debug
+
         // Auto-ocultar mensajes después de 5 segundos
         document.addEventListener('DOMContentLoaded', () => {
             const alerts = document.querySelectorAll('.alert');
@@ -117,14 +382,14 @@
                     setTimeout(() => {
                         alert.style.display = 'none';
                     }, 500);
-                }, 5000); // 5 segundos
+                }, 5000);
             });
         });
 
-        //ver la contraseña
+        // Ver la contraseña
         document.addEventListener("DOMContentLoaded", function () {
-        const toggle = document.querySelector('.toggle-password');
-        const passwordInput = document.querySelector('#password');
+            const toggle = document.querySelector('.toggle-password');
+            const passwordInput = document.querySelector('#password');
 
             toggle.addEventListener('click', function () {
                 const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
@@ -155,7 +420,7 @@
             }
         }
 
-        // Efecto de typing en el placeholder
+        // Efectos de typing, botones y validación
         function typewriterEffect() {
             const inputs = document.querySelectorAll('.form-control');
             inputs.forEach(input => {
@@ -183,7 +448,6 @@
             });
         }
 
-        // Animación de pulso en el botón al hacer hover
         function addButtonEffects() {
             const button = document.querySelector('.btn-login');
             
@@ -196,7 +460,6 @@
             });
         }
 
-        // Efecto de validación visual
         function addValidationEffects() {
             const inputs = document.querySelectorAll('.form-control');
             
@@ -219,13 +482,717 @@
             });
         }
 
+        // Función fallback para mostrar alertas si Toastr falla
+        function showCustomAlert(message, type = 'info') {
+            console.log('Mostrando alerta personalizada:', message, type);
+            
+            // Crear el elemento de alerta
+            const alertDiv = document.createElement('div');
+            alertDiv.className = `alert alert-${type} alert-dismissible fade show`;
+            alertDiv.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                z-index: 9999;
+                max-width: 400px;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+                border-radius: 8px;
+            `;
+            
+            alertDiv.innerHTML = `
+                ${message}
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            `;
+            
+            // Añadir al body
+            document.body.appendChild(alertDiv);
+            
+            // Auto-remover después de 5 segundos
+            setTimeout(() => {
+                if (alertDiv.parentNode) {
+                    alertDiv.remove();
+                }
+            }, 5000);
+        }
+
+        // Función de prueba para verificar conectividad
+        function testConnection() {
+            console.log('=== PROBANDO CONEXIÓN ===');
+            console.log('jQuery disponible:', typeof $ !== 'undefined');
+            console.log('Toastr disponible:', typeof toastr !== 'undefined');
+            console.log('Bootstrap disponible:', typeof bootstrap !== 'undefined');
+            console.log('CSRF Token:', getCookie('csrftoken'));
+            console.log('Elementos del DOM:');
+            console.log('- emailInput:', document.getElementById('emailInput'));
+            console.log('- step1:', document.getElementById('step1'));
+            console.log('- step2:', document.getElementById('step2'));
+            console.log('- step3:', document.getElementById('step3'));
+            
+            // Probar sistema de alertas
+            try {
+                if (typeof toastr !== 'undefined' && toastr.info) {
+                    toastr.info('🔧 Prueba de Toastr - Funcionando correctamente');
+                } else {
+                    showCustomAlert('🔧 Prueba de alerta personalizada - Toastr no disponible', 'info');
+                }
+            } catch (e) {
+                console.warn('Error con Toastr, usando fallback:', e);
+                showCustomAlert('🔧 Prueba de alerta personalizada - Fallback activado', 'info');
+            }
+        }
+
         // Inicializar efectos
         document.addEventListener('DOMContentLoaded', () => {
+            console.log('=== DOM CARGADO ===');
+            
             createParticles();
             typewriterEffect();
             addButtonEffects();
             addValidationEffects();
+            
+            // Agregar event listeners para el modal
+            initializeModalEvents();
+            
+            // Ejecutar prueba de conexión
+            setTimeout(testConnection, 1000);
         });
-</script>
+
+        // Funciones del modal de recuperación
+        function openModal() {
+            console.log('Abriendo modal'); // Debug
+            resetModal();
+            const modal = new bootstrap.Modal(document.getElementById('recoverModal'));
+            modal.show();
+        }
+
+        function closeModal() {
+            const modalElement = document.getElementById('recoverModal');
+            const modalInstance = bootstrap.Modal.getInstance(modalElement);
+            if (modalInstance) {
+                modalInstance.hide();
+            }
+            resetModal();
+        }
+
+        function resetModal() {
+            console.log('Reseteando modal'); // Debug
+            currentStep = 1;
+            userEmail = '';
+            userId = null;
+            
+            // Mostrar solo el paso 1
+            document.getElementById('step1').style.display = 'block';
+            document.getElementById('step2').style.display = 'none';
+            document.getElementById('step3').style.display = 'none';
+            
+            // Limpiar campos
+            document.getElementById('emailInput').value = '';
+            document.getElementById('codigoInput').value = '';
+            document.getElementById('newPass1').value = '';
+            document.getElementById('newPass2').value = '';
+            
+            // Resetear botones
+            resetButton('btnEnviarCodigo', 'Enviar código de verificación', 'fas fa-paper-plane');
+            resetButton('btnVerificarCodigo', 'Verificar código', 'fas fa-check');
+            resetButton('btnCambiarPass', 'Cambiar contraseña', 'fas fa-save');
+        }
+
+        function setLoading(buttonId, spinnerId, textId, loadingText) {
+            const button = document.getElementById(buttonId);
+            const spinner = document.getElementById(spinnerId);
+            const text = document.getElementById(textId);
+            
+            button.disabled = true;
+            spinner.style.display = 'inline-block';
+            text.textContent = loadingText;
+        }
+
+        function resetButton(buttonId, originalText, iconClass) {
+            const button = document.getElementById(buttonId);
+            const spinner = button.querySelector('.loading-spinner');
+            const text = button.querySelector('span:last-child');
+            const icon = button.querySelector('i[id^="icon"]');
+            
+            button.disabled = false;
+            if (spinner) spinner.style.display = 'none';
+            if (text) text.textContent = originalText;
+            if (icon) icon.className = iconClass + ' me-2';
+        }
+
+        function goToStep(step) {
+            console.log('Cambiando a paso:', step); // Debug
+            
+            // Ocultar todos los pasos
+            document.getElementById('step1').style.display = 'none';
+            document.getElementById('step2').style.display = 'none';
+            document.getElementById('step3').style.display = 'none';
+            
+            // Mostrar el paso actual
+            document.getElementById('step' + step).style.display = 'block';
+            currentStep = step;
+            
+            console.log('Paso actual:', currentStep); // Debug
+        }
+
+        // Función corregida para verificar correo
+        function verificarCorreo() {
+            console.log('=== INICIANDO VERIFICACIÓN DE CORREO ===');
+            
+            const email = document.getElementById('emailInput').value.trim();
+            console.log('Email ingresado:', email);
+            
+            // Validación básica
+            if (!email) {
+                console.log('❌ Error: Email vacío');
+                toastr.error('Por favor, ingresa tu correo electrónico.');
+                return;
+            }
+            
+            if (!isValidEmail(email)) {
+                console.log('❌ Error: Email inválido');
+                toastr.error('Por favor, ingresa un correo electrónico válido.');
+                return;
+            }
+            
+            console.log('✅ Email válido, preparando petición...');
+            
+            // Obtener CSRF token
+            const csrfToken = getCookie('csrftoken');
+            console.log('CSRF Token:', csrfToken);
+            
+            // Mostrar estado de carga
+            setLoading('btnEnviarCodigo', 'spinner1', 'btnText1', 'Verificando correo...');
+            
+            // Preparar datos
+            const formData = new URLSearchParams();
+            formData.append('email', email);
+            
+            console.log('Datos a enviar:', formData.toString());
+            
+            fetch('/enviar_codigo/', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded',
+                    'X-CSRFToken': csrfToken,
+                    'X-Requested-With': 'XMLHttpRequest'
+                },
+                body: formData
+            })
+            .then(response => {
+                console.log('=== RESPUESTA RECIBIDA ===');
+                console.log('Status:', response.status);
+                console.log('Status Text:', response.statusText);
+                
+                // NO lanzar error aquí, procesar la respuesta independientemente del status
+                return response.text().then(text => {
+                    console.log('Respuesta como texto:', text);
+                    try {
+                        const data = JSON.parse(text);
+                        return { data, status: response.status, ok: response.ok };
+                    } catch (e) {
+                        console.error('Error al parsear JSON:', e);
+                        throw new Error('Respuesta no es JSON válido: ' + text);
+                    }
+                });
+            })
+            .then(result => {
+                const { data, status, ok } = result;
+                console.log('=== DATOS PROCESADOS ===');
+                console.log('Datos completos:', data);
+                console.log('Status:', status);
+                console.log('Success:', data.success);
+                
+                // Resetear botón siempre
+                resetButton('btnEnviarCodigo', 'Enviar código de verificación', 'fas fa-paper-plane');
+                
+                if (data.success === true) {
+                    console.log('✅ ÉXITO - Código enviado');
+                    
+                    // Guardar datos
+                    userEmail = email;
+                    userId = data.user_id;
+                    
+                    console.log('Datos guardados - Email:', userEmail, 'UserID:', userId);
+                    
+                    // Actualizar nombre de usuario
+                    const nombreElement = document.getElementById('usuarioNombre');
+                    if (nombreElement && data.nombre) {
+                        nombreElement.textContent = `¡Hola, ${data.nombre}!`;
+                        console.log('Nombre actualizado:', data.nombre);
+                    }
+                    
+                    // Mostrar mensaje de éxito
+                    showToastr('success', '✅ Código enviado correctamente a tu correo electrónico.');
+                    
+                    // Cambiar al paso 2
+                    console.log('🔄 Cambiando al paso 2...');
+                    setTimeout(() => {
+                        goToStep(2);
+                        
+                        // Focus en el campo de código
+                        setTimeout(() => {
+                            const codigoInput = document.getElementById('codigoInput');
+                            if (codigoInput) {
+                                codigoInput.focus();
+                                console.log('✅ Focus aplicado al campo código');
+                            }
+                        }, 500);
+                    }, 100);
+                    
+                } else {
+                    // Mostrar error del servidor
+                    console.log('❌ ERROR del servidor:', data.error);
+                    showToastr('error', data.error || 'Error al verificar el correo electrónico.');
+                }
+            })
+            .catch(error => {
+                console.error('=== ERROR DE CONEXIÓN ===');
+                console.error('Error completo:', error);
+                
+                resetButton('btnEnviarCodigo', 'Enviar código de verificación', 'fas fa-paper-plane');
+                showToastr('error', 'Error de conexión: ' + error.message);
+            });
+        }
+
+        // Función corregida para verificar código
+        function verificarCodigo() {
+            console.log('=== INICIANDO VERIFICACIÓN DE CÓDIGO ===');
+            
+            const codigo = document.getElementById('codigoInput').value.trim();
+            console.log('Código ingresado:', codigo);
+            
+            if (!codigo) {
+                console.log('❌ Error: Código vacío');
+                toastr.error('Por favor, ingresa el código de verificación.');
+                return;
+            }
+            
+            if (codigo.length !== 6) {
+                console.log('❌ Error: Código longitud incorrecta');
+                toastr.error('El código debe tener 6 dígitos.');
+                return;
+            }
+            
+            console.log('✅ Código válido, enviando petición...');
+            
+            setLoading('btnVerificarCodigo', 'spinner2', 'btnText2', 'Verificando código...');
+            
+            const formData = new URLSearchParams();
+            formData.append('codigo', codigo);
+            
+            fetch('/verificar_codigo/', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded',
+                    'X-CSRFToken': getCookie('csrftoken'),
+                    'X-Requested-With': 'XMLHttpRequest'
+                },
+                body: formData
+            })
+            .then(response => {
+                console.log('=== RESPUESTA VERIFICACIÓN CÓDIGO ===');
+                console.log('Status:', response.status);
+                
+                // Procesar respuesta independientemente del status
+                return response.text().then(text => {
+                    console.log('Respuesta como texto:', text);
+                    try {
+                        const data = JSON.parse(text);
+                        return { data, status: response.status, ok: response.ok };
+                    } catch (e) {
+                        console.error('Error al parsear JSON:', e);
+                        throw new Error('Respuesta no es JSON válido: ' + text);
+                    }
+                });
+            })
+            .then(result => {
+                const { data, status, ok } = result;
+                console.log('=== DATOS VERIFICACIÓN PROCESADOS ===');
+                console.log('Datos completos:', data);
+                
+                resetButton('btnVerificarCodigo', 'Verificar código', 'fas fa-check');
+                
+                if (data.success === true) {
+                    console.log('✅ ÉXITO - Código verificado');
+                    
+                    showToastr('success', '✅ Código verificado correctamente.');
+                    
+                    console.log('🔄 Cambiando al paso 3...');
+                    setTimeout(() => {
+                        goToStep(3);
+                        
+                        // Focus en el primer campo de contraseña
+                        setTimeout(() => {
+                            const passInput = document.getElementById('newPass1');
+                            if (passInput) {
+                                passInput.focus();
+                                console.log('✅ Focus aplicado al campo contraseña');
+                            }
+                        }, 500);
+                    }, 100);
+                } else {
+                    console.log('❌ Error de verificación:', data.error);
+                    showToastr('error', data.error || 'Código incorrecto.');
+                }
+            })
+            .catch(error => {
+                console.error('=== ERROR VERIFICACIÓN CÓDIGO ===', error);
+                resetButton('btnVerificarCodigo', 'Verificar código', 'fas fa-check');
+                showToastr('error', 'Error de conexión: ' + error.message);
+            });
+        }
+
+        function getCookie(name) {
+            let cookieValue = null;
+            if (document.cookie && document.cookie !== '') {
+                const cookies = document.cookie.split(';');
+                for (let i = 0; i < cookies.length; i++) {
+                    const cookie = cookies[i].trim();
+                    if (cookie.substring(0, name.length + 1) === (name + '=')) {
+                        cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+                        break;
+                    }
+                }
+            }
+            return cookieValue;
+        }
+
+        // Función corregida para cambiar contraseña
+        function cambiarContrasena() {
+            console.log('=== INICIANDO CAMBIO DE CONTRASEÑA ===');
+            
+            const pass1 = document.getElementById('newPass1').value.trim();
+            const pass2 = document.getElementById('newPass2').value.trim();
+            
+            console.log('Contraseña 1 length:', pass1.length);
+            console.log('Contraseña 2 length:', pass2.length);
+            console.log('UserEmail disponible:', userEmail); // Debug para verificar la variable
+            
+            // Validaciones mejoradas
+            if (!pass1 || !pass2) {
+                showToastr('error', 'Por favor, completa ambos campos de contraseña.');
+                return;
+            }
+            
+            if (pass1 !== pass2) {
+                showToastr('error', 'Las contraseñas no coinciden.');
+                return;
+            }
+            
+            // Cambiar a 6 caracteres para coincidir con el backend
+            if (pass1.length < 6) {
+                showToastr('error', 'La contraseña debe tener al menos 6 caracteres.');
+                return;
+            }
+            
+            // Validación opcional de fortaleza (puedes comentar si es muy estricta)
+            if (!/(?=.*[a-z])(?=.*[A-Z])(?=.*\d)/.test(pass1)) {
+                showToastr('warning', 'Recomendación: La contraseña debería contener mayúsculas, minúsculas y números para mayor seguridad.');
+                // No return aquí, solo advertencia
+            }
+            
+            console.log('✅ Validaciones pasadas, enviando petición...');
+            
+            setLoading('btnCambiarPass', 'spinner3', 'btnText3', 'Cambiando contraseña...');
+            
+            // Verificar que userEmail esté definido
+            if (!userEmail) {
+                console.error('❌ userEmail no está definido');
+                resetButton('btnCambiarPass', 'Cambiar contraseña', 'fas fa-save');
+                showToastr('error', 'Error: Email de usuario no disponible. Reinicia el proceso.');
+                return;
+            }
+            
+            // Preparar datos - IMPORTANTE: usar FormData en lugar de URLSearchParams
+            const formData = new FormData();
+            formData.append('pass1', pass1);
+            formData.append('pass2', pass2);
+            formData.append('user_email', userEmail);
+            formData.append('step', 'change_password');
+            formData.append('csrfmiddlewaretoken', getCookie('csrftoken')); // Agregar CSRF token
+            
+            console.log('Datos a enviar:', {
+                pass1: '***hidden***',
+                pass2: '***hidden***',
+                user_email: userEmail,
+                step: 'change_password',
+                csrf_token: getCookie('csrftoken') ? 'presente' : 'ausente'
+            });
+            
+            fetch('/cambiar_contrasena/', {
+                method: 'POST',
+                headers: {
+                    'X-CSRFToken': getCookie('csrftoken'),
+                    'X-Requested-With': 'XMLHttpRequest',
+                    'Accept': 'application/json'
+                    // NO incluir Content-Type cuando usas FormData
+                },
+                body: formData // Usar FormData directamente
+            })
+            .then(response => {
+                console.log('=== RESPUESTA CAMBIO CONTRASEÑA ===');
+                console.log('Status:', response.status);
+                console.log('Status OK:', response.ok);
+                console.log('Content-Type:', response.headers.get('Content-Type'));
+                console.log('Response URL:', response.url); // Para detectar redirecciones
+                
+                // Verificar si la respuesta es realmente JSON
+                const contentType = response.headers.get('Content-Type');
+                if (!contentType || !contentType.includes('application/json')) {
+                    console.warn('⚠️ Advertencia: Respuesta no es JSON, es:', contentType);
+                }
+                
+                return response.text().then(text => {
+                    console.log('Respuesta completa como texto:', text.substring(0, 500) + '...');
+                    
+                    // Verificar si es HTML (error del servidor o redirección)
+                    if (text.trim().startsWith('<!DOCTYPE') || text.trim().startsWith('<html')) {
+                        console.error('❌ El servidor devolvió HTML en lugar de JSON');
+                        console.error('Posibles causas:');
+                        console.error('1. Error 500 en el servidor');
+                        console.error('2. Redirección a página de login');
+                        console.error('3. URL incorrecta');
+                        console.error('4. Problema con CSRF token');
+                        throw new Error('El servidor devolvió HTML en lugar de JSON. Posible error 500 o redirección.');
+                    }
+                    
+                    try {
+                        const data = JSON.parse(text);
+                        return { data, status: response.status, ok: response.ok };
+                    } catch (parseError) {
+                        console.error('Error específico al parsear JSON:', parseError);
+                        console.error('Texto que causó el error:', text);
+                        throw new Error(`Error al parsear JSON: ${parseError.message}. Respuesta del servidor: ${text.substring(0, 200)}...`);
+                    }
+                });
+            })
+            .then(result => {
+                const { data, status, ok } = result;
+                console.log('=== DATOS CAMBIO CONTRASEÑA PROCESADOS ===');
+                console.log('Datos completos:', data);
+                console.log('Status HTTP:', status);
+                console.log('Response OK:', ok);
+                
+                resetButton('btnCambiarPass', 'Cambiar contraseña', 'fas fa-save');
+                
+                if (data.success === true) {
+                    console.log('✅ ÉXITO - Contraseña cambiada');
+                    showToastr('success', '🎉 ¡Contraseña cambiada exitosamente! Ahora puedes iniciar sesión.');
+                    
+                    // Limpiar campos sensibles
+                    document.getElementById('newPass1').value = '';
+                    document.getElementById('newPass2').value = '';
+                    
+                    setTimeout(() => {
+                        closeModal();
+                        // Opcional: mostrar mensaje en la página principal
+                        showToastr('info', 'Puedes iniciar sesión con tu nueva contraseña.');
+                    }, 2000);
+                } else {
+                    console.log('❌ Error al cambiar contraseña:', data.error);
+                    showToastr('error', data.error || 'Error al cambiar la contraseña.');
+                    
+                    // Si hay error de sesión, volver al paso 1
+                    if (data.error && (data.error.includes('sesión') || data.error.includes('Sesión'))) {
+                        console.log('🔄 Error de sesión, regresando al paso 1');
+                        setTimeout(() => {
+                            goToStep(1);
+                            showToastr('info', 'Por favor, inicia el proceso nuevamente.');
+                        }, 1500);
+                    }
+                }
+            })
+            .catch(error => {
+                console.error('=== ERROR CAMBIO CONTRASEÑA ===');
+                console.error('Error completo:', error);
+                console.error('Stack trace:', error.stack);
+                
+                resetButton('btnCambiarPass', 'Cambiar contraseña', 'fas fa-save');
+                
+                // Mensaje de error más específico según el tipo de error
+                let errorMessage = 'Error de conexión: ';
+                if (error.message.includes('HTML en lugar de JSON')) {
+                    errorMessage = '🔧 Error del servidor. Revisa la consola del navegador y los logs de Django.';
+                } else if (error.message.includes('Failed to fetch')) {
+                    errorMessage = '🌐 Error de conexión. Verifica tu internet.';
+                } else if (error.message.includes('NetworkError')) {
+                    errorMessage = '🔌 Error de red. Verifica la URL y el servidor.';
+                } else {
+                    errorMessage += error.message;
+                }
+                
+                console.log('Mostrando mensaje error:', errorMessage);
+                showToastr('error', errorMessage);
+            });
+        }
+
+        // Función mejorada para mostrar mensajes Toastr con fallback
+        function showToastr(type, message) {
+            console.log(`Mostrando mensaje ${type}:`, message);
+            
+            try {
+                // Verificar si Toastr está disponible y funcionando
+                if (typeof toastr !== 'undefined' && toastr[type] && typeof toastr[type] === 'function') {
+                    toastr[type](message);
+                } else {
+                    console.warn('Toastr no disponible, usando fallback');
+                    showCustomAlert(message, type);
+                }
+            } catch (toastrError) {
+                console.warn('Error con Toastr:', toastrError);
+                showCustomAlert(message, type);
+            }
+        }
+
+        // Variables globales - declarar solo una vez al inicio del script
+        // IMPORTANTE: Asegúrate de que estas variables solo se declaren UNA VEZ
+        var currentStep = 1;  // Cambiar let por var para evitar redeclaraciones
+        var userEmail = '';
+        var userId = null;
+
+        // Función para limpiar conflictos de variables
+        function initializeGlobalVariables() {
+            // Solo inicializar si no existen
+            if (typeof window.currentStep === 'undefined') {
+                window.currentStep = 1;
+            }
+            if (typeof window.userEmail === 'undefined') {
+                window.userEmail = '';
+            }
+            if (typeof window.userId === 'undefined') {
+                window.userId = null;
+            }
+        }
+
+        // Función corregida para reenviar código
+        function reenviarCodigo() {
+            if (!userEmail) {
+                toastr.error('Error: No se pudo reenviar el código.');
+                return;
+            }
+            
+            console.log('=== REENVIANDO CÓDIGO ===');
+            console.log('Email:', userEmail);
+            
+            showToastr('info', '📨 Reenviando código...');
+            
+            const formData = new URLSearchParams();
+            formData.append('email', userEmail);
+            
+            fetch('/enviar_codigo/', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded',
+                    'X-CSRFToken': getCookie('csrftoken'),
+                    'X-Requested-With': 'XMLHttpRequest'
+                },
+                body: formData
+            })
+            .then(response => {
+                return response.text().then(text => {
+                    try {
+                        const data = JSON.parse(text);
+                        return { data, status: response.status, ok: response.ok };
+                    } catch (e) {
+                        throw new Error('Respuesta no es JSON válido: ' + text);
+                    }
+                });
+            })
+            .then(result => {
+                const { data, status, ok } = result;
+                
+                if (data.success === true) {
+                    showToastr('success', '✅ Código reenviado correctamente.');
+                } else {
+                    showToastr('error', data.error || 'Error al reenviar el código.');
+                }
+            })
+            .catch(error => {
+                console.error('Error al reenviar:', error);
+                showToastr('error', 'Error de conexión al reenviar el código.');
+            });
+        }
+
+        // Funciones auxiliares
+        function isValidEmail(email) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return emailRegex.test(email);
+        }
+
+        
+        // Event listeners adicionales
+        function initializeModalEvents() {
+            // Permitir solo números en el campo de código
+            document.getElementById('codigoInput').addEventListener('input', function(e) {
+                this.value = this.value.replace(/[^0-9]/g, '');
+            });
+            
+            // Validación de fortaleza de contraseña
+            document.getElementById('newPass1').addEventListener('input', function(e) {
+                checkPasswordStrength(this.value);
+            });
+            
+            // Enter key para cada paso
+            document.getElementById('emailInput').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') verificarCorreo();
+            });
+            
+            document.getElementById('codigoInput').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') verificarCodigo();
+            });
+            
+            document.getElementById('newPass2').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') cambiarContrasena();
+            });
+        }
+
+        function checkPasswordStrength(password) {
+            const strengthDiv = document.getElementById('passwordStrength');
+            
+            if (password.length === 0) {
+                strengthDiv.innerHTML = '';
+                return;
+            }
+            
+            let strength = 0;
+            let feedback = [];
+            
+            if (password.length >= 8) strength++;
+            else feedback.push('al menos 8 caracteres');
+            
+            if (/[a-z]/.test(password)) strength++;
+            else feedback.push('letras minúsculas');
+            
+            if (/[A-Z]/.test(password)) strength++;
+            else feedback.push('letras mayúsculas');
+            
+            if (/[0-9]/.test(password)) strength++;
+            else feedback.push('números');
+            
+            if (/[^A-Za-z0-9]/.test(password)) strength++;
+            else feedback.push('símbolos especiales');
+            
+            let strengthText = '';
+            let strengthClass = '';
+            
+            if (strength < 2) {
+                strengthText = '🔴 Débil';
+                strengthClass = 'strength-weak';
+            } else if (strength < 4) {
+                strengthText = '🟡 Media';
+                strengthClass = 'strength-medium';
+            } else {
+                strengthText = '🟢 Fuerte';
+                strengthClass = 'strength-strong';
+            }
+            
+            if (feedback.length > 0) {
+                strengthText += ` - Necesita: ${feedback.join(', ')}`;
+            }
+            
+            strengthDiv.innerHTML = `<span class="${strengthClass}">${strengthText}</span>`;
+        }
+
+    </script>
 </body>
 </html>

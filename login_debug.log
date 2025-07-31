@@ -2306,3 +2306,1394 @@ DEBUG 2025-07-07 19:57:34,010 middleware 14560 9268 Usuario: 551117955 - URL: ve
 DEBUG 2025-07-07 19:57:34,012 decorators 14560 9268 Estudiante acceso: 551117955 a ver_niveles_modulo
 WARNING 2025-07-07 19:57:34,072 middleware 14560 9268 URL no encontrada: /modulo/3/niveles/None
 DEBUG 2025-07-07 19:57:37,094 middleware 14560 9268 Usuario: 551117955 - URL: service_worker
+DEBUG 2025-07-30 08:43:26,198 middleware 13492 18780 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 08:43:26,485 middleware 13492 18780 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 08:43:28,745 middleware 13492 18780 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 08:43:28,787 middleware 13492 18780 Usuario: Anónimo - URL: manifest
+DEBUG 2025-07-30 08:43:28,797 middleware 13492 2224 Usuario: Anónimo - URL: offline
+INFO 2025-07-30 08:43:28,797 middleware 13492 2224 Usuario no autenticado redirigido desde: offline
+DEBUG 2025-07-30 08:43:28,806 middleware 13492 18780 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 08:43:58,401 middleware 13492 18780 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 08:53:16,603 middleware 13492 5168 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 08:53:19,189 middleware 13492 5168 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 08:59:46,646 middleware 13492 1092 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 08:59:48,556 middleware 13492 1092 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 08:59:52,051 middleware 13492 1092 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 08:59:52,064 loguin_views 13492 1092 Intento de login fallido: usuario/email 'Narcisa' no encontrado
+DEBUG 2025-07-30 08:59:53,790 middleware 13492 1092 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 08:59:57,203 middleware 13492 1092 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 08:59:57,215 loguin_views 13492 1092 Intento de login fallido: usuario/email 'Narcisa' no encontrado
+DEBUG 2025-07-30 08:59:58,971 middleware 13492 1092 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 08:59:59,687 middleware 13492 1092 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 08:59:59,699 loguin_views 13492 1092 Intento de login fallido: usuario/email 'Narcisa' no encontrado
+DEBUG 2025-07-30 09:00:01,473 middleware 13492 1092 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 09:00:02,748 middleware 13492 1092 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 09:00:02,753 loguin_views 13492 1092 Intento de login fallido: usuario/email 'Narcisa' no encontrado
+DEBUG 2025-07-30 09:00:04,575 middleware 13492 1092 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 09:02:55,209 middleware 13492 1092 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 09:02:55,215 loguin_views 13492 1092 Intento de login fallido: usuario/email 'Narcisa' no encontrado
+ERROR 2025-07-30 09:02:55,241 loguin_views 13492 1092 Error en iniciar_sesion: Reverse for 'recuperar_contrasena' not found. 'recuperar_contrasena' is not a valid view function or pattern name.
+Traceback (most recent call last):
+  File "C:\Users\Narcisa\Desktop\SISTEMAS\LIBRO_MATEMATICAS\project_matematicas\Aplicaciones\core\views\loguin_views.py", line 81, in iniciar_sesion
+    usuario = User.objects.get(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Narcisa\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Narcisa\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\query.py", line 649, in get
+    raise self.model.DoesNotExist(
+django.contrib.auth.models.User.DoesNotExist: User matching query does not exist.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Narcisa\Desktop\SISTEMAS\LIBRO_MATEMATICAS\project_matematicas\Aplicaciones\core\views\loguin_views.py", line 92, in iniciar_sesion
+    return render(request, 'loguin/Index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Narcisa\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Narcisa\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Narcisa\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Narcisa\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Narcisa\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Narcisa\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\template\base.py", line 1008, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Narcisa\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\template\base.py", line 969, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Narcisa\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\template\defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Narcisa\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\urls\base.py", line 88, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Narcisa\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\urls\resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'recuperar_contrasena' not found. 'recuperar_contrasena' is not a valid view function or pattern name.
+
+DEBUG 2025-07-30 09:02:57,287 middleware 13492 1092 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 09:03:17,545 middleware 13492 1092 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 09:03:17,548 loguin_views 13492 1092 Intento de login fallido: usuario/email 'Narcisa' no encontrado
+DEBUG 2025-07-30 09:03:19,254 middleware 13492 1092 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 09:03:47,240 middleware 13492 1092 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 09:03:47,241 loguin_views 13492 1092 Intento de login fallido: usuario/email 'Narcisa' no encontrado
+DEBUG 2025-07-30 09:03:49,110 middleware 13492 1092 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 09:03:53,439 middleware 13492 1092 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 09:03:53,442 loguin_views 13492 1092 Intento de login fallido: usuario/email 'Narcisa' no encontrado
+WARNING 2025-07-30 09:03:53,540 middleware 13492 1092 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 10:50:01,816 middleware 13492 14780 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 10:50:01,831 loguin_views 13492 14780 Intento de login fallido: usuario/email 'Narcisa' no encontrado
+WARNING 2025-07-30 10:50:02,196 middleware 13492 14780 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 11:52:02,327 middleware 3964 9244 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 11:52:04,623 middleware 3964 9244 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 11:56:09,896 middleware 3964 9244 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 11:56:09,897 middleware 3964 9244 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 11:56:09,904 middleware 3964 9244 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 11:56:12,189 middleware 3964 9244 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 11:56:12,189 middleware 3964 9244 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 11:56:12,195 middleware 3964 9244 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 11:56:12,423 middleware 3964 9244 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 11:56:12,423 middleware 3964 9244 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 11:56:12,434 middleware 3964 9244 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 11:56:12,693 middleware 3964 9244 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 11:56:12,693 middleware 3964 9244 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 11:56:12,699 middleware 3964 9244 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 11:56:29,160 middleware 3964 9244 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 11:56:29,790 loguin_views 3964 9244 Credenciales incorrectas para usuario: admin1
+DEBUG 2025-07-30 11:56:32,379 middleware 3964 9244 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 11:56:43,613 middleware 3964 9244 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 11:56:44,250 loguin_views 3964 9244 Credenciales incorrectas para usuario: admin1
+DEBUG 2025-07-30 11:56:46,069 middleware 3964 9244 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 11:56:55,477 middleware 3964 9244 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 11:56:56,031 loguin_views 3964 9244 Credenciales incorrectas para usuario: docente1
+DEBUG 2025-07-30 11:56:57,807 middleware 3964 9244 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 11:57:00,299 middleware 3964 9244 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 11:57:00,908 loguin_views 3964 9244 Credenciales incorrectas para usuario: docente1
+DEBUG 2025-07-30 11:57:02,674 middleware 3964 9244 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 11:57:04,546 middleware 3964 9244 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 11:57:05,143 loguin_views 3964 9244 Credenciales incorrectas para usuario: docente1
+WARNING 2025-07-30 11:57:05,287 middleware 3964 9244 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 11:57:20,864 middleware 17592 10828 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 11:57:22,427 middleware 17592 10828 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 11:57:22,572 middleware 17592 10828 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 11:57:22,957 middleware 17592 10828 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 11:57:23,949 middleware 17592 10828 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 11:57:24,091 middleware 17592 10828 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 11:57:24,129 middleware 17592 10636 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 11:57:24,255 middleware 17592 10636 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 11:57:24,419 middleware 17592 10636 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 11:57:24,473 middleware 17592 19472 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 11:57:24,536 middleware 17592 10636 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 11:57:24,676 middleware 17592 10636 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 11:57:37,291 middleware 17592 10636 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 11:57:38,754 loguin_views 17592 10636 Credenciales incorrectas para usuario: admin1
+DEBUG 2025-07-30 11:57:40,596 middleware 17592 10636 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 11:58:34,071 middleware 17592 10636 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 11:58:34,628 loguin_views 17592 10636 Credenciales incorrectas para usuario: admin1
+DEBUG 2025-07-30 11:58:36,736 middleware 17592 10636 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 11:58:43,228 middleware 17592 10636 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 11:58:43,817 loguin_views 17592 10636 Credenciales incorrectas para usuario: admin1
+WARNING 2025-07-30 11:58:43,949 middleware 17592 10636 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 11:58:48,374 middleware 17592 10636 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 11:58:48,967 loguin_views 17592 10636 Credenciales incorrectas para usuario: admin1
+DEBUG 2025-07-30 11:58:50,799 middleware 17592 10636 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 11:58:58,568 middleware 17592 10636 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 11:58:58,573 loguin_views 17592 10636 Intento de login fallido: usuario/email 'estudiante1' no encontrado
+DEBUG 2025-07-30 11:59:00,454 middleware 17592 10636 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 12:00:20,425 middleware 17592 228 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-30 12:00:22,051 loguin_views 17592 228 Login exitoso para usuario: admin1
+DEBUG 2025-07-30 12:00:22,101 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:22,105 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:22,109 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:22,110 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:22,132 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:22,185 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:22,228 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:22,232 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:22,236 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:22,236 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:22,253 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:22,294 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:22,341 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:22,345 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:22,349 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:22,350 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:22,367 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:22,408 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:22,451 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:22,455 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:22,459 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:22,460 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:22,474 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:22,518 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:22,566 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:22,569 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:22,573 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:22,574 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:22,591 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:22,632 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:22,686 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:22,690 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:22,694 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:22,696 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:22,714 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:22,764 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:22,813 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:22,816 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:22,820 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:22,822 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:22,839 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:22,884 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:22,936 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:22,940 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:22,945 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:22,947 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:22,961 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:23,010 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:23,068 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:23,074 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:23,079 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:23,080 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:23,099 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:23,147 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:23,198 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:23,201 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:23,207 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:23,208 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:23,224 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:24,378 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:24,380 middleware 17592 8868 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:00:24,384 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:24,393 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:24,394 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:24,435 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:24,470 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:24,504 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:24,507 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:24,510 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:24,511 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:24,522 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:24,554 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:24,587 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:24,590 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:24,594 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:24,595 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:24,605 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:24,637 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:24,671 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:24,673 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:24,677 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:24,678 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:24,692 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:24,727 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:24,765 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:24,768 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:24,771 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:24,771 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:24,785 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:24,824 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:24,864 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:24,866 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:24,870 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:24,870 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:24,883 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:24,914 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:24,951 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:24,954 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:24,957 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:24,958 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:24,972 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:25,006 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:25,045 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:25,048 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:25,052 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:25,053 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:25,065 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:25,102 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:25,145 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:25,148 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:25,152 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:25,153 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:25,166 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:25,203 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:25,239 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:25,243 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:25,246 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:25,247 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:25,258 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:25,293 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:26,343 middleware 17592 228 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:00:30,361 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:30,404 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:30,407 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:30,411 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:30,411 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:30,423 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:30,457 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:30,501 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:30,504 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:30,507 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:30,508 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:30,520 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:30,558 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:30,599 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:30,603 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:30,606 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:30,607 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:30,618 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:30,651 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:30,685 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:30,687 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:30,691 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:30,691 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:30,705 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:30,736 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:30,769 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:30,771 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:30,774 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:30,775 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:30,786 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:30,816 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:30,847 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:30,851 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:30,854 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:30,854 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:30,867 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:30,895 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:30,931 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:30,934 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:30,936 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:30,937 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:30,948 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:30,985 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:31,020 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:31,024 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:31,029 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:31,030 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:31,045 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:31,094 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:31,139 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:31,143 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:31,147 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:31,148 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:31,159 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:31,187 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:31,224 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:31,228 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:31,232 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:31,233 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:31,245 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:32,297 middleware 17592 228 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:00:38,643 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:38,649 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:38,653 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:38,655 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:38,680 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:38,725 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:38,759 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:38,764 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:38,769 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:38,769 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:38,784 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:38,817 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:38,856 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:38,860 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:38,864 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:38,866 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:38,879 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:38,911 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:38,941 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:38,944 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:38,948 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:38,950 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:38,963 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:38,999 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:39,032 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:39,035 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:39,039 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:39,040 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:39,053 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:39,084 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:39,119 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:39,123 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:39,127 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:39,128 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:39,142 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:39,178 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:39,209 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:39,211 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:39,213 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:39,214 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:39,223 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:39,248 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:39,272 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:39,273 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:39,275 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:39,276 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:39,290 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:39,323 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:39,356 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:39,361 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:39,366 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:39,369 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:39,381 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:39,416 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:39,449 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:39,455 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:39,459 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:39,461 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:39,474 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:39,503 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:40,553 middleware 17592 228 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:00:41,587 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:41,625 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:41,628 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:41,631 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:41,631 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:41,643 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:41,679 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:41,717 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:41,720 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:41,723 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:41,724 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:41,741 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:41,777 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:41,816 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:41,820 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:41,823 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:41,824 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:41,834 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:41,864 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:41,900 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:41,903 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:41,907 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:41,908 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:41,922 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:41,961 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:42,009 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:42,013 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:42,017 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:42,018 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:42,034 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:42,075 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:42,113 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:42,116 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:42,119 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:42,120 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:42,131 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:42,163 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:42,202 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:42,208 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:42,210 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:42,213 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:42,225 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:42,261 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:42,295 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:42,301 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:42,305 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:42,308 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:42,320 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:42,346 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:42,372 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:42,375 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:42,379 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:42,380 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:42,392 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:42,432 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:42,466 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:42,472 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:42,476 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:42,478 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:42,491 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:43,561 middleware 17592 8868 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:00:43,563 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:43,573 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:43,578 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:43,579 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:43,609 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:43,646 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:43,681 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:43,685 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:43,688 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:43,692 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:43,703 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:43,762 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:43,789 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:43,791 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:43,792 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:43,792 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:43,798 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:43,821 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:43,846 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:43,848 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:43,851 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:43,851 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:43,859 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:43,885 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:43,916 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:43,918 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:43,921 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:43,921 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:43,935 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:43,960 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:43,984 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:43,987 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:43,991 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:43,992 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:44,005 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:44,039 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:44,074 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:44,077 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:44,080 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:44,081 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:44,093 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:44,125 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:44,170 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:44,173 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:44,178 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:44,183 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:44,206 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:44,264 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:44,309 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:44,312 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:44,316 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:44,317 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:44,331 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:44,367 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:44,402 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:44,405 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:44,408 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:44,409 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:44,421 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:44,454 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:45,496 middleware 17592 228 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:00:46,862 middleware 17592 228 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:00:48,720 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:48,764 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:48,774 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:48,778 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:48,779 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:48,792 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:48,845 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:48,885 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:48,888 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:48,892 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:48,894 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:48,907 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:49,950 middleware 17592 228 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:00:50,959 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:50,999 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:51,002 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:51,006 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:51,007 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:51,018 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:51,054 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:51,094 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:51,096 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:51,099 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:51,100 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:51,112 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:51,167 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:51,208 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:51,212 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:51,216 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:51,219 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:51,231 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:51,272 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:51,306 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:51,308 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:51,312 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:51,314 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:51,326 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:51,356 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:51,395 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:51,399 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:51,403 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:51,404 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:51,416 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:51,446 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:51,484 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:51,488 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:51,492 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:51,493 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:51,507 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:51,539 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:51,572 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:51,575 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:51,578 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:51,579 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:51,591 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:51,624 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:51,660 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:51,663 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:51,666 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:51,667 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:51,679 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:51,712 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:51,746 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:51,752 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:51,755 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:51,757 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:51,770 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:51,803 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:51,839 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:51,844 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:51,848 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:51,851 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:51,863 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:52,965 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:52,971 middleware 17592 8868 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:00:52,973 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:52,981 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:52,982 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:53,019 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:53,060 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:53,102 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:53,106 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:53,110 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:53,111 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:53,128 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:53,172 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:53,215 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:53,218 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:53,223 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:53,224 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:53,237 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:53,274 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:53,312 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:53,314 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:53,318 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:53,318 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:53,330 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:53,363 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:53,400 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:53,403 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:53,406 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:53,407 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:53,421 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:53,455 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:53,490 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:53,493 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:53,496 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:53,497 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:53,507 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:53,539 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:53,571 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:53,574 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:53,577 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:53,578 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:53,590 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:53,624 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:53,663 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:53,665 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:53,669 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:53,669 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:53,681 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:53,727 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:53,730 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:53,733 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:53,734 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:53,746 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:53,780 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:53,821 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:53,825 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:53,828 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:53,832 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:53,849 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:53,884 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:53,918 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:53,921 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:53,924 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:53,924 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:53,935 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:53,969 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:54,006 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:54,009 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:54,012 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:54,012 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:54,023 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:54,055 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:54,088 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:54,091 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:54,094 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:54,095 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:54,106 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:54,139 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:54,173 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:54,178 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:54,181 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:54,183 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:54,196 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:54,235 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:54,292 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:54,299 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:54,312 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:54,319 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:54,339 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:54,387 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:54,434 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:54,442 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:54,452 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:54,460 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:54,472 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:54,510 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:54,541 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:54,543 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:54,547 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:54,548 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:54,562 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:54,595 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:54,631 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:54,636 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:54,640 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:54,642 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:54,654 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:54,684 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:54,718 middleware 17592 228 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:00:55,736 middleware 17592 228 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:00:59,762 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:59,809 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:59,812 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:59,816 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:59,817 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:59,829 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:00:59,898 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:00:59,955 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:00:59,958 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:00:59,963 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:00:59,964 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:00:59,979 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:01:00,019 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:01:00,062 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:01:00,065 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:01:00,069 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:01:00,070 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:01:00,083 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:01:00,120 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:01:00,159 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:01:00,160 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:01:00,165 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:01:00,165 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:01:00,177 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:01:00,211 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:01:00,291 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:01:00,295 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:01:00,299 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:01:00,302 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:01:00,322 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:01:00,371 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:01:00,417 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:01:00,423 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:01:00,429 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:01:00,429 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:01:00,447 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:01:00,495 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:01:00,530 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:01:00,531 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:01:00,535 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:01:00,535 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:01:00,540 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:01:00,565 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:01:00,596 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:01:00,598 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:01:00,599 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:01:00,599 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:01:00,604 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:01:00,629 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:01:00,659 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:01:00,661 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:01:00,662 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:01:00,662 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:01:00,668 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:01:00,695 middleware 17592 228 Usuario: admin1 - URL: loguin_index
+DEBUG 2025-07-30 12:01:00,728 middleware 17592 228 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:01:00,729 middleware 17592 228 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:01:00,730 decorators 17592 228 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:01:00,731 core_views 17592 228 Usuario admin1 accedió al dashboard admin
+ERROR 2025-07-30 12:01:00,735 core_views 17592 228 Error en dashboard_admin: no such column: core_estudiantes.est_parentesco
+DEBUG 2025-07-30 12:01:01,803 middleware 17592 228 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:01:49,032 middleware 21264 14816 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:01:49,035 middleware 21264 14816 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:01:49,038 decorators 21264 14816 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:01:49,039 core_views 21264 14816 Usuario admin1 accedió al dashboard admin
+WARNING 2025-07-30 12:01:49,149 middleware 21264 14816 URL no encontrada: /core/admin/None
+DEBUG 2025-07-30 12:01:51,250 middleware 21264 14816 Usuario: admin1 - URL: obtener_datos_dashboard_admin
+DEBUG 2025-07-30 12:01:51,254 decorators 21264 14816 Admin acceso: admin1 a obtener_datos_dashboard_admin
+DEBUG 2025-07-30 12:01:53,669 middleware 21264 14816 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:02:12,989 middleware 21264 14816 Usuario: admin1 - URL: estudiante_index
+DEBUG 2025-07-30 12:02:12,992 decorators 21264 14816 Admin acceso: admin1 a index
+WARNING 2025-07-30 12:02:13,143 middleware 21264 14816 URL no encontrada: /estudiante/None
+DEBUG 2025-07-30 12:02:15,224 middleware 21264 14816 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:02:23,259 middleware 21264 14816 Usuario: admin1 - URL: docente_index
+DEBUG 2025-07-30 12:02:23,264 decorators 21264 14816 Admin acceso: admin1 a index
+WARNING 2025-07-30 12:02:23,366 middleware 21264 14816 URL no encontrada: /docente/None
+DEBUG 2025-07-30 12:02:25,251 middleware 21264 14816 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:02:28,096 middleware 21264 14816 Usuario: admin1 - URL: docente_create
+DEBUG 2025-07-30 12:02:28,101 decorators 21264 14816 Admin acceso: admin1 a create_docente
+WARNING 2025-07-30 12:02:28,331 middleware 21264 14816 URL no encontrada: /docente/None
+DEBUG 2025-07-30 12:02:28,420 middleware 21264 6016 Usuario: admin1 - URL: docente_create
+DEBUG 2025-07-30 12:02:28,424 decorators 21264 6016 Admin acceso: admin1 a create_docente
+DEBUG 2025-07-30 12:02:30,153 middleware 21264 6016 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:02:53,993 middleware 21264 6016 Usuario: admin1 - URL: docente_nuevo
+DEBUG 2025-07-30 12:02:54,005 decorators 21264 6016 Admin acceso: admin1 a nuevo_docente
+WARNING 2025-07-30 12:02:54,137 middleware 21264 6016 URL no encontrada: /docente/nuevo/None
+DEBUG 2025-07-30 12:02:54,224 middleware 21264 14816 Usuario: admin1 - URL: docente_nuevo
+DEBUG 2025-07-30 12:02:54,231 decorators 21264 14816 Admin acceso: admin1 a nuevo_docente
+DEBUG 2025-07-30 12:02:55,989 middleware 21264 14816 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:03:32,622 middleware 21264 14816 Usuario: admin1 - URL: docente_nuevo
+DEBUG 2025-07-30 12:03:32,629 decorators 21264 14816 Admin acceso: admin1 a nuevo_docente
+WARNING 2025-07-30 12:03:32,732 middleware 21264 14816 URL no encontrada: /docente/nuevo/None
+DEBUG 2025-07-30 12:03:32,813 middleware 21264 6016 Usuario: admin1 - URL: docente_nuevo
+DEBUG 2025-07-30 12:03:32,818 decorators 21264 6016 Admin acceso: admin1 a nuevo_docente
+DEBUG 2025-07-30 12:03:34,582 middleware 21264 6016 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:04:00,039 middleware 21264 6016 Usuario: admin1 - URL: docente_nuevo
+DEBUG 2025-07-30 12:04:00,046 decorators 21264 6016 Admin acceso: admin1 a nuevo_docente
+DEBUG 2025-07-30 12:04:01,559 middleware 21264 6016 Usuario: admin1 - URL: docente_index
+DEBUG 2025-07-30 12:04:01,563 decorators 21264 6016 Admin acceso: admin1 a index
+WARNING 2025-07-30 12:04:01,682 middleware 21264 6016 URL no encontrada: /docente/None
+DEBUG 2025-07-30 12:04:03,993 middleware 21264 6016 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:04:10,394 middleware 21264 6016 Usuario: admin1 - URL: cerrar_sesion
+INFO 2025-07-30 12:04:10,420 loguin_views 21264 6016 Logout exitoso para usuario: admin1
+DEBUG 2025-07-30 12:04:10,429 middleware 21264 6016 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:04:12,175 middleware 21264 6016 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 12:04:20,113 middleware 21264 6016 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:04:20,115 middleware 21264 6016 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:04:20,124 middleware 21264 6016 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:04:22,478 middleware 21264 6016 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:04:22,481 middleware 21264 6016 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:04:22,489 middleware 21264 6016 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:04:22,674 middleware 21264 6016 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:04:22,675 middleware 21264 6016 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:04:22,682 middleware 21264 6016 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:04:22,859 middleware 21264 6016 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:04:22,861 middleware 21264 6016 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:04:22,868 middleware 21264 6016 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:04:23,214 middleware 21264 6016 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:04:23,216 middleware 21264 6016 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:04:23,224 middleware 21264 6016 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:07:43,080 middleware 21264 6016 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 12:07:43,561 middleware 21264 6016 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 12:07:47,966 middleware 21264 6016 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:07:47,969 middleware 21264 6016 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:07:47,983 middleware 21264 6016 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:07:48,292 middleware 21264 6016 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:07:48,295 middleware 21264 6016 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:07:48,305 middleware 21264 6016 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:07:48,565 middleware 21264 6016 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:07:48,569 middleware 21264 6016 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:07:48,580 middleware 21264 6016 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:07:48,749 middleware 21264 6016 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:07:48,751 middleware 21264 6016 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:07:48,769 middleware 21264 6016 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:09:08,159 middleware 21264 6016 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 12:09:08,445 middleware 21264 14328 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 12:09:19,869 middleware 21264 14328 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:09:20,030 middleware 21264 6016 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:09:20,169 middleware 21264 14328 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 12:09:20,428 middleware 21264 6016 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 12:09:48,541 middleware 21264 6016 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 12:09:48,772 middleware 21264 14328 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 12:17:41,510 middleware 20048 18832 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 12:17:41,942 middleware 20048 18724 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 12:24:10,924 middleware 20048 17792 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:24:12,819 middleware 20048 17792 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 12:24:14,343 middleware 20048 17792 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 12:24:14,436 middleware 20048 19500 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 12:24:14,501 middleware 20048 19500 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:24:14,625 middleware 20048 14188 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 12:24:14,722 middleware 20048 18364 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 12:31:18,806 middleware 20048 16240 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:31:20,760 middleware 20048 16240 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 12:31:22,633 middleware 20048 16240 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:31:22,886 middleware 20048 14052 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 12:31:23,072 middleware 20048 4776 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 12:36:36,479 middleware 20048 15380 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 12:36:36,654 middleware 20048 1312 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 12:36:39,529 middleware 20048 1312 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 12:36:39,630 middleware 20048 19232 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 12:36:39,714 middleware 20048 19232 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 12:36:39,808 middleware 20048 1312 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 12:40:39,353 middleware 20048 1312 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:40:39,505 middleware 20048 16532 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 12:40:39,512 middleware 20048 16532 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 12:40:39,622 middleware 20048 1312 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 12:40:39,734 middleware 20048 12472 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 12:42:28,739 middleware 20048 12472 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:42:28,740 middleware 20048 12472 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:42:28,747 middleware 20048 12472 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:42:31,790 middleware 20048 12472 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:42:31,791 middleware 20048 12472 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:42:31,796 middleware 20048 12472 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:42:32,230 middleware 20048 12472 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:42:32,231 middleware 20048 12472 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:42:32,239 middleware 20048 12472 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:42:32,488 middleware 20048 12472 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:42:32,489 middleware 20048 12472 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:42:32,496 middleware 20048 12472 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:42:32,721 middleware 20048 12472 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:42:32,722 middleware 20048 12472 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:42:32,730 middleware 20048 12472 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:42:33,426 middleware 20048 12472 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:42:33,426 middleware 20048 12472 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:42:33,432 middleware 20048 12472 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:42:33,642 middleware 20048 12472 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:42:33,642 middleware 20048 12472 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:42:33,647 middleware 20048 12472 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:42:33,871 middleware 20048 12472 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:42:33,871 middleware 20048 12472 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:42:33,878 middleware 20048 12472 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:42:34,088 middleware 20048 12472 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:42:34,088 middleware 20048 12472 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:42:34,096 middleware 20048 12472 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:42:34,547 middleware 20048 12472 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 12:42:34,547 middleware 20048 12472 Usuario no autenticado redirigido desde: enviar_codigo
+DEBUG 2025-07-30 12:42:34,554 middleware 20048 12472 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:53:02,639 middleware 2508 13152 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 12:53:02,955 middleware 2508 13152 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 12:53:03,745 middleware 2508 13152 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 12:53:03,882 middleware 2508 21412 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 12:53:03,996 middleware 2508 21412 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 12:53:04,113 middleware 2508 20868 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 12:53:19,994 middleware 2508 20868 Usuario: Anónimo - URL: enviar_codigo
+DEBUG 2025-07-30 12:53:22,502 middleware 2508 13152 Usuario: Anónimo - URL: enviar_codigo
+DEBUG 2025-07-30 12:53:23,334 middleware 2508 21412 Usuario: Anónimo - URL: enviar_codigo
+DEBUG 2025-07-30 12:54:42,772 middleware 7680 12520 Usuario: Anónimo - URL: enviar_codigo
+DEBUG 2025-07-30 12:54:51,379 middleware 7680 7404 Usuario: Anónimo - URL: enviar_codigo
+DEBUG 2025-07-30 12:55:10,143 middleware 7680 12520 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-30 12:55:10,621 loguin_views 7680 12520 Login exitoso para usuario: admin1
+DEBUG 2025-07-30 12:55:10,662 middleware 7680 12520 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 12:55:10,663 middleware 7680 12520 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 12:55:10,666 decorators 7680 12520 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 12:55:10,667 core_views 7680 12520 Usuario admin1 accedió al dashboard admin
+WARNING 2025-07-30 12:55:10,745 middleware 7680 12520 URL no encontrada: /core/admin/None
+DEBUG 2025-07-30 12:55:10,879 middleware 7680 12520 Usuario: admin1 - URL: obtener_datos_dashboard_admin
+DEBUG 2025-07-30 12:55:10,882 decorators 7680 12520 Admin acceso: admin1 a obtener_datos_dashboard_admin
+DEBUG 2025-07-30 12:55:13,204 middleware 7680 12520 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:55:18,035 middleware 7680 12520 Usuario: admin1 - URL: estudiante_index
+DEBUG 2025-07-30 12:55:18,037 decorators 7680 12520 Admin acceso: admin1 a index
+WARNING 2025-07-30 12:55:18,134 middleware 7680 12520 URL no encontrada: /estudiante/None
+DEBUG 2025-07-30 12:55:19,663 middleware 7680 12520 Usuario: admin1 - URL: docente_index
+DEBUG 2025-07-30 12:55:19,665 decorators 7680 12520 Admin acceso: admin1 a index
+WARNING 2025-07-30 12:55:19,723 middleware 7680 12520 URL no encontrada: /docente/None
+DEBUG 2025-07-30 12:55:20,057 middleware 7680 12520 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:55:21,486 middleware 7680 12520 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:55:23,242 middleware 7680 12520 Usuario: admin1 - URL: docente_edit
+DEBUG 2025-07-30 12:55:23,244 decorators 7680 12520 Admin acceso: admin1 a edit_docente
+WARNING 2025-07-30 12:55:23,317 middleware 7680 12520 URL no encontrada: /docente/editar/2/None
+DEBUG 2025-07-30 12:55:23,372 middleware 7680 5712 Usuario: admin1 - URL: docente_edit
+DEBUG 2025-07-30 12:55:23,374 decorators 7680 5712 Admin acceso: admin1 a edit_docente
+DEBUG 2025-07-30 12:55:25,006 middleware 7680 5712 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:55:46,670 middleware 7680 5712 Usuario: admin1 - URL: docente_actualizar
+DEBUG 2025-07-30 12:55:46,675 decorators 7680 5712 Admin acceso: admin1 a actualizar_docente
+WARNING 2025-07-30 12:55:46,749 middleware 7680 5712 URL no encontrada: /docente/actualizar/None
+DEBUG 2025-07-30 12:55:46,773 middleware 7680 12520 Usuario: admin1 - URL: docente_actualizar
+DEBUG 2025-07-30 12:55:46,796 decorators 7680 12520 Admin acceso: admin1 a actualizar_docente
+DEBUG 2025-07-30 12:55:48,516 middleware 7680 12520 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:57:48,866 middleware 7680 12520 Usuario: admin1 - URL: docente_actualizar
+DEBUG 2025-07-30 12:57:48,870 decorators 7680 12520 Admin acceso: admin1 a actualizar_docente
+DEBUG 2025-07-30 12:57:49,418 middleware 7680 12520 Usuario: admin1 - URL: docente_index
+DEBUG 2025-07-30 12:57:49,421 decorators 7680 12520 Admin acceso: admin1 a index
+WARNING 2025-07-30 12:57:49,488 middleware 7680 12520 URL no encontrada: /docente/None
+DEBUG 2025-07-30 12:57:51,367 middleware 7680 12520 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 12:57:56,052 middleware 7680 12520 Usuario: admin1 - URL: cerrar_sesion
+INFO 2025-07-30 12:57:56,067 loguin_views 7680 12520 Logout exitoso para usuario: admin1
+DEBUG 2025-07-30 12:57:56,076 middleware 7680 12520 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 12:57:57,754 middleware 7680 12520 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 12:58:13,482 middleware 7680 12520 Usuario: Anónimo - URL: enviar_codigo
+DEBUG 2025-07-30 12:58:25,022 middleware 7680 5712 Usuario: Anónimo - URL: enviar_codigo
+DEBUG 2025-07-30 12:59:01,215 middleware 7680 5712 Usuario: Anónimo - URL: enviar_codigo
+DEBUG 2025-07-30 13:03:46,446 middleware 15712 9352 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 13:03:46,756 middleware 15712 20612 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 13:04:01,961 middleware 15712 20612 Usuario: Anónimo - URL: enviar_codigo
+DEBUG 2025-07-30 13:04:19,155 middleware 15712 21132 Usuario: Anónimo - URL: enviar_codigo
+DEBUG 2025-07-30 13:04:19,360 middleware 15712 18020 Usuario: Anónimo - URL: enviar_codigo
+DEBUG 2025-07-30 13:04:19,694 middleware 15712 10636 Usuario: Anónimo - URL: enviar_codigo
+DEBUG 2025-07-30 13:55:06,083 middleware 3560 8784 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 13:55:06,422 middleware 3560 21736 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 13:55:22,519 middleware 3560 21736 Usuario: Anónimo - URL: enviar_codigo
+DEBUG 2025-07-30 13:55:24,854 middleware 3560 6172 Usuario: Anónimo - URL: enviar_codigo
+DEBUG 2025-07-30 15:28:31,253 middleware 19572 6256 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 15:28:33,367 middleware 19572 6256 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 15:28:49,085 middleware 19572 6256 Usuario: Anónimo - URL: enviar_codigo
+ERROR 2025-07-30 15:29:10,379 loguin_views 19572 6256 Error al enviar correo a mathekidsrecuoecaion@gmail.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+DEBUG 2025-07-30 15:29:21,083 middleware 19572 8280 Usuario: Anónimo - URL: enviar_codigo
+ERROR 2025-07-30 15:29:42,123 loguin_views 19572 8280 Error al enviar correo a mathekidsrecuoecaion@gmail.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+DEBUG 2025-07-30 15:35:51,145 middleware 19572 21208 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 15:35:51,467 middleware 19572 20624 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 15:36:05,065 middleware 19572 20624 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 15:36:05,070 loguin_views 19572 20624 Intento de login fallido: usuario/email '0503985335' no encontrado
+DEBUG 2025-07-30 15:36:06,827 middleware 19572 20624 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 15:36:15,015 middleware 19572 20624 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 15:36:15,517 loguin_views 19572 20624 Credenciales incorrectas para usuario: Narcisa
+DEBUG 2025-07-30 15:36:17,242 middleware 19572 20624 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 15:36:25,851 middleware 19572 20624 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 15:36:26,302 loguin_views 19572 20624 Credenciales incorrectas para usuario: admin1
+DEBUG 2025-07-30 15:36:27,990 middleware 19572 20624 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 15:36:31,166 middleware 19572 20624 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-30 15:36:31,729 loguin_views 19572 20624 Login exitoso para usuario: admin1
+DEBUG 2025-07-30 15:36:31,771 middleware 19572 20624 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 15:36:31,773 middleware 19572 20624 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 15:36:31,777 decorators 19572 20624 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 15:36:31,778 core_views 19572 20624 Usuario admin1 accedió al dashboard admin
+WARNING 2025-07-30 15:36:31,869 middleware 19572 20624 URL no encontrada: /core/admin/None
+DEBUG 2025-07-30 15:36:31,988 middleware 19572 20624 Usuario: admin1 - URL: obtener_datos_dashboard_admin
+DEBUG 2025-07-30 15:36:31,990 decorators 19572 20624 Admin acceso: admin1 a obtener_datos_dashboard_admin
+DEBUG 2025-07-30 15:36:34,087 middleware 19572 20624 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 15:36:38,155 middleware 19572 20624 Usuario: admin1 - URL: docente_index
+DEBUG 2025-07-30 15:36:38,157 decorators 19572 20624 Admin acceso: admin1 a index
+WARNING 2025-07-30 15:36:38,219 middleware 19572 20624 URL no encontrada: /docente/None
+DEBUG 2025-07-30 15:36:39,971 middleware 19572 20624 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 15:36:49,873 middleware 19572 20624 Usuario: admin1 - URL: docente_edit
+DEBUG 2025-07-30 15:36:49,875 decorators 19572 20624 Admin acceso: admin1 a edit_docente
+WARNING 2025-07-30 15:36:49,956 middleware 19572 20624 URL no encontrada: /docente/editar/2/None
+DEBUG 2025-07-30 15:36:49,984 middleware 19572 21728 Usuario: admin1 - URL: docente_edit
+DEBUG 2025-07-30 15:36:50,011 decorators 19572 21728 Admin acceso: admin1 a edit_docente
+DEBUG 2025-07-30 15:36:51,665 middleware 19572 21728 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 15:37:23,355 middleware 19572 21728 Usuario: admin1 - URL: docente_actualizar
+DEBUG 2025-07-30 15:37:23,360 decorators 19572 21728 Admin acceso: admin1 a actualizar_docente
+DEBUG 2025-07-30 15:37:23,892 middleware 19572 21728 Usuario: admin1 - URL: docente_index
+DEBUG 2025-07-30 15:37:23,894 decorators 19572 21728 Admin acceso: admin1 a index
+WARNING 2025-07-30 15:37:23,957 middleware 19572 21728 URL no encontrada: /docente/None
+DEBUG 2025-07-30 15:37:25,879 middleware 19572 21728 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 15:37:35,652 middleware 19572 21728 Usuario: admin1 - URL: cerrar_sesion
+INFO 2025-07-30 15:37:35,668 loguin_views 19572 21728 Logout exitoso para usuario: admin1
+DEBUG 2025-07-30 15:37:35,678 middleware 19572 21728 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 15:37:37,326 middleware 19572 21728 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 15:37:37,382 middleware 19572 13620 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 15:37:37,477 middleware 19572 3008 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 15:37:37,558 middleware 19572 12416 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 15:37:37,770 middleware 19572 21208 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 15:37:44,865 middleware 19572 21208 Usuario: Anónimo - URL: enviar_codigo
+ERROR 2025-07-30 15:38:06,049 loguin_views 19572 21208 Error al enviar correo a davidmgrbn@gmail.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+DEBUG 2025-07-30 20:44:38,745 middleware 19572 27164 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 20:44:38,869 middleware 19572 27216 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 20:44:39,053 middleware 19572 27224 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 20:44:39,206 middleware 19572 20372 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 20:44:39,358 middleware 19572 27224 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 20:44:39,646 middleware 19572 27212 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 20:45:13,852 middleware 19572 27212 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 20:45:17,553 loguin_views 19572 27212 Código de recuperación enviado a: davidmgrbn@gmail.com
+DEBUG 2025-07-30 21:02:40,516 middleware 19572 25444 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 21:02:42,402 middleware 19572 25444 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 21:03:06,234 middleware 19572 25444 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 21:03:09,417 loguin_views 19572 25444 Código de recuperación enviado a: davidmgrbn@gmail.com
+DEBUG 2025-07-30 21:03:13,547 middleware 19572 25444 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 21:03:13,676 middleware 19572 23520 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 21:03:13,823 middleware 19572 4952 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 21:03:13,955 middleware 19572 25444 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 21:03:14,296 middleware 19572 23520 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 21:03:19,114 middleware 19572 23520 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 21:03:21,750 loguin_views 19572 23520 Código de recuperación enviado a: davidmgrbn@gmail.com
+DEBUG 2025-07-30 21:07:45,402 middleware 19572 23520 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 21:07:47,281 middleware 19572 23520 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 21:07:52,024 middleware 19572 23520 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 21:07:52,170 middleware 19572 4952 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 21:07:52,309 middleware 19572 16832 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 21:07:52,472 middleware 19572 25444 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 21:08:16,921 middleware 19572 25444 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 21:08:19,472 loguin_views 19572 25444 Código de recuperación enviado a: davidmgrbn@gmail.com
+WARNING 2025-07-30 21:08:24,716 middleware 19572 25444 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-30 21:10:08,623 middleware 19572 16832 Usuario: Anónimo - URL: iniciar_sesion
+INFO 2025-07-30 21:10:09,783 loguin_views 19572 16832 Login exitoso para usuario: admin1
+DEBUG 2025-07-30 21:10:09,817 middleware 19572 16832 Usuario: admin1 - URL: core_admin
+DEBUG 2025-07-30 21:10:09,820 middleware 19572 16832 Usuario admin1 con grupos ['Administradores'] accediendo a core_admin
+DEBUG 2025-07-30 21:10:09,824 decorators 19572 16832 Admin acceso: admin1 a dashboard_admin
+INFO 2025-07-30 21:10:09,825 core_views 19572 16832 Usuario admin1 accedió al dashboard admin
+WARNING 2025-07-30 21:10:09,958 middleware 19572 16832 URL no encontrada: /core/admin/None
+WARNING 2025-07-30 21:10:09,975 middleware 19572 4952 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-30 21:10:10,442 middleware 19572 23920 Usuario: admin1 - URL: obtener_datos_dashboard_admin
+DEBUG 2025-07-30 21:10:10,446 decorators 19572 23920 Admin acceso: admin1 a obtener_datos_dashboard_admin
+DEBUG 2025-07-30 21:10:13,649 middleware 19572 23920 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 21:12:04,900 middleware 19572 23920 Usuario: admin1 - URL: docente_index
+DEBUG 2025-07-30 21:12:04,903 decorators 19572 23920 Admin acceso: admin1 a index
+WARNING 2025-07-30 21:12:04,971 middleware 19572 23920 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-30 21:12:04,986 middleware 19572 27268 URL no encontrada: /docente/None
+DEBUG 2025-07-30 21:12:07,724 middleware 19572 22068 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 21:12:13,305 middleware 19572 22068 Usuario: admin1 - URL: docente_edit
+DEBUG 2025-07-30 21:12:13,307 decorators 19572 22068 Admin acceso: admin1 a edit_docente
+WARNING 2025-07-30 21:12:13,408 middleware 19572 22068 URL no encontrada: /docente/editar/2/None
+DEBUG 2025-07-30 21:12:13,451 middleware 19572 7296 Usuario: admin1 - URL: docente_edit
+DEBUG 2025-07-30 21:12:13,453 decorators 19572 7296 Admin acceso: admin1 a edit_docente
+DEBUG 2025-07-30 21:12:15,257 middleware 19572 7296 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 21:12:31,410 middleware 19572 7296 Usuario: admin1 - URL: docente_actualizar
+DEBUG 2025-07-30 21:12:31,415 decorators 19572 7296 Admin acceso: admin1 a actualizar_docente
+DEBUG 2025-07-30 21:12:32,251 middleware 19572 7296 Usuario: admin1 - URL: docente_index
+DEBUG 2025-07-30 21:12:32,252 decorators 19572 7296 Admin acceso: admin1 a index
+WARNING 2025-07-30 21:12:32,320 middleware 19572 7296 URL no encontrada: /docente/None
+DEBUG 2025-07-30 21:12:34,487 middleware 19572 7296 Usuario: admin1 - URL: service_worker
+DEBUG 2025-07-30 21:12:35,995 middleware 19572 7296 Usuario: admin1 - URL: cerrar_sesion
+INFO 2025-07-30 21:12:36,017 loguin_views 19572 7296 Logout exitoso para usuario: admin1
+DEBUG 2025-07-30 21:12:36,028 middleware 19572 7296 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 21:12:37,746 middleware 19572 7296 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 21:13:08,766 middleware 19572 24188 Usuario: Anónimo - URL: loguin_index
+DEBUG 2025-07-30 21:13:10,662 middleware 19572 24188 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 21:13:29,013 middleware 19572 24188 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 21:13:31,829 loguin_views 19572 24188 Código de recuperación enviado a: mathekidsrecuoecaion@gmail.com
+DEBUG 2025-07-30 21:13:55,573 middleware 19572 24188 Usuario: Anónimo - URL: verificar_codigo
+INFO 2025-07-30 21:13:55,574 loguin_views 19572 24188 Código verificado correctamente para usuario ID: 19
+DEBUG 2025-07-30 21:14:23,049 middleware 19572 24188 Usuario: Anónimo - URL: cambiar_contrasena
+DEBUG 2025-07-30 21:14:23,112 middleware 19572 24188 Usuario: Anónimo - URL: loguin_index_alt
+DEBUG 2025-07-30 21:14:26,497 middleware 19572 24188 Usuario: Anónimo - URL: cambiar_contrasena
+DEBUG 2025-07-30 21:14:26,546 middleware 19572 24188 Usuario: Anónimo - URL: loguin_index_alt
+DEBUG 2025-07-30 21:14:27,480 middleware 19572 24188 Usuario: Anónimo - URL: cambiar_contrasena
+DEBUG 2025-07-30 21:14:27,530 middleware 19572 24188 Usuario: Anónimo - URL: loguin_index_alt
+DEBUG 2025-07-30 21:14:27,684 middleware 19572 24188 Usuario: Anónimo - URL: cambiar_contrasena
+DEBUG 2025-07-30 21:14:27,732 middleware 19572 24188 Usuario: Anónimo - URL: loguin_index_alt
+DEBUG 2025-07-30 21:14:27,872 middleware 19572 24188 Usuario: Anónimo - URL: cambiar_contrasena
+DEBUG 2025-07-30 21:14:27,921 middleware 19572 24188 Usuario: Anónimo - URL: loguin_index_alt
+DEBUG 2025-07-30 21:14:32,006 middleware 19572 24188 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 21:14:32,031 middleware 19572 22696 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-30 21:15:11,165 middleware 19572 8004 Usuario: Anónimo - URL: cambiar_contrasena
+DEBUG 2025-07-30 21:15:11,216 middleware 19572 8004 Usuario: Anónimo - URL: loguin_index_alt
+DEBUG 2025-07-30 21:15:41,562 middleware 19572 8004 Usuario: Anónimo - URL: enviar_codigo
+WARNING 2025-07-30 21:15:41,565 loguin_views 19572 8004 Intento de recuperación con email no registrado: mathekidsrecuoecaion@gmail.co
+DEBUG 2025-07-30 21:15:46,754 middleware 19572 8004 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 21:15:49,735 loguin_views 19572 8004 Código de recuperación enviado a: mathekidsrecuoecaion@gmail.com
+DEBUG 2025-07-30 21:15:59,172 middleware 19572 8004 Usuario: Anónimo - URL: verificar_codigo
+WARNING 2025-07-30 21:15:59,173 loguin_views 19572 8004 Código incorrecto para usuario ID: 19, intentos: 1
+DEBUG 2025-07-30 21:16:02,691 middleware 19572 8004 Usuario: Anónimo - URL: verificar_codigo
+WARNING 2025-07-30 21:16:02,692 loguin_views 19572 8004 Código incorrecto para usuario ID: 19, intentos: 2
+DEBUG 2025-07-30 21:16:15,011 middleware 19572 8004 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 21:16:18,182 loguin_views 19572 8004 Código de recuperación enviado a: mathekidsrecuoecaion@gmail.com
+DEBUG 2025-07-30 21:16:30,842 middleware 19572 8004 Usuario: Anónimo - URL: verificar_codigo
+INFO 2025-07-30 21:16:30,843 loguin_views 19572 8004 Código verificado correctamente para usuario ID: 19
+DEBUG 2025-07-30 21:18:49,757 middleware 19572 8004 Usuario: Anónimo - URL: enviar_codigo
+WARNING 2025-07-30 21:18:49,759 loguin_views 19572 8004 Intento de recuperación con email no registrado: noemi@gmail.com
+DEBUG 2025-07-30 21:19:11,237 middleware 19572 8004 Usuario: Anónimo - URL: enviar_codigo
+WARNING 2025-07-30 21:19:11,241 loguin_views 19572 8004 Intento de recuperación con email no registrado: noemi@gmail.com
+DEBUG 2025-07-30 21:19:20,555 middleware 19572 8004 Usuario: Anónimo - URL: enviar_codigo
+WARNING 2025-07-30 21:19:20,558 loguin_views 19572 8004 Intento de recuperación con email no registrado: noemi@gmail.com
+DEBUG 2025-07-30 21:19:41,201 middleware 19572 8004 Usuario: Anónimo - URL: enviar_codigo
+WARNING 2025-07-30 21:19:41,205 loguin_views 19572 8004 Intento de recuperación con email no registrado: noemi@gmail.com
+DEBUG 2025-07-30 21:19:51,811 middleware 19572 8004 Usuario: Anónimo - URL: enviar_codigo
+WARNING 2025-07-30 21:19:51,813 loguin_views 19572 8004 Intento de recuperación con email no registrado: noemi@gmail.com
+DEBUG 2025-07-30 21:19:57,994 middleware 19572 8004 Usuario: Anónimo - URL: enviar_codigo
+WARNING 2025-07-30 21:19:57,996 loguin_views 19572 8004 Intento de recuperación con email no registrado: noemi@gmail.com
+DEBUG 2025-07-30 21:20:05,802 middleware 19572 8004 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 21:20:05,914 middleware 19572 8004 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-30 21:20:06,427 middleware 19572 16440 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 21:20:22,767 middleware 19572 16440 Usuario: Anónimo - URL: enviar_codigo
+WARNING 2025-07-30 21:20:22,771 loguin_views 19572 16440 Intento de recuperación con email no registrado: narcisa@gmail.com
+DEBUG 2025-07-30 21:20:55,626 middleware 19572 16440 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 21:20:58,198 loguin_views 19572 16440 Código de recuperación enviado a: mathekidsrecuoecaion@gmail.com
+DEBUG 2025-07-30 21:21:21,827 middleware 19572 16440 Usuario: Anónimo - URL: verificar_codigo
+WARNING 2025-07-30 21:21:21,828 loguin_views 19572 16440 Código incorrecto para usuario ID: 19, intentos: 1
+DEBUG 2025-07-30 21:21:42,965 middleware 19572 16440 Usuario: Anónimo - URL: verificar_codigo
+INFO 2025-07-30 21:21:42,966 loguin_views 19572 16440 Código verificado correctamente para usuario ID: 19
+DEBUG 2025-07-30 21:21:57,427 middleware 19572 16440 Usuario: Anónimo - URL: cambiar_contrasena
+DEBUG 2025-07-30 21:21:57,488 middleware 19572 16440 Usuario: Anónimo - URL: loguin_index_alt
+DEBUG 2025-07-30 21:37:07,915 middleware 19572 13392 Usuario: Anónimo - URL: loguin_index
+WARNING 2025-07-30 21:37:08,050 middleware 19572 26920 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-30 21:37:08,464 middleware 19572 18368 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 21:37:24,335 middleware 19572 18368 Usuario: Anónimo - URL: enviar_codigo
+WARNING 2025-07-30 21:37:24,336 loguin_views 19572 18368 Intento de recuperación con email no registrado: narcisa@gmail.com
+DEBUG 2025-07-30 21:37:43,986 middleware 19572 18368 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 21:37:47,498 loguin_views 19572 18368 Código de recuperación enviado a: mathekidsrecuoecaion@gmail.com
+DEBUG 2025-07-30 21:38:04,636 middleware 19572 18368 Usuario: Anónimo - URL: verificar_codigo
+WARNING 2025-07-30 21:38:04,637 loguin_views 19572 18368 Código incorrecto para usuario ID: 19, intentos: 1
+DEBUG 2025-07-30 21:38:10,161 middleware 19572 18368 Usuario: Anónimo - URL: verificar_codigo
+INFO 2025-07-30 21:38:10,161 loguin_views 19572 18368 Código verificado correctamente para usuario ID: 19
+DEBUG 2025-07-30 21:38:50,722 middleware 19572 18368 Usuario: Anónimo - URL: cambiar_contrasena
+DEBUG 2025-07-30 21:38:50,772 middleware 19572 18368 Usuario: Anónimo - URL: loguin_index_alt
+WARNING 2025-07-30 21:38:50,877 middleware 19572 18368 URL no encontrada: /bootstrap.bundle.min.js.map
+WARNING 2025-07-30 21:38:50,908 middleware 19572 26828 URL no encontrada: /bootstrap.min.js.map
+DEBUG 2025-07-30 21:39:02,148 middleware 19572 26828 Usuario: Anónimo - URL: cambiar_contrasena
+DEBUG 2025-07-30 21:39:02,206 middleware 19572 26828 Usuario: Anónimo - URL: loguin_index_alt
+WARNING 2025-07-30 21:39:02,283 middleware 19572 26828 URL no encontrada: /bootstrap.bundle.min.js.map
+WARNING 2025-07-30 21:39:02,303 middleware 19572 13392 URL no encontrada: /bootstrap.min.js.map
+DEBUG 2025-07-30 21:39:31,272 middleware 19572 13392 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 21:39:32,014 loguin_views 19572 13392 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-30 21:39:32,102 middleware 19572 13392 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-30 21:39:34,590 middleware 19572 19324 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 21:39:39,657 middleware 19572 19324 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 21:39:40,601 loguin_views 19572 19324 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-30 21:39:40,660 middleware 19572 19324 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-30 21:39:43,263 middleware 19572 21724 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 22:04:32,122 middleware 6912 23956 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 22:04:32,605 loguin_views 6912 23956 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-30 22:04:32,666 middleware 6912 23956 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-30 22:04:32,952 middleware 6912 23760 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 22:04:40,345 middleware 6912 23760 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 22:04:41,058 loguin_views 6912 23760 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-30 22:04:41,146 middleware 6912 23760 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-30 22:04:43,679 middleware 6912 22244 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 22:05:04,010 middleware 6912 22244 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 22:05:04,516 loguin_views 6912 22244 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-30 22:05:04,603 middleware 6912 22244 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-30 22:05:08,313 middleware 6912 19144 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 22:14:22,807 middleware 6912 16560 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 22:14:23,284 loguin_views 6912 16560 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-30 22:14:23,368 middleware 6912 16560 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-30 22:14:25,905 middleware 6912 15208 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 22:14:27,831 middleware 6912 15208 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 22:14:28,521 loguin_views 6912 15208 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-30 22:14:28,595 middleware 6912 15208 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-30 22:14:28,955 middleware 6912 25904 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 22:17:31,123 middleware 6912 25904 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 22:17:31,597 loguin_views 6912 25904 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-30 22:17:31,672 middleware 6912 25904 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-30 22:17:35,347 middleware 6912 24932 Usuario: Anónimo - URL: service_worker
+DEBUG 2025-07-30 22:47:37,609 middleware 1312 2432 Usuario: Anónimo - URL: iniciar_sesion
+DEBUG 2025-07-30 22:47:37,831 middleware 1312 14236 Usuario: Anónimo - URL: iniciar_sesion
+DEBUG 2025-07-30 22:47:37,989 middleware 1312 25752 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-30 22:47:38,927 loguin_views 1312 2432 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-30 22:47:39,231 loguin_views 1312 14236 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-30 22:47:39,313 loguin_views 1312 25752 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-30 22:47:39,401 middleware 1312 25752 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-30 22:47:39,905 middleware 1312 25752 URL no encontrada: /favicon.ico
+DEBUG 2025-07-30 22:47:54,768 middleware 1312 25752 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-30 22:47:54,769 loguin_views 1312 25752 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-30 22:47:54,771 loguin_views 1312 25752 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-30 22:47:54,774 loguin_views 1312 25752 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-30 22:47:54,776 loguin_views 1312 25752 Código generado: 857773
+INFO 2025-07-30 22:47:54,779 loguin_views 1312 25752 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-30 22:47:58,590 loguin_views 1312 25752 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+DEBUG 2025-07-30 22:49:53,425 middleware 1312 25752 Usuario: Anónimo - URL: verificar_codigo
+INFO 2025-07-30 22:49:53,426 loguin_views 1312 25752 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-30 22:49:53,427 loguin_views 1312 25752 Código ingresado: '857773'
+INFO 2025-07-30 22:49:53,428 loguin_views 1312 25752 Código guardado en sesión: '857773'
+INFO 2025-07-30 22:49:53,429 loguin_views 1312 25752 Usuario ID en sesión: 19
+INFO 2025-07-30 22:49:53,430 loguin_views 1312 25752 Intentos actuales: 0
+INFO 2025-07-30 22:49:53,541 loguin_views 1312 25752 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-30 22:49:53,542 loguin_views 1312 25752 Estado de verificación guardado: True
+DEBUG 2025-07-30 22:50:32,020 middleware 1312 25752 Usuario: Anónimo - URL: cambiar_contrasena
+DEBUG 2025-07-30 22:50:32,096 middleware 1312 25752 Usuario: Anónimo - URL: loguin_index_alt
+WARNING 2025-07-30 22:50:32,301 middleware 1312 25752 URL no encontrada: /iniciar_sesion/bootstrap.bundle.min.js.map
+WARNING 2025-07-30 22:50:32,339 middleware 1312 15300 URL no encontrada: /iniciar_sesion/bootstrap.min.js.map
+DEBUG 2025-07-31 07:17:25,301 middleware 1312 27436 Usuario: Anónimo - URL: iniciar_sesion
+DEBUG 2025-07-31 07:17:25,454 middleware 1312 23376 Usuario: Anónimo - URL: iniciar_sesion
+DEBUG 2025-07-31 07:17:25,565 middleware 1312 14408 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-31 07:17:26,812 loguin_views 1312 27436 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-31 07:17:26,949 loguin_views 1312 23376 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-31 07:17:27,069 loguin_views 1312 14408 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-31 07:17:27,194 middleware 1312 7152 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-31 07:17:27,783 middleware 1312 14408 URL no encontrada: /favicon.ico
+DEBUG 2025-07-31 07:20:29,169 middleware 22888 16456 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-31 07:20:29,975 loguin_views 22888 16456 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-31 07:20:30,092 middleware 22888 16456 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-31 07:20:30,634 middleware 22888 27404 URL no encontrada: /favicon.ico
+DEBUG 2025-07-31 07:20:53,883 middleware 22888 27404 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-31 07:20:53,884 loguin_views 22888 27404 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 07:20:53,885 loguin_views 22888 27404 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 07:20:53,890 loguin_views 22888 27404 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 07:20:53,890 loguin_views 22888 27404 Código generado: 105684
+INFO 2025-07-31 07:20:53,946 loguin_views 22888 27404 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 07:20:53,949 loguin_views 22888 27404 Sesión completa: {'codigo_verificacion': '105684', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T12:20:53.891641+00:00', 'codigo_intentos': 0, 'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com'}
+INFO 2025-07-31 07:20:57,133 loguin_views 22888 27404 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+DEBUG 2025-07-31 07:21:11,940 middleware 22888 27404 Usuario: Anónimo - URL: verificar_codigo
+INFO 2025-07-31 07:21:11,941 loguin_views 22888 27404 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 07:21:11,941 loguin_views 22888 27404 Código ingresado: '105684'
+INFO 2025-07-31 07:21:11,942 loguin_views 22888 27404 Código guardado en sesión: '105684'
+INFO 2025-07-31 07:21:11,943 loguin_views 22888 27404 Usuario ID en sesión: 19
+INFO 2025-07-31 07:21:11,943 loguin_views 22888 27404 Sesión completa: {'codigo_verificacion': '105684', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T12:20:53.891641+00:00', 'codigo_intentos': 0, 'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com'}
+INFO 2025-07-31 07:21:11,944 loguin_views 22888 27404 Intentos actuales: 0
+INFO 2025-07-31 07:21:12,064 loguin_views 22888 27404 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 07:21:12,067 loguin_views 22888 27404 Estado de verificación guardado: True
+DEBUG 2025-07-31 07:21:28,779 middleware 22888 27404 Usuario: Anónimo - URL: cambiar_contrasena
+DEBUG 2025-07-31 07:21:28,858 middleware 22888 27404 Usuario: Anónimo - URL: loguin_index_alt
+WARNING 2025-07-31 07:21:29,018 middleware 22888 27404 URL no encontrada: /iniciar_sesion/bootstrap.bundle.min.js.map
+WARNING 2025-07-31 07:21:29,050 middleware 22888 24184 URL no encontrada: /iniciar_sesion/bootstrap.min.js.map
+DEBUG 2025-07-31 07:34:12,027 middleware 22888 24580 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-31 07:34:13,421 loguin_views 22888 24580 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-31 07:34:13,594 middleware 22888 15200 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-31 07:34:14,055 middleware 22888 19192 URL no encontrada: /favicon.ico
+DEBUG 2025-07-31 07:34:25,489 middleware 22888 19192 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-31 07:34:25,492 loguin_views 22888 19192 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 07:34:25,492 loguin_views 22888 19192 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 07:34:25,498 loguin_views 22888 19192 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 07:34:25,499 loguin_views 22888 19192 Código generado: 375860
+INFO 2025-07-31 07:34:25,705 loguin_views 22888 19192 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 07:34:25,707 loguin_views 22888 19192 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '375860', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T12:34:25.500338+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 07:34:28,713 loguin_views 22888 19192 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+DEBUG 2025-07-31 07:34:48,950 middleware 22888 19192 Usuario: Anónimo - URL: verificar_codigo
+INFO 2025-07-31 07:34:48,952 loguin_views 22888 19192 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 07:34:48,953 loguin_views 22888 19192 Código ingresado: '375860'
+INFO 2025-07-31 07:34:48,953 loguin_views 22888 19192 Código guardado en sesión: '375860'
+INFO 2025-07-31 07:34:48,954 loguin_views 22888 19192 Usuario ID en sesión: 19
+INFO 2025-07-31 07:34:48,955 loguin_views 22888 19192 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '375860', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T12:34:25.500338+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 07:34:48,955 loguin_views 22888 19192 Intentos actuales: 0
+INFO 2025-07-31 07:34:48,998 loguin_views 22888 19192 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 07:34:48,999 loguin_views 22888 19192 Estado de verificación guardado: True
+DEBUG 2025-07-31 07:35:02,143 middleware 22888 19192 Usuario: Anónimo - URL: cambiar_contrasena
+DEBUG 2025-07-31 07:35:02,211 middleware 22888 19192 Usuario: Anónimo - URL: loguin_index_alt
+WARNING 2025-07-31 07:35:02,365 middleware 22888 19192 URL no encontrada: /iniciar_sesion/bootstrap.bundle.min.js.map
+WARNING 2025-07-31 07:35:02,385 middleware 22888 24580 URL no encontrada: /iniciar_sesion/bootstrap.min.js.map
+DEBUG 2025-07-31 07:35:12,587 middleware 22888 24580 Usuario: Anónimo - URL: cambiar_contrasena
+DEBUG 2025-07-31 07:35:12,658 middleware 22888 24580 Usuario: Anónimo - URL: loguin_index_alt
+WARNING 2025-07-31 07:35:12,820 middleware 22888 24580 URL no encontrada: /iniciar_sesion/bootstrap.bundle.min.js.map
+WARNING 2025-07-31 07:35:12,842 middleware 22888 24660 URL no encontrada: /iniciar_sesion/bootstrap.min.js.map
+DEBUG 2025-07-31 07:37:48,817 middleware 22888 24660 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-31 07:37:50,026 loguin_views 22888 24660 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-31 07:37:50,159 middleware 22888 24660 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-31 07:37:50,625 middleware 22888 26968 URL no encontrada: /favicon.ico
+DEBUG 2025-07-31 07:39:17,710 middleware 22888 26968 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-31 07:39:17,712 loguin_views 22888 26968 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 07:39:17,713 loguin_views 22888 26968 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 07:39:17,717 loguin_views 22888 26968 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 07:39:17,720 loguin_views 22888 26968 Código generado: 106000
+INFO 2025-07-31 07:39:17,774 loguin_views 22888 26968 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 07:39:17,776 loguin_views 22888 26968 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '106000', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T12:39:17.721423+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 07:39:20,732 loguin_views 22888 26968 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+DEBUG 2025-07-31 07:39:37,137 middleware 22888 26968 Usuario: Anónimo - URL: verificar_codigo
+INFO 2025-07-31 07:39:37,137 loguin_views 22888 26968 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 07:39:37,139 loguin_views 22888 26968 Código ingresado: '106000'
+INFO 2025-07-31 07:39:37,139 loguin_views 22888 26968 Código guardado en sesión: '106000'
+INFO 2025-07-31 07:39:37,139 loguin_views 22888 26968 Usuario ID en sesión: 19
+INFO 2025-07-31 07:39:37,141 loguin_views 22888 26968 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '106000', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T12:39:17.721423+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 07:39:37,143 loguin_views 22888 26968 Intentos actuales: 0
+INFO 2025-07-31 07:39:37,179 loguin_views 22888 26968 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 07:39:37,180 loguin_views 22888 26968 Estado de verificación guardado: True
+DEBUG 2025-07-31 07:39:50,046 middleware 22888 26968 Usuario: Anónimo - URL: cambiar_contrasena
+DEBUG 2025-07-31 07:39:50,109 middleware 22888 26968 Usuario: Anónimo - URL: loguin_index_alt
+DEBUG 2025-07-31 07:54:34,856 middleware 2992 17464 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-31 07:54:35,471 loguin_views 2992 17464 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-31 07:54:35,591 middleware 2992 17464 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-31 07:54:36,056 middleware 2992 17464 URL no encontrada: /favicon.ico
+DEBUG 2025-07-31 07:55:05,358 middleware 2992 17464 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-31 07:55:05,360 loguin_views 2992 17464 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 07:55:05,362 loguin_views 2992 17464 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 07:55:05,365 loguin_views 2992 17464 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 07:55:05,365 loguin_views 2992 17464 Código generado: 267834
+INFO 2025-07-31 07:55:05,414 loguin_views 2992 17464 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 07:55:05,415 loguin_views 2992 17464 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '267834', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T12:55:05.366450+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 07:55:09,281 loguin_views 2992 17464 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+DEBUG 2025-07-31 07:55:27,141 middleware 2992 17464 Usuario: Anónimo - URL: verificar_codigo
+INFO 2025-07-31 07:55:27,144 loguin_views 2992 17464 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 07:55:27,145 loguin_views 2992 17464 Código ingresado: '267834'
+INFO 2025-07-31 07:55:27,146 loguin_views 2992 17464 Código guardado en sesión: '267834'
+INFO 2025-07-31 07:55:27,146 loguin_views 2992 17464 Usuario ID en sesión: 19
+INFO 2025-07-31 07:55:27,147 loguin_views 2992 17464 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '267834', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T12:55:05.366450+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 07:55:27,147 loguin_views 2992 17464 Intentos actuales: 0
+INFO 2025-07-31 07:55:27,242 loguin_views 2992 17464 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 07:55:27,243 loguin_views 2992 17464 Estado de verificación guardado: True
+DEBUG 2025-07-31 07:55:44,853 middleware 2992 17464 Usuario: Anónimo - URL: cambiar_contrasena
+DEBUG 2025-07-31 07:55:44,916 middleware 2992 17464 Usuario: Anónimo - URL: loguin_index_alt
+DEBUG 2025-07-31 08:04:22,122 middleware 20908 18372 Usuario: Anónimo - URL: iniciar_sesion
+WARNING 2025-07-31 08:04:22,712 loguin_views 20908 18372 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-31 08:04:22,944 middleware 20908 22044 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-31 08:04:23,244 middleware 20908 18372 URL no encontrada: /favicon.ico
+DEBUG 2025-07-31 08:04:36,927 middleware 20908 18372 Usuario: Anónimo - URL: enviar_codigo
+INFO 2025-07-31 08:04:36,928 loguin_views 20908 18372 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 08:04:36,930 loguin_views 20908 18372 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 08:04:36,932 loguin_views 20908 18372 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 08:04:36,934 loguin_views 20908 18372 Código generado: 228208
+INFO 2025-07-31 08:04:36,975 loguin_views 20908 18372 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 08:04:36,977 loguin_views 20908 18372 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '228208', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T13:04:36.934530+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 08:04:50,112 loguin_views 20908 18372 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+DEBUG 2025-07-31 08:05:03,955 middleware 20908 18372 Usuario: Anónimo - URL: verificar_codigo
+INFO 2025-07-31 08:05:03,955 loguin_views 20908 18372 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 08:05:03,956 loguin_views 20908 18372 Código ingresado: '228208'
+INFO 2025-07-31 08:05:03,957 loguin_views 20908 18372 Código guardado en sesión: '228208'
+INFO 2025-07-31 08:05:03,957 loguin_views 20908 18372 Usuario ID en sesión: 19
+INFO 2025-07-31 08:05:03,958 loguin_views 20908 18372 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '228208', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T13:04:36.934530+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 08:05:03,959 loguin_views 20908 18372 Intentos actuales: 0
+INFO 2025-07-31 08:05:04,043 loguin_views 20908 18372 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 08:05:04,043 loguin_views 20908 18372 Estado de verificación guardado: True
+DEBUG 2025-07-31 08:05:13,889 middleware 20908 18372 Usuario: Anónimo - URL: cambiar_contrasena
+DEBUG 2025-07-31 08:05:13,964 middleware 20908 18372 Usuario: Anónimo - URL: loguin_index_alt
+DEBUG 2025-07-31 08:08:38,444 middleware 13388 5240 Usuario: Anónimo - URL: loguin_index - AJAX: False - Método: GET
+DEBUG 2025-07-31 08:08:40,550 middleware 13388 5240 Usuario: Anónimo - URL: service_worker - AJAX: False - Método: GET
+INFO 2025-07-31 08:10:17,726 loguin_views 13388 5240 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 08:10:17,728 loguin_views 13388 5240 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 08:10:17,733 loguin_views 13388 5240 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 08:10:17,734 loguin_views 13388 5240 Código generado: 479558
+INFO 2025-07-31 08:10:17,783 loguin_views 13388 5240 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 08:10:17,784 loguin_views 13388 5240 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '479558', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T13:10:17.735033+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 08:10:26,463 loguin_views 13388 5240 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+INFO 2025-07-31 08:10:49,612 loguin_views 13388 5240 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 08:10:49,614 loguin_views 13388 5240 Código ingresado: '479558'
+INFO 2025-07-31 08:10:49,614 loguin_views 13388 5240 Código guardado en sesión: '479558'
+INFO 2025-07-31 08:10:49,616 loguin_views 13388 5240 Usuario ID en sesión: 19
+INFO 2025-07-31 08:10:49,617 loguin_views 13388 5240 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '479558', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T13:10:17.735033+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 08:10:49,617 loguin_views 13388 5240 Intentos actuales: 0
+INFO 2025-07-31 08:10:49,685 loguin_views 13388 5240 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 08:10:49,686 loguin_views 13388 5240 Estado de verificación guardado: True
+DEBUG 2025-07-31 08:11:16,750 middleware 13388 5240 Usuario: Anónimo - URL: loguin_index_alt - AJAX: True - Método: GET
+DEBUG 2025-07-31 14:37:47,001 middleware 13388 14924 Usuario: Anónimo - URL: loguin_index - AJAX: False - Método: GET
+WARNING 2025-07-31 14:37:47,308 middleware 13388 27080 URL no encontrada: /favicon.ico
+INFO 2025-07-31 14:39:44,080 loguin_views 13388 27080 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 14:39:44,081 loguin_views 13388 27080 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 14:39:44,087 loguin_views 13388 27080 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 14:39:44,088 loguin_views 13388 27080 Código generado: 486432
+INFO 2025-07-31 14:39:44,109 loguin_views 13388 27080 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 14:39:44,110 loguin_views 13388 27080 Sesión completa: {'codigo_verificacion': '486432', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T19:39:44.088978+00:00', 'codigo_intentos': 0, 'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com'}
+INFO 2025-07-31 14:39:47,030 loguin_views 13388 27080 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+INFO 2025-07-31 14:39:57,722 loguin_views 13388 27080 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 14:39:57,723 loguin_views 13388 27080 Código ingresado: '486432'
+INFO 2025-07-31 14:39:57,725 loguin_views 13388 27080 Código guardado en sesión: '486432'
+INFO 2025-07-31 14:39:57,725 loguin_views 13388 27080 Usuario ID en sesión: 19
+INFO 2025-07-31 14:39:57,725 loguin_views 13388 27080 Sesión completa: {'codigo_verificacion': '486432', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T19:39:44.088978+00:00', 'codigo_intentos': 0, 'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com'}
+INFO 2025-07-31 14:39:57,726 loguin_views 13388 27080 Intentos actuales: 0
+INFO 2025-07-31 14:39:57,760 loguin_views 13388 27080 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 14:39:57,761 loguin_views 13388 27080 Estado de verificación guardado: True
+DEBUG 2025-07-31 14:40:09,299 middleware 13388 27080 Usuario: Anónimo - URL: loguin_index_alt - AJAX: True - Método: GET
+WARNING 2025-07-31 14:40:15,645 middleware 13388 27080 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-31 14:45:21,917 middleware 13388 6152 Usuario: Anónimo - URL: loguin_index - AJAX: False - Método: GET
+WARNING 2025-07-31 14:45:22,391 middleware 13388 2012 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-31 14:45:24,557 middleware 13388 17636 URL no encontrada: /favicon.ico
+INFO 2025-07-31 14:45:43,610 loguin_views 13388 17636 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 14:45:43,624 loguin_views 13388 17636 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 14:45:43,672 loguin_views 13388 17636 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 14:45:43,689 loguin_views 13388 17636 Código generado: 938967
+INFO 2025-07-31 14:45:43,930 loguin_views 13388 17636 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 14:45:43,937 loguin_views 13388 17636 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '938967', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T19:45:43.712335+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 14:45:47,317 loguin_views 13388 17636 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+INFO 2025-07-31 14:46:03,509 loguin_views 13388 17636 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 14:46:03,514 loguin_views 13388 17636 Código ingresado: '938967'
+INFO 2025-07-31 14:46:03,516 loguin_views 13388 17636 Código guardado en sesión: '938967'
+INFO 2025-07-31 14:46:03,522 loguin_views 13388 17636 Usuario ID en sesión: 19
+INFO 2025-07-31 14:46:03,525 loguin_views 13388 17636 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '938967', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T19:45:43.712335+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 14:46:03,527 loguin_views 13388 17636 Intentos actuales: 0
+INFO 2025-07-31 14:46:03,841 loguin_views 13388 17636 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 14:46:03,847 loguin_views 13388 17636 Estado de verificación guardado: True
+DEBUG 2025-07-31 14:46:32,895 middleware 13388 17636 Usuario: Anónimo - URL: loguin_index_alt - AJAX: True - Método: GET

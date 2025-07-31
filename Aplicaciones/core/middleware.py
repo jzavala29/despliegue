@@ -1,6 +1,7 @@
 from django.shortcuts import redirect
 from django.urls import resolve, Resolver404
 from django.contrib import messages
+from django.http import JsonResponse
 import logging
 
 logger = logging.getLogger('Aplicaciones.core.views')
@@ -12,6 +13,9 @@ class LoginAndNoCacheMiddleware:
         # URLs públicas (no requieren autenticación)
         self.exempt_urls = [
             'loguin_index',       # Vista de login
+            'enviar_codigo',
+            'verificar_codigo',
+            'cambiar_contrasena',
             'loguin_index_alt',   # Vista de login alternativa (si la tienes)
             'iniciar_sesion',     # Método de iniciar sesión
             'cerrar_sesion',      # Vista de logout
@@ -21,7 +25,6 @@ class LoginAndNoCacheMiddleware:
             'error_404',          # Página de error 404
             'service_worker',
             'manifest',
-            
         ]
         
         # Mapeo de URLs protegidas y sus roles requeridos
@@ -44,17 +47,41 @@ class LoginAndNoCacheMiddleware:
             response = self.get_response(request)
             return self.add_no_cache_headers(response)
 
-        # Debug logging
-        logger.debug(f"Usuario: {request.user.username if request.user.is_authenticated else 'Anónimo'} - URL: {current_url}")
+        # 🔑 NUEVA VERIFICACIÓN: Permitir acceso directo a rutas de reset por path
+        reset_password_paths = [
+            '/cambiar_contrasena/',
+            '/enviar_codigo/',
+            '/verificar_codigo/',
+        ]
+        
+        if request.path_info in reset_password_paths:
+            logger.info(f"✅ Permitiendo acceso directo a path de reset: {request.path_info} - Usuario: {request.user.username if request.user.is_authenticated else 'Anónimo'}")
+            response = self.get_response(request)
+            return self.add_no_cache_headers(response)
+
+        # Debug logging mejorado
+        is_ajax = request.headers.get('X-Requested-With') == 'XMLHttpRequest'
+        logger.debug(f"Usuario: {request.user.username if request.user.is_authenticated else 'Anónimo'} - URL: {current_url} - AJAX: {is_ajax} - Método: {request.method}")
 
         # Verificar autenticación
         if not request.user.is_authenticated:
             if current_url not in self.exempt_urls:
-                logger.info(f"Usuario no autenticado redirigido desde: {current_url}")
-                return redirect('loguin_index')
+                logger.info(f"Usuario no autenticado intentando acceder a: {current_url}")
+                
+                # 🔑 MEJORADO: Manejar peticiones AJAX de forma diferente
+                if is_ajax:
+                    logger.info(f"Petición AJAX bloqueada para URL: {current_url}")
+                    return JsonResponse({
+                        'success': False,
+                        'error': 'Sesión expirada. Por favor, inicia sesión nuevamente.',
+                        'redirect': True,
+                        'redirect_url': '/loguin/'
+                    }, status=401)
+                else:
+                    return redirect('loguin_index')
         else:
             # Usuario autenticado - verificar permisos para URLs protegidas
-            permission_check = self.check_permissions(request, current_url)
+            permission_check = self.check_permissions(request, current_url, is_ajax)
             if permission_check:
                 return permission_check
 
@@ -64,7 +91,7 @@ class LoginAndNoCacheMiddleware:
         # Agregar encabezados para evitar caché
         return self.add_no_cache_headers(response)
 
-    def check_permissions(self, request, current_url):
+    def check_permissions(self, request, current_url, is_ajax=False):
         """Verificar si el usuario tiene permisos para la URL actual"""
         
         # Si la URL no está en las protegidas, permitir acceso
@@ -89,14 +116,23 @@ class LoginAndNoCacheMiddleware:
         else:
             logger.warning(f"Usuario {user.username} sin permisos para {current_url}. Grupos: {user_groups}, Requeridos: {required_roles}")
             
-            # Verificar si messages está disponible antes de usarlo
-            try:
-                from django.contrib import messages
-                messages.error(request, f'No tienes permisos para acceder a esta página. Roles requeridos: {", ".join(required_roles)}')
-            except Exception as e:
-                logger.error(f"Error al agregar mensaje: {e}")
-            
-            return redirect('loguin_index')
+            # 🔑 MEJORADO: Manejar respuesta según tipo de petición
+            if is_ajax:
+                return JsonResponse({
+                    'success': False,
+                    'error': f'No tienes permisos para acceder a esta página. Roles requeridos: {", ".join(required_roles)}',
+                    'redirect': True,
+                    'redirect_url': '/loguin/'
+                }, status=403)
+            else:
+                # Verificar si messages está disponible antes de usarlo
+                try:
+                    from django.contrib import messages
+                    messages.error(request, f'No tienes permisos para acceder a esta página. Roles requeridos: {", ".join(required_roles)}')
+                except Exception as e:
+                    logger.error(f"Error al agregar mensaje: {e}")
+                
+                return redirect('loguin_index')
 
     def add_no_cache_headers(self, response):
         """Agregar encabezados para evitar caché"""
