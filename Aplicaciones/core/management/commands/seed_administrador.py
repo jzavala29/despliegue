@@ -16,9 +16,9 @@ class Command(BaseCommand):
         user = User.objects.create_user(
             username=username,
             password='admin1234',
-            first_name='Edison',
-            last_name='Aimacaña',
-            email='admin@admin.com'
+            first_name='Jeremy',
+            last_name='Zabala',
+            email='mathekidsrecuoecaion@gmail.com'
         )
 
         # Agregar al grupo "Administradores" (créalo manualmente si no existe)
@@ -29,11 +29,11 @@ class Command(BaseCommand):
         # Crear persona
         persona = Personas.objects.create(
             fk_id_usuario=user,
-            per_segundo_nombre="David",
-            per_segundo_apellido="Yugsi",
-            per_fecha_nacimiento="1998-06-22",
-            per_cedula="0504126962",
-            per_telefono="0998461862"
+            per_segundo_nombre="Steven",
+            per_segundo_apellido="Lema",
+            per_fecha_nacimiento="2002-12-29",
+            per_cedula="1727996108",
+            per_telefono="0989989182"
         )
 
         # Crear administrador
