@@ -301,3 +301,21 @@ FILE_UPLOAD_MAX_MEMORY_SIZE = 10485760  # 10MB
 DATA_UPLOAD_MAX_MEMORY_SIZE = 10485760  # 10MB
 DATA_UPLOAD_MAX_NUMBER_FIELDS = 1000
 
+
+EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
+EMAIL_HOST = 'smtp.gmail.com'
+EMAIL_PORT = 587
+EMAIL_USE_TLS = True
+EMAIL_HOST_USER = 'mathekidsrecuoecaion@gmail.com'  # Cambia por el tuyo
+EMAIL_HOST_PASSWORD = 'rujo pyzm cfcl ykji'  # NO tu contraseña real
+DEFAULT_FROM_EMAIL = EMAIL_HOST_USER
+
+
+# Configuración de sesión
+SESSION_COOKIE_AGE = 3600  # 1 hora
+SESSION_SAVE_EVERY_REQUEST = True
+SESSION_EXPIRE_AT_BROWSER_CLOSE = False
+
+# CSRF settings
+CSRF_COOKIE_HTTPONLY = False  # Para que JavaScript pueda acceder
+CSRF_COOKIE_SAMESITE = 'Lax'
