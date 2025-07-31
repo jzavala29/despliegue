@@ -3697,3 +3697,877 @@ INFO 2025-07-31 14:46:03,527 loguin_views 13388 17636 Intentos actuales: 0
 INFO 2025-07-31 14:46:03,841 loguin_views 13388 17636 Código verificado correctamente para usuario ID: 19
 INFO 2025-07-31 14:46:03,847 loguin_views 13388 17636 Estado de verificación guardado: True
 DEBUG 2025-07-31 14:46:32,895 middleware 13388 17636 Usuario: Anónimo - URL: loguin_index_alt - AJAX: True - Método: GET
+DEBUG 2025-07-31 14:59:34,605 middleware 10792 13916 Usuario: Anónimo - URL: loguin_index - AJAX: False - Método: GET
+WARNING 2025-07-31 14:59:35,155 middleware 10792 13916 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-31 14:59:40,182 middleware 10792 23884 URL no encontrada: /favicon.ico
+INFO 2025-07-31 15:00:02,839 loguin_views 10792 23884 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 15:00:02,846 loguin_views 10792 23884 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 15:00:02,867 loguin_views 10792 23884 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 15:00:02,871 loguin_views 10792 23884 Código generado: 314511
+INFO 2025-07-31 15:00:02,919 loguin_views 10792 23884 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 15:00:02,922 loguin_views 10792 23884 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '314511', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T20:00:02.874071+00:00', 'codigo_intentos': 0}
+ERROR 2025-07-31 15:00:05,689 loguin_views 10792 23884 Error al enviar correo a mathekidsrecuoecaion@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 3f1490d57ef6-e8fd3713f97sm834895276.9 - gsmtp')
+INFO 2025-07-31 15:00:13,454 loguin_views 10792 23884 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 15:00:13,460 loguin_views 10792 23884 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 15:00:13,486 loguin_views 10792 23884 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 15:00:13,498 loguin_views 10792 23884 Código generado: 403035
+INFO 2025-07-31 15:00:13,549 loguin_views 10792 23884 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 15:00:13,550 loguin_views 10792 23884 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '403035', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T20:00:13.506396+00:00', 'codigo_intentos': 0}
+ERROR 2025-07-31 15:00:15,444 loguin_views 10792 23884 Error al enviar correo a mathekidsrecuoecaion@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 3f1490d57ef6-e8fd3860a9csm848027276.28 - gsmtp')
+WARNING 2025-07-31 15:00:50,576 middleware 10792 13388 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-31 15:01:41,285 middleware 19468 17680 Usuario: Anónimo - URL: service_worker - AJAX: False - Método: GET
+DEBUG 2025-07-31 15:01:54,384 middleware 19468 17680 Usuario: Anónimo - URL: loguin_index - AJAX: False - Método: GET
+WARNING 2025-07-31 15:01:55,060 middleware 19468 17680 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-31 15:02:01,909 middleware 19468 21368 URL no encontrada: /favicon.ico
+DEBUG 2025-07-31 15:02:11,079 middleware 19468 21368 Usuario: Anónimo - URL: service_worker - AJAX: False - Método: GET
+INFO 2025-07-31 15:02:19,351 loguin_views 19468 21368 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 15:02:19,353 loguin_views 19468 21368 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 15:02:19,364 loguin_views 19468 21368 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 15:02:19,366 loguin_views 19468 21368 Código generado: 962872
+INFO 2025-07-31 15:02:19,419 loguin_views 19468 21368 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 15:02:19,423 loguin_views 19468 21368 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '962872', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T20:02:19.371372+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 15:02:22,748 loguin_views 19468 21368 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+INFO 2025-07-31 15:02:38,951 loguin_views 19468 21368 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 15:02:38,955 loguin_views 19468 21368 Código ingresado: '962872'
+INFO 2025-07-31 15:02:38,957 loguin_views 19468 21368 Código guardado en sesión: '962872'
+INFO 2025-07-31 15:02:38,960 loguin_views 19468 21368 Usuario ID en sesión: 19
+INFO 2025-07-31 15:02:38,962 loguin_views 19468 21368 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '962872', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T20:02:19.371372+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 15:02:38,964 loguin_views 19468 21368 Intentos actuales: 0
+INFO 2025-07-31 15:02:39,082 loguin_views 19468 21368 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 15:02:39,084 loguin_views 19468 21368 Estado de verificación guardado: True
+DEBUG 2025-07-31 15:02:52,668 middleware 19468 21368 Usuario: Anónimo - URL: loguin_index_alt - AJAX: True - Método: GET
+DEBUG 2025-07-31 15:02:55,004 middleware 19468 21368 Usuario: Anónimo - URL: loguin_index_alt - AJAX: False - Método: GET
+WARNING 2025-07-31 15:02:56,037 middleware 19468 21368 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-31 15:03:08,595 middleware 19468 22460 Usuario: Anónimo - URL: service_worker - AJAX: False - Método: GET
+DEBUG 2025-07-31 15:03:19,633 middleware 19468 22460 Usuario: Anónimo - URL: iniciar_sesion - AJAX: False - Método: POST
+WARNING 2025-07-31 15:03:22,373 loguin_views 19468 22460 Credenciales incorrectas para usuario: Narcisa
+WARNING 2025-07-31 15:03:22,691 middleware 19468 22460 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-31 15:03:36,559 middleware 19468 21336 Usuario: Anónimo - URL: service_worker - AJAX: False - Método: GET
+INFO 2025-07-31 15:04:37,259 loguin_views 19468 21336 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 15:04:37,262 loguin_views 19468 21336 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 15:04:37,269 loguin_views 19468 21336 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 15:04:37,271 loguin_views 19468 21336 Código generado: 998024
+INFO 2025-07-31 15:04:37,316 loguin_views 19468 21336 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 15:04:37,319 loguin_views 19468 21336 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '998024', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T20:04:37.273316+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 15:04:40,586 loguin_views 19468 21336 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+INFO 2025-07-31 15:05:00,553 loguin_views 19468 21336 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 15:05:00,589 loguin_views 19468 21336 Código ingresado: '998024'
+INFO 2025-07-31 15:05:00,593 loguin_views 19468 21336 Código guardado en sesión: '998024'
+INFO 2025-07-31 15:05:00,598 loguin_views 19468 21336 Usuario ID en sesión: 19
+INFO 2025-07-31 15:05:00,603 loguin_views 19468 21336 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '998024', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T20:04:37.273316+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 15:05:00,615 loguin_views 19468 21336 Intentos actuales: 0
+INFO 2025-07-31 15:05:01,295 loguin_views 19468 21336 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 15:05:01,303 loguin_views 19468 21336 Estado de verificación guardado: True
+DEBUG 2025-07-31 15:05:14,378 middleware 19468 21336 Usuario: Anónimo - URL: loguin_index_alt - AJAX: True - Método: GET
+DEBUG 2025-07-31 15:05:16,639 middleware 19468 21336 Usuario: Anónimo - URL: loguin_index_alt - AJAX: False - Método: GET
+WARNING 2025-07-31 15:05:16,995 middleware 19468 21336 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-31 15:05:27,664 middleware 19468 4400 Usuario: Anónimo - URL: service_worker - AJAX: False - Método: GET
+DEBUG 2025-07-31 15:23:33,500 middleware 27288 26748 Usuario: Anónimo - URL: loguin_index_alt - AJAX: False - Método: GET
+WARNING 2025-07-31 15:23:33,954 middleware 27288 26748 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-31 15:23:36,941 middleware 27288 14480 URL no encontrada: /favicon.ico
+INFO 2025-07-31 15:23:57,632 loguin_views 27288 14480 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 15:23:57,646 loguin_views 27288 14480 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 15:23:57,696 loguin_views 27288 14480 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 15:23:57,706 loguin_views 27288 14480 Código generado: 484117
+INFO 2025-07-31 15:23:57,783 loguin_views 27288 14480 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 15:23:57,788 loguin_views 27288 14480 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '484117', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T20:23:57.710751+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 15:24:01,795 loguin_views 27288 14480 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+INFO 2025-07-31 15:24:14,801 loguin_views 27288 14480 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 15:24:14,809 loguin_views 27288 14480 Código ingresado: '484117'
+INFO 2025-07-31 15:24:14,812 loguin_views 27288 14480 Código guardado en sesión: '484117'
+INFO 2025-07-31 15:24:14,830 loguin_views 27288 14480 Usuario ID en sesión: 19
+INFO 2025-07-31 15:24:14,833 loguin_views 27288 14480 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '484117', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T20:23:57.710751+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 15:24:14,838 loguin_views 27288 14480 Intentos actuales: 0
+INFO 2025-07-31 15:24:15,089 loguin_views 27288 14480 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 15:24:15,102 loguin_views 27288 14480 Estado de verificación guardado: True
+DEBUG 2025-07-31 15:24:32,486 middleware 27288 14480 Usuario: Anónimo - URL: loguin_index_alt - AJAX: True - Método: GET
+DEBUG 2025-07-31 15:24:34,673 middleware 27288 14480 Usuario: Anónimo - URL: loguin_index_alt - AJAX: False - Método: GET
+DEBUG 2025-07-31 15:24:39,602 middleware 27288 14480 Usuario: Anónimo - URL: service_worker - AJAX: False - Método: GET
+DEBUG 2025-07-31 15:30:39,555 middleware 23912 21944 Usuario: Anónimo - URL: loguin_index_alt - AJAX: False - Método: GET
+WARNING 2025-07-31 15:30:45,308 middleware 23912 17712 URL no encontrada: /favicon.ico
+INFO 2025-07-31 15:31:28,845 loguin_views 23912 17712 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 15:31:28,952 loguin_views 23912 17712 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 15:31:29,127 loguin_views 23912 17712 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 15:31:29,245 loguin_views 23912 17712 Código generado: 671852
+INFO 2025-07-31 15:31:29,636 loguin_views 23912 17712 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 15:31:29,656 loguin_views 23912 17712 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '671852', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T20:31:29.262857+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 15:31:41,473 loguin_views 23912 17712 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+INFO 2025-07-31 15:32:07,129 loguin_views 23912 17712 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 15:32:07,174 loguin_views 23912 17712 Código ingresado: '671852'
+INFO 2025-07-31 15:32:07,314 loguin_views 23912 17712 Código guardado en sesión: '671852'
+INFO 2025-07-31 15:32:07,392 loguin_views 23912 17712 Usuario ID en sesión: 19
+INFO 2025-07-31 15:32:07,463 loguin_views 23912 17712 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '671852', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T20:31:29.262857+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 15:32:07,517 loguin_views 23912 17712 Intentos actuales: 0
+INFO 2025-07-31 15:32:08,858 loguin_views 23912 17712 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 15:32:08,867 loguin_views 23912 17712 Estado de verificación guardado: True
+DEBUG 2025-07-31 15:32:20,072 middleware 23912 17712 Usuario: Anónimo - URL: loguin_index_alt - AJAX: True - Método: GET
+DEBUG 2025-07-31 15:32:22,489 middleware 23912 17712 Usuario: Anónimo - URL: loguin_index_alt - AJAX: False - Método: GET
+DEBUG 2025-07-31 15:32:38,746 middleware 23912 17712 Usuario: Anónimo - URL: service_worker - AJAX: False - Método: GET
+DEBUG 2025-07-31 15:45:51,305 middleware 24596 20608 Usuario: Anónimo - URL: loguin_index_alt - AJAX: False - Método: GET
+DEBUG 2025-07-31 15:45:51,493 middleware 24596 23344 Usuario: Anónimo - URL: loguin_index_alt - AJAX: False - Método: GET
+DEBUG 2025-07-31 15:45:51,825 middleware 24596 20280 Usuario: Anónimo - URL: loguin_index_alt - AJAX: False - Método: GET
+DEBUG 2025-07-31 15:45:51,868 middleware 24596 15832 Usuario: Anónimo - URL: loguin_index_alt - AJAX: False - Método: GET
+DEBUG 2025-07-31 15:45:51,953 middleware 24596 20736 Usuario: Anónimo - URL: loguin_index_alt - AJAX: False - Método: GET
+DEBUG 2025-07-31 15:45:52,098 middleware 24596 1460 Usuario: Anónimo - URL: loguin_index_alt - AJAX: False - Método: GET
+DEBUG 2025-07-31 15:45:52,106 middleware 24596 13256 Usuario: Anónimo - URL: loguin_index_alt - AJAX: False - Método: GET
+WARNING 2025-07-31 15:46:06,277 middleware 24596 26336 URL no encontrada: /favicon.ico
+INFO 2025-07-31 15:46:26,511 loguin_views 24596 26336 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 15:46:26,526 loguin_views 24596 26336 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 15:46:26,552 loguin_views 24596 26336 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 15:46:26,575 loguin_views 24596 26336 Código generado: 106644
+INFO 2025-07-31 15:46:26,646 loguin_views 24596 26336 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 15:46:26,655 loguin_views 24596 26336 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '106644', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T20:46:26.578764+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 15:46:30,552 loguin_views 24596 26336 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+INFO 2025-07-31 15:46:41,805 loguin_views 24596 26336 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 15:46:41,832 loguin_views 24596 26336 Código ingresado: '106644'
+INFO 2025-07-31 15:46:41,844 loguin_views 24596 26336 Código guardado en sesión: '106644'
+INFO 2025-07-31 15:46:41,851 loguin_views 24596 26336 Usuario ID en sesión: 19
+INFO 2025-07-31 15:46:41,884 loguin_views 24596 26336 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '106644', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T20:46:26.578764+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 15:46:41,892 loguin_views 24596 26336 Intentos actuales: 0
+INFO 2025-07-31 15:46:42,117 loguin_views 24596 26336 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 15:46:42,123 loguin_views 24596 26336 Estado de verificación guardado: True
+DEBUG 2025-07-31 15:46:51,688 middleware 24596 26336 Usuario: Anónimo - URL: loguin_index_alt - AJAX: True - Método: GET
+DEBUG 2025-07-31 15:46:53,997 middleware 24596 26336 Usuario: Anónimo - URL: loguin_index_alt - AJAX: False - Método: GET
+DEBUG 2025-07-31 15:46:59,100 middleware 24596 26336 Usuario: Anónimo - URL: service_worker - AJAX: False - Método: GET
+DEBUG 2025-07-31 15:47:06,284 middleware 24596 26336 Usuario: Anónimo - URL: iniciar_sesion - AJAX: False - Método: POST
+WARNING 2025-07-31 15:47:11,604 loguin_views 24596 26336 Credenciales incorrectas para usuario: Narcisa
+DEBUG 2025-07-31 15:47:15,183 middleware 24596 26336 Usuario: Anónimo - URL: service_worker - AJAX: False - Método: GET
+DEBUG 2025-07-31 15:47:59,932 middleware 24596 26336 Usuario: Anónimo - URL: iniciar_sesion - AJAX: False - Método: POST
+WARNING 2025-07-31 15:47:59,946 loguin_views 24596 26336 Intento de login fallido: usuario/email '0503985335' no encontrado
+DEBUG 2025-07-31 15:48:02,800 middleware 24596 26336 Usuario: Anónimo - URL: service_worker - AJAX: False - Método: GET
+DEBUG 2025-07-31 15:48:18,759 middleware 24596 26336 Usuario: Anónimo - URL: iniciar_sesion - AJAX: False - Método: POST
+WARNING 2025-07-31 15:48:21,884 loguin_views 24596 26336 Credenciales incorrectas para usuario: Narcisa
+DEBUG 2025-07-31 15:48:24,599 middleware 24596 26336 Usuario: Anónimo - URL: service_worker - AJAX: False - Método: GET
+DEBUG 2025-07-31 16:14:16,426 middleware 24596 22288 Usuario: Anónimo - URL: loguin_index - AJAX: False - Método: GET
+DEBUG 2025-07-31 16:14:21,405 middleware 24596 22288 Usuario: Anónimo - URL: service_worker - AJAX: False - Método: GET
+DEBUG 2025-07-31 16:15:00,967 middleware 24596 22288 Usuario: Anónimo - URL: loguin_index - AJAX: False - Método: GET
+DEBUG 2025-07-31 16:15:05,516 middleware 24596 22288 Usuario: Anónimo - URL: service_worker - AJAX: False - Método: GET
+DEBUG 2025-07-31 16:20:39,530 middleware 3364 26720 Usuario: Anónimo - URL: loguin_index - AJAX: False - Método: GET
+DEBUG 2025-07-31 16:20:39,784 middleware 3364 22588 Usuario: Anónimo - URL: loguin_index - AJAX: False - Método: GET
+WARNING 2025-07-31 16:20:41,667 middleware 3364 11256 URL no encontrada: /favicon.ico
+INFO 2025-07-31 16:21:03,974 loguin_views 3364 11256 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 16:21:04,056 loguin_views 3364 11256 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 16:21:04,119 loguin_views 3364 11256 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 16:21:04,182 loguin_views 3364 11256 Código generado: 129888
+INFO 2025-07-31 16:21:04,401 loguin_views 3364 11256 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 16:21:04,611 loguin_views 3364 11256 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '129888', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T21:21:04.231883+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 16:21:08,868 loguin_views 3364 11256 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+INFO 2025-07-31 16:21:21,727 loguin_views 3364 11256 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 16:21:21,731 loguin_views 3364 11256 Código ingresado: '129888'
+INFO 2025-07-31 16:21:21,744 loguin_views 3364 11256 Código guardado en sesión: '129888'
+INFO 2025-07-31 16:21:21,745 loguin_views 3364 11256 Usuario ID en sesión: 19
+INFO 2025-07-31 16:21:21,806 loguin_views 3364 11256 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '129888', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T21:21:04.231883+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 16:21:21,822 loguin_views 3364 11256 Intentos actuales: 0
+INFO 2025-07-31 16:21:22,759 loguin_views 3364 11256 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 16:21:22,764 loguin_views 3364 11256 Estado de verificación guardado: True
+DEBUG 2025-07-31 16:21:32,582 middleware 3364 11256 Usuario: Anónimo - URL: loguin_index_alt - AJAX: True - Método: GET
+DEBUG 2025-07-31 16:21:34,765 middleware 3364 11256 Usuario: Anónimo - URL: loguin_index_alt - AJAX: False - Método: GET
+DEBUG 2025-07-31 16:21:40,651 middleware 3364 11256 Usuario: Anónimo - URL: service_worker - AJAX: False - Método: GET
+WARNING 2025-07-31 16:30:13,860 middleware 20632 27484 URL no encontrada: /favicon.ico
+INFO 2025-07-31 16:30:48,623 loguin_views 20632 7148 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 16:30:48,650 loguin_views 20632 7148 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 16:30:48,715 loguin_views 20632 7148 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 16:30:48,717 loguin_views 20632 7148 Código generado: 957112
+INFO 2025-07-31 16:30:48,781 loguin_views 20632 7148 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 16:30:48,794 loguin_views 20632 7148 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '957112', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T21:30:48.723747+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 16:30:52,630 loguin_views 20632 7148 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+INFO 2025-07-31 16:31:04,618 loguin_views 20632 7148 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 16:31:04,621 loguin_views 20632 7148 Código ingresado: '957112'
+INFO 2025-07-31 16:31:04,634 loguin_views 20632 7148 Código guardado en sesión: '957112'
+INFO 2025-07-31 16:31:04,644 loguin_views 20632 7148 Usuario ID en sesión: 19
+INFO 2025-07-31 16:31:04,654 loguin_views 20632 7148 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '957112', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T21:30:48.723747+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 16:31:04,655 loguin_views 20632 7148 Intentos actuales: 0
+INFO 2025-07-31 16:31:04,944 loguin_views 20632 7148 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 16:31:04,947 loguin_views 20632 7148 Estado de verificación guardado: True
+DEBUG 2025-07-31 16:37:20,455 middleware 23348 20228 Ruta pública permitida: /loguin/ (nombre: loguin_index_alt)
+DEBUG 2025-07-31 16:37:20,864 middleware 23348 24348 Ruta pública permitida: /loguin/ (nombre: loguin_index_alt)
+DEBUG 2025-07-31 16:37:21,033 middleware 23348 7420 Ruta pública permitida: /loguin/ (nombre: loguin_index_alt)
+DEBUG 2025-07-31 16:37:21,144 middleware 23348 7420 Ruta pública permitida: /loguin/ (nombre: loguin_index_alt)
+DEBUG 2025-07-31 16:37:21,322 middleware 23348 7420 Ruta pública permitida: /loguin/ (nombre: loguin_index_alt)
+DEBUG 2025-07-31 16:37:21,465 middleware 23348 9708 Ruta pública permitida: /loguin/ (nombre: loguin_index_alt)
+WARNING 2025-07-31 16:37:22,794 middleware 23348 4788 URL no encontrada: /favicon.ico
+DEBUG 2025-07-31 16:37:32,323 middleware 23348 4788 Ruta pública permitida: /enviar_codigo/ (nombre: enviar_codigo)
+INFO 2025-07-31 16:37:32,325 loguin_views 23348 4788 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 16:37:32,327 loguin_views 23348 4788 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 16:37:32,348 loguin_views 23348 4788 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 16:37:32,350 loguin_views 23348 4788 Código generado: 332132
+INFO 2025-07-31 16:37:32,399 loguin_views 23348 4788 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 16:37:32,402 loguin_views 23348 4788 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '332132', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T21:37:32.364311+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 16:37:35,720 loguin_views 23348 4788 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+DEBUG 2025-07-31 16:37:47,620 middleware 23348 4788 Ruta pública permitida: /verificar_codigo/ (nombre: verificar_codigo)
+INFO 2025-07-31 16:37:47,621 loguin_views 23348 4788 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 16:37:47,624 loguin_views 23348 4788 Código ingresado: '332132'
+INFO 2025-07-31 16:37:47,633 loguin_views 23348 4788 Código guardado en sesión: '332132'
+INFO 2025-07-31 16:37:47,634 loguin_views 23348 4788 Usuario ID en sesión: 19
+INFO 2025-07-31 16:37:47,634 loguin_views 23348 4788 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '332132', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T21:37:32.364311+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 16:37:47,635 loguin_views 23348 4788 Intentos actuales: 0
+INFO 2025-07-31 16:37:47,706 loguin_views 23348 4788 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 16:37:47,708 loguin_views 23348 4788 Estado de verificación guardado: True
+DEBUG 2025-07-31 16:37:58,197 middleware 23348 4788 Ruta pública permitida: /cambiar_contrasena/ (nombre: cambiar_contrasena)
+DEBUG 2025-07-31 16:37:58,254 middleware 23348 4788 Ruta pública permitida: /loguin/ (nombre: loguin_index_alt)
+DEBUG 2025-07-31 16:38:00,360 middleware 23348 4788 Ruta pública permitida: /loguin/ (nombre: loguin_index_alt)
+DEBUG 2025-07-31 16:38:03,275 middleware 23348 4788 Ruta pública permitida: /sw.js (nombre: service_worker)
+DEBUG 2025-07-31 16:38:07,040 middleware 23348 4788 Ruta pública permitida: /iniciar_sesion/ (nombre: iniciar_sesion)
+WARNING 2025-07-31 16:38:08,765 loguin_views 23348 4788 Credenciales incorrectas para usuario: Narcisa
+DEBUG 2025-07-31 16:38:10,885 middleware 23348 4788 Ruta pública permitida: /sw.js (nombre: service_worker)
+DEBUG 2025-07-31 16:38:24,958 middleware 23348 4788 Ruta pública permitida: /enviar_codigo/ (nombre: enviar_codigo)
+INFO 2025-07-31 16:38:24,960 loguin_views 23348 4788 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 16:38:24,964 loguin_views 23348 4788 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 16:38:24,973 loguin_views 23348 4788 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 16:38:24,974 loguin_views 23348 4788 Código generado: 944087
+INFO 2025-07-31 16:38:25,011 loguin_views 23348 4788 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 16:38:25,013 loguin_views 23348 4788 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '944087', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T21:38:24.981819+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 16:38:27,725 loguin_views 23348 4788 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+DEBUG 2025-07-31 16:38:42,921 middleware 23348 4788 Ruta pública permitida: /verificar_codigo/ (nombre: verificar_codigo)
+INFO 2025-07-31 16:38:42,927 loguin_views 23348 4788 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 16:38:42,928 loguin_views 23348 4788 Código ingresado: '944087'
+INFO 2025-07-31 16:38:42,933 loguin_views 23348 4788 Código guardado en sesión: '944087'
+INFO 2025-07-31 16:38:42,934 loguin_views 23348 4788 Usuario ID en sesión: 19
+INFO 2025-07-31 16:38:42,935 loguin_views 23348 4788 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '944087', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T21:38:24.981819+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 16:38:42,937 loguin_views 23348 4788 Intentos actuales: 0
+INFO 2025-07-31 16:38:43,065 loguin_views 23348 4788 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 16:38:43,066 loguin_views 23348 4788 Estado de verificación guardado: True
+DEBUG 2025-07-31 16:38:52,485 middleware 23348 4788 Ruta pública permitida: /cambiar_contrasena/ (nombre: cambiar_contrasena)
+DEBUG 2025-07-31 16:38:52,527 middleware 23348 4788 Ruta pública permitida: /loguin/ (nombre: loguin_index_alt)
+DEBUG 2025-07-31 16:38:54,668 middleware 23348 4788 Ruta pública permitida: /loguin/ (nombre: loguin_index_alt)
+WARNING 2025-07-31 16:38:58,793 middleware 23348 4788 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-31 16:38:58,802 middleware 23348 20228 Ruta pública permitida: /loguin/ (nombre: loguin_index_alt)
+DEBUG 2025-07-31 16:39:03,571 middleware 23348 24792 Ruta pública permitida: /sw.js (nombre: service_worker)
+DEBUG 2025-07-31 16:39:57,707 middleware 23348 24792 Ruta pública permitida: /enviar_codigo/ (nombre: enviar_codigo)
+INFO 2025-07-31 16:39:57,708 loguin_views 23348 24792 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 16:39:57,709 loguin_views 23348 24792 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 16:39:57,719 loguin_views 23348 24792 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 16:39:57,722 loguin_views 23348 24792 Código generado: 582821
+INFO 2025-07-31 16:39:57,774 loguin_views 23348 24792 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 16:39:57,775 loguin_views 23348 24792 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '582821', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T21:39:57.735976+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 16:40:00,992 loguin_views 23348 24792 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+DEBUG 2025-07-31 16:40:14,023 middleware 23348 24792 Ruta pública permitida: /verificar_codigo/ (nombre: verificar_codigo)
+INFO 2025-07-31 16:40:14,024 loguin_views 23348 24792 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 16:40:14,025 loguin_views 23348 24792 Código ingresado: '582821'
+INFO 2025-07-31 16:40:14,033 loguin_views 23348 24792 Código guardado en sesión: '582821'
+INFO 2025-07-31 16:40:14,034 loguin_views 23348 24792 Usuario ID en sesión: 19
+INFO 2025-07-31 16:40:14,035 loguin_views 23348 24792 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '582821', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T21:39:57.735976+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 16:40:14,035 loguin_views 23348 24792 Intentos actuales: 0
+INFO 2025-07-31 16:40:14,085 loguin_views 23348 24792 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 16:40:14,085 loguin_views 23348 24792 Estado de verificación guardado: True
+DEBUG 2025-07-31 16:40:23,292 middleware 23348 24792 Ruta pública permitida: /cambiar_contrasena/ (nombre: cambiar_contrasena)
+DEBUG 2025-07-31 16:40:23,350 middleware 23348 24792 Ruta pública permitida: /loguin/ (nombre: loguin_index_alt)
+DEBUG 2025-07-31 16:40:25,533 middleware 23348 24792 Ruta pública permitida: /loguin/ (nombre: loguin_index_alt)
+WARNING 2025-07-31 16:40:25,761 middleware 23348 24792 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+DEBUG 2025-07-31 16:40:31,531 middleware 23348 9708 Ruta pública permitida: /sw.js (nombre: service_worker)
+INFO 2025-07-31 17:04:15,159 middleware 25104 27280 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:04:15,160 middleware 25104 27280 Path: /loguin/
+INFO 2025-07-31 17:04:15,161 middleware 25104 27280 URL Name: loguin_index_alt
+INFO 2025-07-31 17:04:15,163 middleware 25104 27280 Method: GET
+INFO 2025-07-31 17:04:15,171 middleware 25104 27280 User: AnonymousUser
+INFO 2025-07-31 17:04:15,172 middleware 25104 27280 Is authenticated: False
+INFO 2025-07-31 17:04:15,172 middleware 25104 27280 Is AJAX: False
+INFO 2025-07-31 17:04:15,288 middleware 25104 21896 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:04:15,289 middleware 25104 21896 Path: /loguin/
+INFO 2025-07-31 17:04:15,290 middleware 25104 21896 URL Name: loguin_index_alt
+INFO 2025-07-31 17:04:15,291 middleware 25104 21896 Method: GET
+INFO 2025-07-31 17:04:15,300 middleware 25104 21896 User: AnonymousUser
+INFO 2025-07-31 17:04:15,300 middleware 25104 21896 Is authenticated: False
+INFO 2025-07-31 17:04:15,301 middleware 25104 21896 Is AJAX: False
+WARNING 2025-07-31 17:04:15,509 middleware 25104 12128 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+INFO 2025-07-31 17:04:15,695 middleware 25104 12128 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:04:15,696 middleware 25104 12128 Path: /loguin/
+INFO 2025-07-31 17:04:15,703 middleware 25104 12128 URL Name: loguin_index_alt
+INFO 2025-07-31 17:04:15,712 middleware 25104 12128 Method: GET
+INFO 2025-07-31 17:04:15,726 middleware 25104 12128 User: AnonymousUser
+INFO 2025-07-31 17:04:15,728 middleware 25104 12128 Is authenticated: False
+INFO 2025-07-31 17:04:15,730 middleware 25104 12128 Is AJAX: False
+INFO 2025-07-31 17:04:15,756 middleware 25104 22516 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:04:15,800 middleware 25104 22516 Path: /loguin/
+INFO 2025-07-31 17:04:15,803 middleware 25104 22516 URL Name: loguin_index_alt
+INFO 2025-07-31 17:04:15,805 middleware 25104 22516 Method: GET
+INFO 2025-07-31 17:04:15,856 middleware 25104 18908 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:04:15,858 middleware 25104 18908 Path: /loguin/
+INFO 2025-07-31 17:04:15,860 middleware 25104 18908 URL Name: loguin_index_alt
+INFO 2025-07-31 17:04:15,863 middleware 25104 18908 Method: GET
+INFO 2025-07-31 17:04:15,879 middleware 25104 18908 User: AnonymousUser
+INFO 2025-07-31 17:04:15,881 middleware 25104 18908 Is authenticated: False
+INFO 2025-07-31 17:04:15,926 middleware 25104 18908 Is AJAX: False
+INFO 2025-07-31 17:04:15,992 middleware 25104 22516 User: AnonymousUser
+INFO 2025-07-31 17:04:16,112 middleware 25104 24244 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:04:16,143 middleware 25104 22516 Is authenticated: False
+INFO 2025-07-31 17:04:16,145 middleware 25104 24244 Path: /loguin/
+INFO 2025-07-31 17:04:16,164 middleware 25104 24244 URL Name: loguin_index_alt
+INFO 2025-07-31 17:04:16,167 middleware 25104 24244 Method: GET
+INFO 2025-07-31 17:04:16,158 middleware 25104 22516 Is AJAX: False
+INFO 2025-07-31 17:04:16,184 middleware 25104 24244 User: AnonymousUser
+INFO 2025-07-31 17:04:16,189 middleware 25104 24244 Is authenticated: False
+INFO 2025-07-31 17:04:16,421 middleware 25104 24244 Is AJAX: False
+WARNING 2025-07-31 17:04:16,629 middleware 25104 23512 URL no encontrada: /favicon.ico
+WARNING 2025-07-31 17:04:19,267 middleware 25104 24244 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-31 17:04:20,178 middleware 25104 24364 URL no encontrada: /favicon.ico
+INFO 2025-07-31 17:04:51,855 middleware 12416 20516 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:04:51,856 middleware 12416 20516 Path: /
+INFO 2025-07-31 17:04:51,856 middleware 12416 20516 URL Name: loguin_index
+INFO 2025-07-31 17:04:51,857 middleware 12416 20516 Method: GET
+INFO 2025-07-31 17:04:51,866 middleware 12416 20516 User: AnonymousUser
+INFO 2025-07-31 17:04:51,866 middleware 12416 20516 Is authenticated: False
+INFO 2025-07-31 17:04:51,868 middleware 12416 20516 Is AJAX: False
+INFO 2025-07-31 17:04:55,693 middleware 12416 20516 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:04:55,696 middleware 12416 20516 Path: /sw.js
+INFO 2025-07-31 17:04:55,716 middleware 12416 20516 URL Name: service_worker
+INFO 2025-07-31 17:04:55,728 middleware 12416 20516 Method: GET
+INFO 2025-07-31 17:04:55,945 middleware 12416 20516 User: AnonymousUser
+INFO 2025-07-31 17:04:55,956 middleware 12416 20516 Is authenticated: False
+INFO 2025-07-31 17:04:55,958 middleware 12416 20516 Is AJAX: False
+INFO 2025-07-31 17:05:00,437 middleware 12416 20516 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:05:00,437 middleware 12416 20516 Path: /
+INFO 2025-07-31 17:05:00,438 middleware 12416 20516 URL Name: loguin_index
+INFO 2025-07-31 17:05:00,439 middleware 12416 20516 Method: GET
+INFO 2025-07-31 17:05:00,451 middleware 12416 20516 User: AnonymousUser
+INFO 2025-07-31 17:05:00,452 middleware 12416 20516 Is authenticated: False
+INFO 2025-07-31 17:05:00,452 middleware 12416 20516 Is AJAX: False
+WARNING 2025-07-31 17:05:00,714 middleware 12416 20516 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+INFO 2025-07-31 17:05:18,028 middleware 12416 22256 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:05:18,029 middleware 12416 22256 Path: /enviar_codigo/
+INFO 2025-07-31 17:05:18,029 middleware 12416 22256 URL Name: enviar_codigo
+INFO 2025-07-31 17:05:18,030 middleware 12416 22256 Method: POST
+INFO 2025-07-31 17:05:18,040 middleware 12416 22256 User: AnonymousUser
+INFO 2025-07-31 17:05:18,041 middleware 12416 22256 Is authenticated: False
+INFO 2025-07-31 17:05:18,042 middleware 12416 22256 Is AJAX: True
+INFO 2025-07-31 17:05:18,080 loguin_views 12416 22256 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 17:05:18,085 loguin_views 12416 22256 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 17:05:18,104 loguin_views 12416 22256 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 17:05:18,106 loguin_views 12416 22256 Código generado: 419527
+INFO 2025-07-31 17:05:18,203 loguin_views 12416 22256 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 17:05:18,206 loguin_views 12416 22256 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '419527', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T22:05:18.129220+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 17:05:21,993 loguin_views 12416 22256 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+INFO 2025-07-31 17:05:35,145 middleware 12416 22256 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:05:35,146 middleware 12416 22256 Path: /verificar_codigo/
+INFO 2025-07-31 17:05:35,147 middleware 12416 22256 URL Name: verificar_codigo
+INFO 2025-07-31 17:05:35,148 middleware 12416 22256 Method: POST
+INFO 2025-07-31 17:05:35,154 middleware 12416 22256 User: AnonymousUser
+INFO 2025-07-31 17:05:35,155 middleware 12416 22256 Is authenticated: False
+INFO 2025-07-31 17:05:35,156 middleware 12416 22256 Is AJAX: True
+INFO 2025-07-31 17:05:35,177 loguin_views 12416 22256 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 17:05:35,180 loguin_views 12416 22256 Código ingresado: '419527'
+INFO 2025-07-31 17:05:35,182 loguin_views 12416 22256 Código guardado en sesión: '419527'
+INFO 2025-07-31 17:05:35,188 loguin_views 12416 22256 Usuario ID en sesión: 19
+INFO 2025-07-31 17:05:35,191 loguin_views 12416 22256 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '419527', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T22:05:18.129220+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 17:05:35,192 loguin_views 12416 22256 Intentos actuales: 0
+INFO 2025-07-31 17:05:35,285 loguin_views 12416 22256 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 17:05:35,286 loguin_views 12416 22256 Estado de verificación guardado: True
+INFO 2025-07-31 17:05:47,646 middleware 12416 22256 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:05:47,646 middleware 12416 22256 Path: /cambiar_contrasena/
+INFO 2025-07-31 17:05:47,647 middleware 12416 22256 URL Name: cambiar_contrasena
+INFO 2025-07-31 17:05:47,647 middleware 12416 22256 Method: POST
+INFO 2025-07-31 17:05:47,654 middleware 12416 22256 User: AnonymousUser
+INFO 2025-07-31 17:05:47,655 middleware 12416 22256 Is authenticated: False
+INFO 2025-07-31 17:05:47,655 middleware 12416 22256 Is AJAX: True
+INFO 2025-07-31 17:05:47,746 middleware 12416 22256 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:05:47,747 middleware 12416 22256 Path: /loguin/
+INFO 2025-07-31 17:05:47,748 middleware 12416 22256 URL Name: loguin_index_alt
+INFO 2025-07-31 17:05:47,749 middleware 12416 22256 Method: GET
+INFO 2025-07-31 17:05:47,760 middleware 12416 22256 User: AnonymousUser
+INFO 2025-07-31 17:05:47,787 middleware 12416 22256 Is authenticated: False
+INFO 2025-07-31 17:05:47,790 middleware 12416 22256 Is AJAX: True
+INFO 2025-07-31 17:05:49,967 middleware 12416 22256 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:05:49,969 middleware 12416 22256 Path: /loguin/
+INFO 2025-07-31 17:05:49,970 middleware 12416 22256 URL Name: loguin_index_alt
+INFO 2025-07-31 17:05:49,971 middleware 12416 22256 Method: GET
+INFO 2025-07-31 17:05:49,986 middleware 12416 22256 User: AnonymousUser
+INFO 2025-07-31 17:05:49,987 middleware 12416 22256 Is authenticated: False
+INFO 2025-07-31 17:05:49,992 middleware 12416 22256 Is AJAX: False
+WARNING 2025-07-31 17:05:50,259 middleware 12416 22256 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+INFO 2025-07-31 17:05:56,738 middleware 12416 21064 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:05:56,739 middleware 12416 21064 Path: /sw.js
+INFO 2025-07-31 17:05:56,740 middleware 12416 21064 URL Name: service_worker
+INFO 2025-07-31 17:05:56,741 middleware 12416 21064 Method: GET
+INFO 2025-07-31 17:05:56,749 middleware 12416 21064 User: AnonymousUser
+INFO 2025-07-31 17:05:56,753 middleware 12416 21064 Is authenticated: False
+INFO 2025-07-31 17:05:56,754 middleware 12416 21064 Is AJAX: False
+INFO 2025-07-31 17:06:17,871 middleware 12416 21064 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:06:17,872 middleware 12416 21064 Path: /enviar_codigo/
+INFO 2025-07-31 17:06:17,873 middleware 12416 21064 URL Name: enviar_codigo
+INFO 2025-07-31 17:06:17,873 middleware 12416 21064 Method: POST
+INFO 2025-07-31 17:06:17,881 middleware 12416 21064 User: AnonymousUser
+INFO 2025-07-31 17:06:17,885 middleware 12416 21064 Is authenticated: False
+INFO 2025-07-31 17:06:17,886 middleware 12416 21064 Is AJAX: True
+INFO 2025-07-31 17:06:18,029 loguin_views 12416 21064 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 17:06:18,038 loguin_views 12416 21064 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 17:06:18,052 loguin_views 12416 21064 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 17:06:18,085 loguin_views 12416 21064 Código generado: 601488
+INFO 2025-07-31 17:06:18,311 loguin_views 12416 21064 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 17:06:18,312 loguin_views 12416 21064 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '601488', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T22:06:18.255089+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 17:06:22,159 loguin_views 12416 21064 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+INFO 2025-07-31 17:06:35,713 middleware 12416 21064 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:06:35,714 middleware 12416 21064 Path: /verificar_codigo/
+INFO 2025-07-31 17:06:35,714 middleware 12416 21064 URL Name: verificar_codigo
+INFO 2025-07-31 17:06:35,715 middleware 12416 21064 Method: POST
+INFO 2025-07-31 17:06:35,724 middleware 12416 21064 User: AnonymousUser
+INFO 2025-07-31 17:06:35,726 middleware 12416 21064 Is authenticated: False
+INFO 2025-07-31 17:06:35,729 middleware 12416 21064 Is AJAX: True
+INFO 2025-07-31 17:06:35,772 loguin_views 12416 21064 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 17:06:35,774 loguin_views 12416 21064 Código ingresado: '601488'
+INFO 2025-07-31 17:06:35,777 loguin_views 12416 21064 Código guardado en sesión: '601488'
+INFO 2025-07-31 17:06:35,782 loguin_views 12416 21064 Usuario ID en sesión: 19
+INFO 2025-07-31 17:06:35,784 loguin_views 12416 21064 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '601488', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T22:06:18.255089+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 17:06:35,786 loguin_views 12416 21064 Intentos actuales: 0
+INFO 2025-07-31 17:06:35,865 loguin_views 12416 21064 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 17:06:35,866 loguin_views 12416 21064 Estado de verificación guardado: True
+INFO 2025-07-31 17:06:44,695 middleware 12416 21064 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:06:44,696 middleware 12416 21064 Path: /cambiar_contrasena/
+INFO 2025-07-31 17:06:44,697 middleware 12416 21064 URL Name: cambiar_contrasena
+INFO 2025-07-31 17:06:44,697 middleware 12416 21064 Method: POST
+INFO 2025-07-31 17:06:44,706 middleware 12416 21064 User: AnonymousUser
+INFO 2025-07-31 17:06:44,707 middleware 12416 21064 Is authenticated: False
+INFO 2025-07-31 17:06:44,708 middleware 12416 21064 Is AJAX: True
+INFO 2025-07-31 17:06:44,919 middleware 12416 21064 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:06:44,922 middleware 12416 21064 Path: /loguin/
+INFO 2025-07-31 17:06:44,923 middleware 12416 21064 URL Name: loguin_index_alt
+INFO 2025-07-31 17:06:44,924 middleware 12416 21064 Method: GET
+INFO 2025-07-31 17:06:44,945 middleware 12416 21064 User: AnonymousUser
+INFO 2025-07-31 17:06:44,946 middleware 12416 21064 Is authenticated: False
+INFO 2025-07-31 17:06:44,949 middleware 12416 21064 Is AJAX: True
+INFO 2025-07-31 17:06:47,180 middleware 12416 21064 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:06:47,181 middleware 12416 21064 Path: /loguin/
+INFO 2025-07-31 17:06:47,183 middleware 12416 21064 URL Name: loguin_index_alt
+INFO 2025-07-31 17:06:47,184 middleware 12416 21064 Method: GET
+INFO 2025-07-31 17:06:47,196 middleware 12416 21064 User: AnonymousUser
+INFO 2025-07-31 17:06:47,198 middleware 12416 21064 Is authenticated: False
+INFO 2025-07-31 17:06:47,200 middleware 12416 21064 Is AJAX: False
+WARNING 2025-07-31 17:06:47,486 middleware 12416 21064 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+INFO 2025-07-31 17:06:53,558 middleware 12416 19244 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:06:53,560 middleware 12416 19244 Path: /sw.js
+INFO 2025-07-31 17:06:53,561 middleware 12416 19244 URL Name: service_worker
+INFO 2025-07-31 17:06:53,563 middleware 12416 19244 Method: GET
+INFO 2025-07-31 17:06:53,585 middleware 12416 19244 User: AnonymousUser
+INFO 2025-07-31 17:06:53,588 middleware 12416 19244 Is authenticated: False
+INFO 2025-07-31 17:06:53,589 middleware 12416 19244 Is AJAX: False
+INFO 2025-07-31 17:07:26,829 middleware 12416 19244 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:07:26,832 middleware 12416 19244 Path: /enviar_codigo/
+INFO 2025-07-31 17:07:26,833 middleware 12416 19244 URL Name: enviar_codigo
+INFO 2025-07-31 17:07:26,834 middleware 12416 19244 Method: POST
+INFO 2025-07-31 17:07:26,845 middleware 12416 19244 User: AnonymousUser
+INFO 2025-07-31 17:07:26,848 middleware 12416 19244 Is authenticated: False
+INFO 2025-07-31 17:07:26,850 middleware 12416 19244 Is AJAX: True
+INFO 2025-07-31 17:07:26,912 loguin_views 12416 19244 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 17:07:26,916 loguin_views 12416 19244 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 17:07:26,926 loguin_views 12416 19244 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 17:07:26,928 loguin_views 12416 19244 Código generado: 480860
+INFO 2025-07-31 17:07:26,984 loguin_views 12416 19244 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 17:07:26,986 loguin_views 12416 19244 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '480860', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T22:07:26.934060+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 17:07:29,918 loguin_views 12416 19244 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+INFO 2025-07-31 17:07:42,711 middleware 12416 19244 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:07:42,712 middleware 12416 19244 Path: /verificar_codigo/
+INFO 2025-07-31 17:07:42,712 middleware 12416 19244 URL Name: verificar_codigo
+INFO 2025-07-31 17:07:42,713 middleware 12416 19244 Method: POST
+INFO 2025-07-31 17:07:42,721 middleware 12416 19244 User: AnonymousUser
+INFO 2025-07-31 17:07:42,722 middleware 12416 19244 Is authenticated: False
+INFO 2025-07-31 17:07:42,723 middleware 12416 19244 Is AJAX: True
+INFO 2025-07-31 17:07:42,754 loguin_views 12416 19244 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 17:07:42,755 loguin_views 12416 19244 Código ingresado: '480860'
+INFO 2025-07-31 17:07:42,757 loguin_views 12416 19244 Código guardado en sesión: '480860'
+INFO 2025-07-31 17:07:42,762 loguin_views 12416 19244 Usuario ID en sesión: 19
+INFO 2025-07-31 17:07:42,764 loguin_views 12416 19244 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '480860', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T22:07:26.934060+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 17:07:42,765 loguin_views 12416 19244 Intentos actuales: 0
+INFO 2025-07-31 17:07:42,843 loguin_views 12416 19244 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 17:07:42,846 loguin_views 12416 19244 Estado de verificación guardado: True
+INFO 2025-07-31 17:07:53,153 middleware 12416 19244 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:07:53,154 middleware 12416 19244 Path: /cambiar_contrasena/
+INFO 2025-07-31 17:07:53,155 middleware 12416 19244 URL Name: cambiar_contrasena
+INFO 2025-07-31 17:07:53,155 middleware 12416 19244 Method: POST
+INFO 2025-07-31 17:07:53,162 middleware 12416 19244 User: AnonymousUser
+INFO 2025-07-31 17:07:53,163 middleware 12416 19244 Is authenticated: False
+INFO 2025-07-31 17:07:53,163 middleware 12416 19244 Is AJAX: True
+INFO 2025-07-31 17:07:53,235 middleware 12416 19244 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:07:53,236 middleware 12416 19244 Path: /loguin/
+INFO 2025-07-31 17:07:53,236 middleware 12416 19244 URL Name: loguin_index_alt
+INFO 2025-07-31 17:07:53,238 middleware 12416 19244 Method: GET
+INFO 2025-07-31 17:07:53,247 middleware 12416 19244 User: AnonymousUser
+INFO 2025-07-31 17:07:53,248 middleware 12416 19244 Is authenticated: False
+INFO 2025-07-31 17:07:53,249 middleware 12416 19244 Is AJAX: True
+INFO 2025-07-31 17:07:55,383 middleware 12416 19244 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:07:55,384 middleware 12416 19244 Path: /loguin/
+INFO 2025-07-31 17:07:55,384 middleware 12416 19244 URL Name: loguin_index_alt
+INFO 2025-07-31 17:07:55,385 middleware 12416 19244 Method: GET
+INFO 2025-07-31 17:07:55,393 middleware 12416 19244 User: AnonymousUser
+INFO 2025-07-31 17:07:55,394 middleware 12416 19244 Is authenticated: False
+INFO 2025-07-31 17:07:55,395 middleware 12416 19244 Is AJAX: False
+WARNING 2025-07-31 17:07:55,567 middleware 12416 19244 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+INFO 2025-07-31 17:08:01,742 middleware 12416 13232 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:08:01,742 middleware 12416 13232 Path: /sw.js
+INFO 2025-07-31 17:08:01,743 middleware 12416 13232 URL Name: service_worker
+INFO 2025-07-31 17:08:01,744 middleware 12416 13232 Method: GET
+INFO 2025-07-31 17:08:01,751 middleware 12416 13232 User: AnonymousUser
+INFO 2025-07-31 17:08:01,752 middleware 12416 13232 Is authenticated: False
+INFO 2025-07-31 17:08:01,753 middleware 12416 13232 Is AJAX: False
+INFO 2025-07-31 17:13:29,443 middleware 25096 19752 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:13:29,443 middleware 25096 19752 Path: /loguin/
+INFO 2025-07-31 17:13:29,444 middleware 25096 19752 URL Name: loguin_index_alt
+INFO 2025-07-31 17:13:29,445 middleware 25096 19752 Method: GET
+INFO 2025-07-31 17:13:29,456 middleware 25096 19752 User: AnonymousUser
+INFO 2025-07-31 17:13:29,458 middleware 25096 19752 Is authenticated: False
+INFO 2025-07-31 17:13:29,460 middleware 25096 19752 Is AJAX: False
+INFO 2025-07-31 17:13:29,661 middleware 25096 23936 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:13:29,720 middleware 25096 23936 Path: /loguin/
+INFO 2025-07-31 17:13:29,755 middleware 25096 23936 URL Name: loguin_index_alt
+INFO 2025-07-31 17:13:29,775 middleware 25096 23936 Method: GET
+INFO 2025-07-31 17:13:29,783 middleware 25096 24768 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:13:29,786 middleware 25096 24768 Path: /loguin/
+INFO 2025-07-31 17:13:29,788 middleware 25096 24768 URL Name: loguin_index_alt
+INFO 2025-07-31 17:13:29,790 middleware 25096 24768 Method: GET
+INFO 2025-07-31 17:13:29,829 middleware 25096 23936 User: AnonymousUser
+INFO 2025-07-31 17:13:29,833 middleware 25096 23936 Is authenticated: False
+INFO 2025-07-31 17:13:29,834 middleware 25096 24768 User: AnonymousUser
+INFO 2025-07-31 17:13:29,837 middleware 25096 23936 Is AJAX: False
+INFO 2025-07-31 17:13:29,842 middleware 25096 24768 Is authenticated: False
+INFO 2025-07-31 17:13:29,844 middleware 25096 24768 Is AJAX: False
+WARNING 2025-07-31 17:13:30,116 middleware 25096 24768 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-31 17:13:31,348 middleware 25096 13604 URL no encontrada: /favicon.ico
+INFO 2025-07-31 17:13:46,307 middleware 25096 13604 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:13:46,307 middleware 25096 13604 Path: /enviar_codigo/
+INFO 2025-07-31 17:13:46,308 middleware 25096 13604 URL Name: enviar_codigo
+INFO 2025-07-31 17:13:46,309 middleware 25096 13604 Method: POST
+INFO 2025-07-31 17:13:46,316 middleware 25096 13604 User: AnonymousUser
+INFO 2025-07-31 17:13:46,319 middleware 25096 13604 Is authenticated: False
+INFO 2025-07-31 17:13:46,321 middleware 25096 13604 Is AJAX: True
+INFO 2025-07-31 17:13:46,404 loguin_views 25096 13604 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 17:13:46,424 loguin_views 25096 13604 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 17:13:46,438 loguin_views 25096 13604 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 17:13:46,439 loguin_views 25096 13604 Código generado: 908096
+INFO 2025-07-31 17:13:46,546 loguin_views 25096 13604 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 17:13:46,548 loguin_views 25096 13604 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '908096', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T22:13:46.443204+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 17:13:49,931 loguin_views 25096 13604 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+INFO 2025-07-31 17:13:59,422 middleware 25096 13604 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:13:59,423 middleware 25096 13604 Path: /verificar_codigo/
+INFO 2025-07-31 17:13:59,423 middleware 25096 13604 URL Name: verificar_codigo
+INFO 2025-07-31 17:13:59,424 middleware 25096 13604 Method: POST
+INFO 2025-07-31 17:13:59,431 middleware 25096 13604 User: AnonymousUser
+INFO 2025-07-31 17:13:59,431 middleware 25096 13604 Is authenticated: False
+INFO 2025-07-31 17:13:59,432 middleware 25096 13604 Is AJAX: True
+INFO 2025-07-31 17:13:59,449 loguin_views 25096 13604 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 17:13:59,451 loguin_views 25096 13604 Código ingresado: '908096'
+INFO 2025-07-31 17:13:59,451 loguin_views 25096 13604 Código guardado en sesión: '908096'
+INFO 2025-07-31 17:13:59,452 loguin_views 25096 13604 Usuario ID en sesión: 19
+INFO 2025-07-31 17:13:59,453 loguin_views 25096 13604 Sesión completa: {'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '908096', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T22:13:46.443204+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 17:13:59,456 loguin_views 25096 13604 Intentos actuales: 0
+INFO 2025-07-31 17:13:59,603 loguin_views 25096 13604 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 17:13:59,604 loguin_views 25096 13604 Estado de verificación guardado: True
+INFO 2025-07-31 17:14:08,382 middleware 25096 13604 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:14:08,386 middleware 25096 13604 Path: /nueva_contrasena/
+INFO 2025-07-31 17:14:08,389 middleware 25096 13604 URL Name: nueva_contrasena
+INFO 2025-07-31 17:14:08,391 middleware 25096 13604 Method: POST
+INFO 2025-07-31 17:14:08,405 middleware 25096 13604 User: AnonymousUser
+INFO 2025-07-31 17:14:08,413 middleware 25096 13604 Is authenticated: False
+INFO 2025-07-31 17:14:08,436 middleware 25096 13604 Is AJAX: True
+INFO 2025-07-31 17:14:08,791 loguin_views 25096 13604 === INICIANDO CAMBIO DE CONTRASEÑA EN VISTA ===
+INFO 2025-07-31 17:14:08,792 loguin_views 25096 13604 Método: POST
+INFO 2025-07-31 17:14:08,793 loguin_views 25096 13604 Content-Type: multipart/form-data
+INFO 2025-07-31 17:14:08,795 loguin_views 25096 13604 Headers: {'Content-Length': '400', 'Content-Type': 'multipart/form-data; boundary=----WebKitFormBoundaryYoh1PAJr5uXBzXL1', 'Host': '127.0.0.1:8000', 'Connection': 'keep-alive', 'Sec-Ch-Ua-Platform': '"Windows"', 'X-Requested-With': 'XMLHttpRequest', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36', 'Accept': 'application/json, text/html, */*', 'Sec-Ch-Ua': '"Not)A;Brand";v="8", "Chromium";v="138", "Google Chrome";v="138"', 'Sec-Ch-Ua-Mobile': '?0', 'Origin': 'http://127.0.0.1:8000', 'Sec-Fetch-Site': 'same-origin', 'Sec-Fetch-Mode': 'cors', 'Sec-Fetch-Dest': 'empty', 'Referer': 'http://127.0.0.1:8000/loguin/', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept-Language': 'es-ES,es;q=0.9,es-419;q=0.8', 'Cookie': 'csrftoken=8TJQCAeXhsTd25RHZk1yhda8iUXzjKpw; sessionid=vvnooz0taoeve92z6dfpeq90vhsw8vxt'}
+INFO 2025-07-31 17:14:08,801 loguin_views 25096 13604 Password1 length: 9
+INFO 2025-07-31 17:14:08,805 loguin_views 25096 13604 Password2 length: 9
+INFO 2025-07-31 17:14:08,806 loguin_views 25096 13604 === VERIFICANDO SESIÓN ===
+INFO 2025-07-31 17:14:08,807 loguin_views 25096 13604 Sesión completa: {'codigo_verificado': True, 'email_verificado': 'mathekidsrecuoecaion@gmail.com', 'codigo_verificacion': '908096', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T22:13:46.443204+00:00', 'codigo_intentos': 0}
+INFO 2025-07-31 17:14:08,809 loguin_views 25096 13604 Código verificado: True
+INFO 2025-07-31 17:14:08,848 loguin_views 25096 13604 Usuario ID: 19
+INFO 2025-07-31 17:14:08,855 loguin_views 25096 13604 Email verificado: mathekidsrecuoecaion@gmail.com
+INFO 2025-07-31 17:14:08,864 loguin_views 25096 13604 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 17:14:23,722 middleware 25096 13604 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:14:23,723 middleware 25096 13604 Path: /iniciar_sesion/
+INFO 2025-07-31 17:14:23,724 middleware 25096 13604 URL Name: iniciar_sesion
+INFO 2025-07-31 17:14:23,724 middleware 25096 13604 Method: POST
+INFO 2025-07-31 17:14:23,735 middleware 25096 13604 User: AnonymousUser
+INFO 2025-07-31 17:14:23,736 middleware 25096 13604 Is authenticated: False
+INFO 2025-07-31 17:14:23,736 middleware 25096 13604 Is AJAX: False
+INFO 2025-07-31 17:14:25,559 loguin_views 25096 13604 Login exitoso para usuario: Narcisa
+INFO 2025-07-31 17:14:25,603 middleware 25096 13604 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:14:25,603 middleware 25096 13604 Path: /core/docente/
+INFO 2025-07-31 17:14:25,604 middleware 25096 13604 URL Name: core_docente
+INFO 2025-07-31 17:14:25,605 middleware 25096 13604 Method: GET
+INFO 2025-07-31 17:14:25,616 middleware 25096 13604 User: Narcisa
+INFO 2025-07-31 17:14:25,618 middleware 25096 13604 Is authenticated: True
+INFO 2025-07-31 17:14:25,619 middleware 25096 13604 Is AJAX: False
+DEBUG 2025-07-31 17:14:25,623 middleware 25096 13604 Usuario Narcisa con roles ['Docentes'] accede a core_docente
+DEBUG 2025-07-31 17:14:25,649 decorators 25096 13604 Docente acceso: Narcisa a dashboard_docente
+INFO 2025-07-31 17:14:25,651 core_docente_views 25096 13604 Usuario Narcisa accedió al dashboard docente
+WARNING 2025-07-31 17:14:25,893 middleware 25096 13604 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-07-31 17:14:25,896 middleware 25096 21120 URL no encontrada: /core/docente/None
+INFO 2025-07-31 17:14:27,288 middleware 25096 24768 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:14:27,290 middleware 25096 24768 Path: /dashboard/obtener_datos/
+INFO 2025-07-31 17:14:27,291 middleware 25096 24768 URL Name: obtener_datos_dashboard
+INFO 2025-07-31 17:14:27,292 middleware 25096 24768 Method: GET
+INFO 2025-07-31 17:14:27,305 middleware 25096 24768 User: Narcisa
+INFO 2025-07-31 17:14:27,307 middleware 25096 24768 Is authenticated: True
+INFO 2025-07-31 17:14:27,308 middleware 25096 24768 Is AJAX: True
+DEBUG 2025-07-31 17:14:27,310 middleware 25096 24768 URL obtener_datos_dashboard no requiere protección específica
+DEBUG 2025-07-31 17:14:27,342 decorators 25096 24768 Docente acceso: Narcisa a obtener_datos_dashboard
+INFO 2025-07-31 17:14:31,449 middleware 25096 24768 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:14:31,451 middleware 25096 24768 Path: /sw.js
+INFO 2025-07-31 17:14:31,451 middleware 25096 24768 URL Name: service_worker
+INFO 2025-07-31 17:14:31,451 middleware 25096 24768 Method: GET
+INFO 2025-07-31 17:14:31,458 middleware 25096 24768 User: Narcisa
+INFO 2025-07-31 17:14:31,458 middleware 25096 24768 Is authenticated: True
+INFO 2025-07-31 17:14:31,459 middleware 25096 24768 Is AJAX: False
+INFO 2025-07-31 17:14:44,966 middleware 25096 24768 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:14:44,968 middleware 25096 24768 Path: /cerrar_sesion/
+INFO 2025-07-31 17:14:44,968 middleware 25096 24768 URL Name: cerrar_sesion
+INFO 2025-07-31 17:14:44,969 middleware 25096 24768 Method: GET
+INFO 2025-07-31 17:14:44,976 middleware 25096 24768 User: Narcisa
+INFO 2025-07-31 17:14:44,976 middleware 25096 24768 Is authenticated: True
+INFO 2025-07-31 17:14:44,976 middleware 25096 24768 Is AJAX: False
+INFO 2025-07-31 17:14:44,999 loguin_views 25096 24768 Logout exitoso para usuario: Narcisa
+INFO 2025-07-31 17:14:45,007 middleware 25096 24768 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:14:45,007 middleware 25096 24768 Path: /
+INFO 2025-07-31 17:14:45,007 middleware 25096 24768 URL Name: loguin_index
+INFO 2025-07-31 17:14:45,009 middleware 25096 24768 Method: GET
+INFO 2025-07-31 17:14:45,009 middleware 25096 24768 User: AnonymousUser
+INFO 2025-07-31 17:14:45,010 middleware 25096 24768 Is authenticated: False
+INFO 2025-07-31 17:14:45,011 middleware 25096 24768 Is AJAX: False
+INFO 2025-07-31 17:14:47,225 middleware 25096 24768 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:14:47,226 middleware 25096 24768 Path: /sw.js
+INFO 2025-07-31 17:14:47,228 middleware 25096 24768 URL Name: service_worker
+INFO 2025-07-31 17:14:47,229 middleware 25096 24768 Method: GET
+INFO 2025-07-31 17:14:47,233 middleware 25096 24768 User: AnonymousUser
+INFO 2025-07-31 17:14:47,235 middleware 25096 24768 Is authenticated: False
+INFO 2025-07-31 17:14:47,236 middleware 25096 24768 Is AJAX: False
+INFO 2025-07-31 17:15:37,055 middleware 25096 24768 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:15:37,056 middleware 25096 24768 Path: /
+INFO 2025-07-31 17:15:37,058 middleware 25096 24768 URL Name: loguin_index
+INFO 2025-07-31 17:15:37,058 middleware 25096 24768 Method: GET
+INFO 2025-07-31 17:15:37,059 middleware 25096 24768 User: AnonymousUser
+INFO 2025-07-31 17:15:37,061 middleware 25096 24768 Is authenticated: False
+INFO 2025-07-31 17:15:37,062 middleware 25096 24768 Is AJAX: False
+INFO 2025-07-31 17:15:39,691 middleware 25096 24768 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:15:39,693 middleware 25096 24768 Path: /sw.js
+INFO 2025-07-31 17:15:39,694 middleware 25096 24768 URL Name: service_worker
+INFO 2025-07-31 17:15:39,695 middleware 25096 24768 Method: GET
+INFO 2025-07-31 17:15:39,695 middleware 25096 24768 User: AnonymousUser
+INFO 2025-07-31 17:15:39,697 middleware 25096 24768 Is authenticated: False
+INFO 2025-07-31 17:15:39,698 middleware 25096 24768 Is AJAX: False
+INFO 2025-07-31 17:19:13,570 middleware 25096 24768 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:19:13,572 middleware 25096 24768 Path: /
+INFO 2025-07-31 17:19:13,573 middleware 25096 24768 URL Name: loguin_index
+INFO 2025-07-31 17:19:13,574 middleware 25096 24768 Method: GET
+INFO 2025-07-31 17:19:13,574 middleware 25096 24768 User: AnonymousUser
+INFO 2025-07-31 17:19:13,575 middleware 25096 24768 Is authenticated: False
+INFO 2025-07-31 17:19:13,576 middleware 25096 24768 Is AJAX: False
+INFO 2025-07-31 17:19:16,126 middleware 25096 24768 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:19:16,127 middleware 25096 24768 Path: /sw.js
+INFO 2025-07-31 17:19:16,127 middleware 25096 24768 URL Name: service_worker
+INFO 2025-07-31 17:19:16,128 middleware 25096 24768 Method: GET
+INFO 2025-07-31 17:19:16,128 middleware 25096 24768 User: AnonymousUser
+INFO 2025-07-31 17:19:16,129 middleware 25096 24768 Is authenticated: False
+INFO 2025-07-31 17:19:16,130 middleware 25096 24768 Is AJAX: False
+INFO 2025-07-31 17:20:49,615 middleware 25096 24768 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:20:49,617 middleware 25096 24768 Path: /
+INFO 2025-07-31 17:20:49,617 middleware 25096 24768 URL Name: loguin_index
+INFO 2025-07-31 17:20:49,618 middleware 25096 24768 Method: GET
+INFO 2025-07-31 17:20:49,619 middleware 25096 24768 User: AnonymousUser
+INFO 2025-07-31 17:20:49,619 middleware 25096 24768 Is authenticated: False
+INFO 2025-07-31 17:20:49,621 middleware 25096 24768 Is AJAX: False
+INFO 2025-07-31 17:20:52,268 middleware 25096 24768 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:20:52,270 middleware 25096 24768 Path: /sw.js
+INFO 2025-07-31 17:20:52,271 middleware 25096 24768 URL Name: service_worker
+INFO 2025-07-31 17:20:52,271 middleware 25096 24768 Method: GET
+INFO 2025-07-31 17:20:52,273 middleware 25096 24768 User: AnonymousUser
+INFO 2025-07-31 17:20:52,274 middleware 25096 24768 Is authenticated: False
+INFO 2025-07-31 17:20:52,275 middleware 25096 24768 Is AJAX: False
+INFO 2025-07-31 17:21:27,009 middleware 25096 24768 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:21:27,011 middleware 25096 24768 Path: /
+INFO 2025-07-31 17:21:27,012 middleware 25096 24768 URL Name: loguin_index
+INFO 2025-07-31 17:21:27,012 middleware 25096 24768 Method: GET
+INFO 2025-07-31 17:21:27,013 middleware 25096 24768 User: AnonymousUser
+INFO 2025-07-31 17:21:27,013 middleware 25096 24768 Is authenticated: False
+INFO 2025-07-31 17:21:27,015 middleware 25096 24768 Is AJAX: False
+WARNING 2025-07-31 17:21:27,518 middleware 25096 25308 URL no encontrada: /favicon.ico
+INFO 2025-07-31 17:21:47,376 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:21:47,376 middleware 25096 25308 Path: /
+INFO 2025-07-31 17:21:47,378 middleware 25096 25308 URL Name: loguin_index
+INFO 2025-07-31 17:21:47,379 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:21:47,380 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:21:47,381 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:21:47,382 middleware 25096 25308 Is AJAX: False
+INFO 2025-07-31 17:21:49,765 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:21:49,765 middleware 25096 25308 Path: /sw.js
+INFO 2025-07-31 17:21:49,766 middleware 25096 25308 URL Name: service_worker
+INFO 2025-07-31 17:21:49,768 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:21:49,769 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:21:49,770 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:21:49,771 middleware 25096 25308 Is AJAX: False
+INFO 2025-07-31 17:22:39,909 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:22:39,912 middleware 25096 25308 Path: /
+INFO 2025-07-31 17:22:39,913 middleware 25096 25308 URL Name: loguin_index
+INFO 2025-07-31 17:22:39,914 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:22:39,915 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:22:39,916 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:22:39,917 middleware 25096 25308 Is AJAX: False
+INFO 2025-07-31 17:22:42,812 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:22:42,813 middleware 25096 25308 Path: /sw.js
+INFO 2025-07-31 17:22:42,813 middleware 25096 25308 URL Name: service_worker
+INFO 2025-07-31 17:22:42,815 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:22:42,815 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:22:42,815 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:22:42,816 middleware 25096 25308 Is AJAX: False
+INFO 2025-07-31 17:22:57,129 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:22:57,130 middleware 25096 25308 Path: /
+INFO 2025-07-31 17:22:57,131 middleware 25096 25308 URL Name: loguin_index
+INFO 2025-07-31 17:22:57,132 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:22:57,132 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:22:57,133 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:22:57,134 middleware 25096 25308 Is AJAX: False
+INFO 2025-07-31 17:22:59,554 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:22:59,556 middleware 25096 25308 Path: /sw.js
+INFO 2025-07-31 17:22:59,557 middleware 25096 25308 URL Name: service_worker
+INFO 2025-07-31 17:22:59,557 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:22:59,558 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:22:59,559 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:22:59,562 middleware 25096 25308 Is AJAX: False
+INFO 2025-07-31 17:24:56,399 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:24:56,400 middleware 25096 25308 Path: /
+INFO 2025-07-31 17:24:56,400 middleware 25096 25308 URL Name: loguin_index
+INFO 2025-07-31 17:24:56,401 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:24:56,402 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:24:56,402 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:24:56,404 middleware 25096 25308 Is AJAX: False
+INFO 2025-07-31 17:24:59,027 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:24:59,029 middleware 25096 25308 Path: /sw.js
+INFO 2025-07-31 17:24:59,030 middleware 25096 25308 URL Name: service_worker
+INFO 2025-07-31 17:24:59,030 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:24:59,031 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:24:59,032 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:24:59,032 middleware 25096 25308 Is AJAX: False
+INFO 2025-07-31 17:25:31,177 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:25:31,178 middleware 25096 25308 Path: /
+INFO 2025-07-31 17:25:31,179 middleware 25096 25308 URL Name: loguin_index
+INFO 2025-07-31 17:25:31,180 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:25:31,181 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:25:31,182 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:25:31,183 middleware 25096 25308 Is AJAX: False
+INFO 2025-07-31 17:25:33,574 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:25:33,575 middleware 25096 25308 Path: /sw.js
+INFO 2025-07-31 17:25:33,576 middleware 25096 25308 URL Name: service_worker
+INFO 2025-07-31 17:25:33,578 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:25:33,579 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:25:33,580 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:25:33,581 middleware 25096 25308 Is AJAX: False
+INFO 2025-07-31 17:27:47,000 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:27:47,001 middleware 25096 25308 Path: /
+INFO 2025-07-31 17:27:47,001 middleware 25096 25308 URL Name: loguin_index
+INFO 2025-07-31 17:27:47,002 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:27:47,003 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:27:47,004 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:27:47,005 middleware 25096 25308 Is AJAX: False
+INFO 2025-07-31 17:27:49,711 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:27:49,711 middleware 25096 25308 Path: /sw.js
+INFO 2025-07-31 17:27:49,714 middleware 25096 25308 URL Name: service_worker
+INFO 2025-07-31 17:27:49,714 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:27:49,715 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:27:49,715 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:27:49,716 middleware 25096 25308 Is AJAX: False
+INFO 2025-07-31 17:27:49,813 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:27:49,815 middleware 25096 25308 Path: /
+INFO 2025-07-31 17:27:49,816 middleware 25096 25308 URL Name: loguin_index
+INFO 2025-07-31 17:27:49,816 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:27:49,816 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:27:49,817 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:27:49,817 middleware 25096 25308 Is AJAX: False
+INFO 2025-07-31 17:27:50,371 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:27:50,371 middleware 25096 25308 Path: /
+INFO 2025-07-31 17:27:50,374 middleware 25096 25308 URL Name: loguin_index
+INFO 2025-07-31 17:27:50,375 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:27:50,377 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:27:50,379 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:27:50,380 middleware 25096 25308 Is AJAX: False
+INFO 2025-07-31 17:27:51,077 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:27:51,078 middleware 25096 25308 Path: /
+INFO 2025-07-31 17:27:51,078 middleware 25096 25308 URL Name: loguin_index
+INFO 2025-07-31 17:27:51,079 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:27:51,080 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:27:51,081 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:27:51,083 middleware 25096 25308 Is AJAX: False
+INFO 2025-07-31 17:27:53,441 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:27:53,441 middleware 25096 25308 Path: /sw.js
+INFO 2025-07-31 17:27:53,443 middleware 25096 25308 URL Name: service_worker
+INFO 2025-07-31 17:27:53,443 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:27:53,444 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:27:53,444 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:27:53,445 middleware 25096 25308 Is AJAX: False
+INFO 2025-07-31 17:28:14,794 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:28:14,796 middleware 25096 25308 Path: /enviar_codigo/
+INFO 2025-07-31 17:28:14,796 middleware 25096 25308 URL Name: enviar_codigo
+INFO 2025-07-31 17:28:14,797 middleware 25096 25308 Method: POST
+INFO 2025-07-31 17:28:14,798 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:28:14,800 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:28:14,800 middleware 25096 25308 Is AJAX: True
+INFO 2025-07-31 17:28:14,829 loguin_views 25096 25308 === INICIANDO ENVÍO DE CÓDIGO ===
+INFO 2025-07-31 17:28:14,838 loguin_views 25096 25308 Email recibido: 'mathekidsrecuoecaion@gmail.com'
+INFO 2025-07-31 17:28:14,875 loguin_views 25096 25308 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 17:28:14,883 loguin_views 25096 25308 Código generado: 370724
+INFO 2025-07-31 17:28:14,945 loguin_views 25096 25308 Datos guardados en sesión - Usuario ID: 19
+INFO 2025-07-31 17:28:14,946 loguin_views 25096 25308 Sesión completa: {'codigo_verificacion': '370724', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T22:28:14.888701+00:00', 'codigo_intentos': 0, 'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com'}
+INFO 2025-07-31 17:28:17,963 loguin_views 25096 25308 Código de recuperación enviado exitosamente a: mathekidsrecuoecaion@gmail.com
+INFO 2025-07-31 17:28:39,121 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:28:39,122 middleware 25096 25308 Path: /verificar_codigo/
+INFO 2025-07-31 17:28:39,123 middleware 25096 25308 URL Name: verificar_codigo
+INFO 2025-07-31 17:28:39,123 middleware 25096 25308 Method: POST
+INFO 2025-07-31 17:28:39,131 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:28:39,132 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:28:39,134 middleware 25096 25308 Is AJAX: True
+INFO 2025-07-31 17:28:39,155 loguin_views 25096 25308 === INICIANDO VERIFICACIÓN DE CÓDIGO ===
+INFO 2025-07-31 17:28:39,156 loguin_views 25096 25308 Código ingresado: '370724'
+INFO 2025-07-31 17:28:39,157 loguin_views 25096 25308 Código guardado en sesión: '370724'
+INFO 2025-07-31 17:28:39,158 loguin_views 25096 25308 Usuario ID en sesión: 19
+INFO 2025-07-31 17:28:39,160 loguin_views 25096 25308 Sesión completa: {'codigo_verificacion': '370724', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T22:28:14.888701+00:00', 'codigo_intentos': 0, 'codigo_verificado': False, 'email_verificado': 'mathekidsrecuoecaion@gmail.com'}
+INFO 2025-07-31 17:28:39,161 loguin_views 25096 25308 Intentos actuales: 0
+INFO 2025-07-31 17:28:39,214 loguin_views 25096 25308 Código verificado correctamente para usuario ID: 19
+INFO 2025-07-31 17:28:39,215 loguin_views 25096 25308 Estado de verificación guardado: True
+INFO 2025-07-31 17:28:57,992 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:28:57,992 middleware 25096 25308 Path: /nueva_contrasena/
+INFO 2025-07-31 17:28:57,994 middleware 25096 25308 URL Name: nueva_contrasena
+INFO 2025-07-31 17:28:57,994 middleware 25096 25308 Method: POST
+INFO 2025-07-31 17:28:58,005 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:28:58,006 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:28:58,007 middleware 25096 25308 Is AJAX: True
+INFO 2025-07-31 17:28:58,027 loguin_views 25096 25308 === INICIANDO CAMBIO DE CONTRASEÑA EN VISTA ===
+INFO 2025-07-31 17:28:58,029 loguin_views 25096 25308 Método: POST
+INFO 2025-07-31 17:28:58,031 loguin_views 25096 25308 Content-Type: multipart/form-data
+INFO 2025-07-31 17:28:58,034 loguin_views 25096 25308 Headers: {'Content-Length': '394', 'Content-Type': 'multipart/form-data; boundary=----WebKitFormBoundaryNmBW73Th7kX7vBiQ', 'Host': '127.0.0.1:8000', 'Connection': 'keep-alive', 'Sec-Ch-Ua-Platform': '"Windows"', 'X-Requested-With': 'XMLHttpRequest', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36', 'Accept': 'application/json, text/html, */*', 'Sec-Ch-Ua': '"Not)A;Brand";v="8", "Chromium";v="138", "Google Chrome";v="138"', 'Sec-Ch-Ua-Mobile': '?0', 'Origin': 'http://127.0.0.1:8000', 'Sec-Fetch-Site': 'same-origin', 'Sec-Fetch-Mode': 'cors', 'Sec-Fetch-Dest': 'empty', 'Referer': 'http://127.0.0.1:8000/', 'Accept-Encoding': 'gzip, deflate, br, zstd', 'Accept-Language': 'es-ES,es;q=0.9,es-419;q=0.8', 'Cookie': 'csrftoken=8ft2bmIzUCjnyYLwK3VdOIfDUQW2ko2q; sessionid=0sint5a3eb7f5dtf7yv3mmpom2p769eb'}
+INFO 2025-07-31 17:28:58,038 loguin_views 25096 25308 Password1 length: 6
+INFO 2025-07-31 17:28:58,040 loguin_views 25096 25308 Password2 length: 6
+INFO 2025-07-31 17:28:58,044 loguin_views 25096 25308 === VERIFICANDO SESIÓN ===
+INFO 2025-07-31 17:28:58,047 loguin_views 25096 25308 Sesión completa: {'codigo_verificacion': '370724', 'usuario_id_reset': 19, 'codigo_timestamp': '2025-07-31T22:28:14.888701+00:00', 'codigo_intentos': 0, 'codigo_verificado': True, 'email_verificado': 'mathekidsrecuoecaion@gmail.com'}
+INFO 2025-07-31 17:28:58,050 loguin_views 25096 25308 Código verificado: True
+INFO 2025-07-31 17:28:58,053 loguin_views 25096 25308 Usuario ID: 19
+INFO 2025-07-31 17:28:58,055 loguin_views 25096 25308 Email verificado: mathekidsrecuoecaion@gmail.com
+INFO 2025-07-31 17:28:58,063 loguin_views 25096 25308 Usuario encontrado: Narcisa (ID: 19)
+INFO 2025-07-31 17:29:08,279 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:29:08,280 middleware 25096 25308 Path: /iniciar_sesion/
+INFO 2025-07-31 17:29:08,280 middleware 25096 25308 URL Name: iniciar_sesion
+INFO 2025-07-31 17:29:08,281 middleware 25096 25308 Method: POST
+INFO 2025-07-31 17:29:08,287 middleware 25096 25308 User: AnonymousUser
+INFO 2025-07-31 17:29:08,287 middleware 25096 25308 Is authenticated: False
+INFO 2025-07-31 17:29:08,288 middleware 25096 25308 Is AJAX: False
+INFO 2025-07-31 17:29:09,802 loguin_views 25096 25308 Login exitoso para usuario: Narcisa
+INFO 2025-07-31 17:29:09,843 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:29:09,844 middleware 25096 25308 Path: /core/docente/
+INFO 2025-07-31 17:29:09,844 middleware 25096 25308 URL Name: core_docente
+INFO 2025-07-31 17:29:09,846 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:29:09,858 middleware 25096 25308 User: Narcisa
+INFO 2025-07-31 17:29:09,860 middleware 25096 25308 Is authenticated: True
+INFO 2025-07-31 17:29:09,861 middleware 25096 25308 Is AJAX: False
+DEBUG 2025-07-31 17:29:09,865 middleware 25096 25308 Usuario Narcisa con roles ['Docentes'] accede a core_docente
+DEBUG 2025-07-31 17:29:09,909 decorators 25096 25308 Docente acceso: Narcisa a dashboard_docente
+INFO 2025-07-31 17:29:09,910 core_docente_views 25096 25308 Usuario Narcisa accedió al dashboard docente
+WARNING 2025-07-31 17:29:10,128 middleware 25096 25308 URL no encontrada: /core/docente/None
+INFO 2025-07-31 17:29:10,710 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:29:10,711 middleware 25096 25308 Path: /dashboard/obtener_datos/
+INFO 2025-07-31 17:29:10,713 middleware 25096 25308 URL Name: obtener_datos_dashboard
+INFO 2025-07-31 17:29:10,714 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:29:10,727 middleware 25096 25308 User: Narcisa
+INFO 2025-07-31 17:29:10,728 middleware 25096 25308 Is authenticated: True
+INFO 2025-07-31 17:29:10,729 middleware 25096 25308 Is AJAX: True
+DEBUG 2025-07-31 17:29:10,730 middleware 25096 25308 URL obtener_datos_dashboard no requiere protección específica
+DEBUG 2025-07-31 17:29:10,758 decorators 25096 25308 Docente acceso: Narcisa a obtener_datos_dashboard
+INFO 2025-07-31 17:29:14,453 middleware 25096 25308 === MIDDLEWARE DEBUG ===
+INFO 2025-07-31 17:29:14,454 middleware 25096 25308 Path: /sw.js
+INFO 2025-07-31 17:29:14,455 middleware 25096 25308 URL Name: service_worker
+INFO 2025-07-31 17:29:14,455 middleware 25096 25308 Method: GET
+INFO 2025-07-31 17:29:14,463 middleware 25096 25308 User: Narcisa
+INFO 2025-07-31 17:29:14,464 middleware 25096 25308 Is authenticated: True
+INFO 2025-07-31 17:29:14,465 middleware 25096 25308 Is AJAX: False

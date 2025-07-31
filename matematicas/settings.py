@@ -311,3 +311,11 @@ EMAIL_HOST_PASSWORD = 'rujo pyzm cfcl ykji'  # NO tu contraseña real
 DEFAULT_FROM_EMAIL = EMAIL_HOST_USER
 
 
+# Configuración de sesión
+SESSION_COOKIE_AGE = 3600  # 1 hora
+SESSION_SAVE_EVERY_REQUEST = True
+SESSION_EXPIRE_AT_BROWSER_CLOSE = False
+
+# CSRF settings
+CSRF_COOKIE_HTTPONLY = False  # Para que JavaScript pueda acceder
+CSRF_COOKIE_SAMESITE = 'Lax'

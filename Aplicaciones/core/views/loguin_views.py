@@ -426,180 +426,120 @@ def verificar_codigo(request):
 # VISTA PARA CAMBIAR CONTRASEÑA - COMPLETAMENTE CORREGIDA
 @csrf_exempt
 @require_http_methods(["POST"])
-def cambiar_contrasena(request):
+def nueva_contrasena(request):
+    """Vista para cambiar contraseña después de verificación de código"""
+    
     try:
-        logger.info("=== INICIANDO CAMBIO DE CONTRASEÑA ===")
+        logger.info("=== INICIANDO CAMBIO DE CONTRASEÑA EN VISTA ===")
+        logger.info(f"Método: {request.method}")
+        logger.info(f"Content-Type: {request.content_type}")
+        logger.info(f"Headers: {dict(request.headers)}")
         
-        # Verificar que sea una petición AJAX/JSON
-        content_type = request.content_type
-        logger.info(f"Content-Type recibido: {content_type}")
+        # Verificar que sea una petición AJAX
+        if not request.headers.get('X-Requested-With') == 'XMLHttpRequest':
+            logger.warning("⚠️ No es petición AJAX")
         
-        # Obtener datos del POST
-        pass1 = request.POST.get('pass1', '').strip()
-        pass2 = request.POST.get('pass2', '').strip()
-        user_email = request.POST.get('user_email', '').strip()
-        step = request.POST.get('step', '').strip()
+        # Obtener datos del formulario
+        new_password1 = request.POST.get('new_password1', '').strip()
+        new_password2 = request.POST.get('new_password2', '').strip()
         
-        logger.info(f"Datos recibidos:")
-        logger.info(f"- pass1 longitud: {len(pass1) if pass1 else 0}")
-        logger.info(f"- pass2 longitud: {len(pass2) if pass2 else 0}")
-        logger.info(f"- user_email: {user_email}")
-        logger.info(f"- step: {step}")
-        
-        # Debug completo de la sesión
-        logger.info(f"=== DEBUG SESIÓN COMPLETA ===")
-        logger.info(f"Session data: {dict(request.session)}")
-        logger.info(f"Session key: {request.session.session_key}")
+        logger.info(f"Password1 length: {len(new_password1)}")
+        logger.info(f"Password2 length: {len(new_password2)}")
         
         # Validaciones básicas
-        if not pass1 or not pass2:
-            logger.warning("Contraseñas vacías")
+        if not new_password1 or not new_password2:
+            logger.error("❌ Contraseñas vacías")
             return JsonResponse({
-                'success': False, 
+                'success': False,
                 'error': 'Por favor, completa ambos campos de contraseña.'
-            }, status=400)
+            })
         
-        if pass1 != pass2:
-            logger.warning("Contraseñas no coinciden")
+        if new_password1 != new_password2:
+            logger.error("❌ Contraseñas no coinciden")
             return JsonResponse({
-                'success': False, 
+                'success': False,
                 'error': 'Las contraseñas no coinciden.'
-            }, status=400)
+            })
         
-        if len(pass1) < 6:
-            logger.warning("Contraseña muy corta")
+        if len(new_password1) < 6:
+            logger.error("❌ Contraseña muy corta")
             return JsonResponse({
-                'success': False, 
+                'success': False,
                 'error': 'La contraseña debe tener al menos 6 caracteres.'
-            }, status=400)
+            })
         
-        # Verificar datos de sesión con logs detallados
-        usuario_id = request.session.get('usuario_id_reset')
-        codigo_verificado = request.session.get('codigo_verificado')
-        codigo_guardado = request.session.get('codigo_verificacion')
+        # CRÍTICO: Verificar el estado de la sesión
+        logger.info("=== VERIFICANDO SESIÓN ===")
+        logger.info(f"Sesión completa: {dict(request.session)}")
+        
+        # Verificar si el código fue verificado
+        codigo_verificado = request.session.get('codigo_verificado', False)
+        usuario_id_reset = request.session.get('usuario_id_reset')
         email_verificado = request.session.get('email_verificado')
         
-        logger.info(f"=== VERIFICACIÓN DE DATOS DE SESIÓN ===")
-        logger.info(f"Usuario ID en sesión: {usuario_id}")
-        logger.info(f"Código verificado en sesión: {codigo_verificado}")
-        logger.info(f"Código en sesión: {codigo_guardado}")
-        logger.info(f"Email en sesión: {email_verificado}")
+        logger.info(f"Código verificado: {codigo_verificado}")
+        logger.info(f"Usuario ID: {usuario_id_reset}")
+        logger.info(f"Email verificado: {email_verificado}")
         
-        # Si no hay email en sesión pero se envió por POST, usarlo
-        if not email_verificado and user_email:
-            email_verificado = user_email
-            logger.info(f"Usando email del POST: {email_verificado}")
-        
-        # Verificación más flexible - si no hay usuario_id, intentar recuperarlo
-        if not usuario_id and email_verificado:
-            try:
-                user = User.objects.get(email=email_verificado, is_active=True)
-                usuario_id = user.id
-                request.session['usuario_id_reset'] = usuario_id
-                request.session['email_verificado'] = email_verificado
-                request.session.save()
-                logger.info(f"Usuario ID recuperado desde email: {usuario_id}")
-            except User.DoesNotExist:
-                logger.error(f"No se pudo recuperar usuario desde email: {email_verificado}")
-                return JsonResponse({
-                    'success': False, 
-                    'error': 'Usuario no encontrado. Por favor, inicia el proceso nuevamente.'
-                }, status=404)
-        
-        if not usuario_id:
-            logger.error("❌ USUARIO ID FALTANTE EN SESIÓN")
-            return JsonResponse({
-                'success': False, 
-                'error': 'Sesión inválida. No se encontró ID de usuario. Inicia el proceso nuevamente.'
-            }, status=400)
-        
-        # Verificación más flexible del código verificado
         if not codigo_verificado:
-            logger.error("❌ CÓDIGO NO VERIFICADO EN SESIÓN")
-            
-            # Para debugging, permitir el cambio si hay email y usuario válido
-            if step == 'change_password' and email_verificado and usuario_id:
-                logger.warning("⚠️ MODO DEBUG: Permitiendo cambio sin verificación de código")
-                request.session['codigo_verificado'] = True
-                request.session.save()
-                codigo_verificado = True
-            else:
-                return JsonResponse({
-                    'success': False, 
-                    'error': 'Código no verificado. Por favor, verifica tu código primero.'
-                }, status=400)
-        
-        # Verificar si el código no ha expirado (función auxiliar)
-        def is_code_expired(session, timeout_minutes=15):
-            import time
-            timestamp = session.get('codigo_timestamp')
-            if not timestamp:
-                return True
-            return (time.time() - timestamp) > (timeout_minutes * 60)
-        
-        # Solo verificar expiración si hay timestamp
-        if request.session.get('codigo_timestamp') and is_code_expired(request.session, timeout_minutes=15):
-            logger.warning("Sesión expirada")
+            logger.error("❌ Código no verificado")
             return JsonResponse({
-                'success': False, 
-                'error': 'Sesión expirada. Por favor, inicia el proceso nuevamente.'
-            }, status=400)
+                'success': False,
+                'error': 'Código de verificación no válido. Inicia el proceso nuevamente.'
+            })
         
-        # Validaciones adicionales de seguridad para la contraseña
-        if len(pass1) > 128:
-            logger.warning("Contraseña demasiado larga")
+        if not usuario_id_reset:
+            logger.error("❌ Usuario ID no encontrado en sesión")
             return JsonResponse({
-                'success': False, 
-                'error': 'La contraseña es demasiado larga.'
-            }, status=400)
+                'success': False,
+                'error': 'Sesión inválida. Inicia el proceso nuevamente.'
+            })
         
-        # Buscar usuario y cambiar contraseña
+        # Buscar el usuario
         try:
-            user = User.objects.get(id=usuario_id, is_active=True)
-            logger.info(f"Usuario encontrado para cambio: {user.username} (ID: {user.id})")
+            usuario = User.objects.get(id=usuario_id_reset)
+            logger.info(f"Usuario encontrado: {usuario.username} (ID: {usuario.id})")
+        except User.DoesNotExist:
+            logger.error(f"❌ Usuario no encontrado con ID: {usuario_id_reset}")
+            return JsonResponse({
+                'success': False,
+                'error': 'Usuario no encontrado.'
+            })
+        
+        # Cambiar la contraseña
+        try:
+            usuario.set_password(new_password1)  # Usar set_password en lugar de make_password
+            usuario.save()
+            logger.info(f"✅ Contraseña cambiada exitosamente para usuario: {usuario.username}")
             
-            # Cambiar la contraseña
-            user.set_password(pass1)
-            user.save()
+            # Limpiar la sesión después del cambio exitoso
+            request.session.pop('codigo_verificado', None)
+            request.session.pop('usuario_id_reset', None)
+            request.session.pop('email_verificado', None)
+            request.session.pop('codigo_verificacion', None)
+            request.session.pop('codigo_timestamp', None)
+            request.session.pop('codigo_intentos', None)
             
-            logger.info(f"✅ CONTRASEÑA CAMBIADA EXITOSAMENTE para usuario: {user.username}")
-            
-            # Limpiar datos de sesión DESPUÉS del éxito
-            def clean_expired_session_data(session):
-                keys_to_remove = [
-                    'codigo_verificacion', 'codigo_timestamp', 'usuario_id_reset',
-                    'email_verificado', 'codigo_verificado'
-                ]
-                for key in keys_to_remove:
-                    if key in session:
-                        del session[key]
-            
-            clean_expired_session_data(request.session)
-            request.session.save()
+            logger.info("🧹 Sesión limpiada exitosamente")
             
             return JsonResponse({
                 'success': True,
-                'message': 'Contraseña cambiada exitosamente. Ahora puedes iniciar sesión.'
+                'message': 'Contraseña cambiada exitosamente.'
             })
             
-        except User.DoesNotExist:
-            logger.error(f"❌ USUARIO NO ENCONTRADO al cambiar contraseña: ID {usuario_id}")
+        except Exception as save_error:
+            logger.error(f"❌ Error al guardar contraseña: {save_error}")
             return JsonResponse({
-                'success': False, 
-                'error': 'Usuario no encontrado. Por favor, inicia el proceso nuevamente.'
-            }, status=404)
-        except Exception as db_error:
-            logger.error(f"❌ ERROR DE BASE DE DATOS al cambiar contraseña: {str(db_error)}")
-            logger.error(f"Traceback: {traceback.format_exc()}")
-            return JsonResponse({
-                'success': False, 
-                'error': 'Error al guardar la nueva contraseña. Intenta nuevamente.'
-            }, status=500)
+                'success': False,
+                'error': 'Error al cambiar la contraseña. Intenta nuevamente.'
+            })
     
     except Exception as e:
-        logger.error(f"❌ ERROR GENERAL en cambiar_contrasena: {str(e)}")
-        logger.error(f"Traceback completo: {traceback.format_exc()}")
+        logger.error(f"❌ ERROR GENERAL EN CAMBIO DE CONTRASEÑA: {e}")
+        logger.error(f"Tipo de error: {type(e)}")
+        logger.error(f"Stack trace: {str(e)}")
+        
         return JsonResponse({
-            'success': False, 
-            'error': 'Error interno del servidor. Intenta nuevamente.'
-        }, status=500)
+            'success': False,
+            'error': f'Error interno del servidor: {str(e)}'
+        })

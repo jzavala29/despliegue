@@ -528,17 +528,7 @@
             console.log('- step2:', document.getElementById('step2'));
             console.log('- step3:', document.getElementById('step3'));
             
-            // Probar sistema de alertas
-            try {
-                if (typeof toastr !== 'undefined' && toastr.info) {
-                    toastr.info('🔧 Prueba de Toastr - Funcionando correctamente');
-                } else {
-                    showCustomAlert('🔧 Prueba de alerta personalizada - Toastr no disponible', 'info');
-                }
-            } catch (e) {
-                console.warn('Error con Toastr, usando fallback:', e);
-                showCustomAlert('🔧 Prueba de alerta personalizada - Fallback activado', 'info');
-            }
+            
         }
 
         // Inicializar efectos
@@ -857,7 +847,7 @@
             return cookieValue;
         }
 
-        // Función corregida para cambiar contraseña
+        // Función COMPLETAMENTE corregida para cambiar contraseña
         function cambiarContrasena() {
             console.log('=== INICIANDO CAMBIO DE CONTRASEÑA ===');
             
@@ -866,7 +856,7 @@
             
             console.log('Contraseña 1 length:', pass1.length);
             console.log('Contraseña 2 length:', pass2.length);
-            console.log('UserEmail disponible:', userEmail); // Debug para verificar la variable
+            console.log('UserEmail disponible:', userEmail);
             
             // Validaciones mejoradas
             if (!pass1 || !pass2) {
@@ -879,16 +869,9 @@
                 return;
             }
             
-            // Cambiar a 6 caracteres para coincidir con el backend
             if (pass1.length < 6) {
                 showToastr('error', 'La contraseña debe tener al menos 6 caracteres.');
                 return;
-            }
-            
-            // Validación opcional de fortaleza (puedes comentar si es muy estricta)
-            if (!/(?=.*[a-z])(?=.*[A-Z])(?=.*\d)/.test(pass1)) {
-                showToastr('warning', 'Recomendación: La contraseña debería contener mayúsculas, minúsculas y números para mayor seguridad.');
-                // No return aquí, solo advertencia
             }
             
             console.log('✅ Validaciones pasadas, enviando petición...');
@@ -903,79 +886,85 @@
                 return;
             }
             
-            // Preparar datos - IMPORTANTE: usar FormData en lugar de URLSearchParams
+            // SOLUCIÓN PRINCIPAL: Usar FormData en lugar de URLSearchParams
             const formData = new FormData();
-            formData.append('pass1', pass1);
-            formData.append('pass2', pass2);
-            formData.append('user_email', userEmail);
-            formData.append('step', 'change_password');
-            formData.append('csrfmiddlewaretoken', getCookie('csrftoken')); // Agregar CSRF token
+            formData.append('new_password1', pass1);  // Cambiar nombre del campo
+            formData.append('new_password2', pass2);  // Cambiar nombre del campo
+            formData.append('csrfmiddlewaretoken', getCookie('csrftoken')); // Incluir CSRF explícitamente
             
             console.log('Datos a enviar:', {
-                pass1: '***hidden***',
-                pass2: '***hidden***',
-                user_email: userEmail,
-                step: 'change_password',
-                csrf_token: getCookie('csrftoken') ? 'presente' : 'ausente'
+                'new_password1': pass1.length + ' caracteres',
+                'new_password2': pass2.length + ' caracteres',
+                'csrf': getCookie('csrftoken') ? 'Presente' : 'Ausente'
             });
             
-            fetch('/cambiar_contrasena/', {
+            // PETICIÓN AJAX MEJORADA
+            fetch('/nueva_contrasena/', {
                 method: 'POST',
                 headers: {
-                    'X-CSRFToken': getCookie('csrftoken'),
                     'X-Requested-With': 'XMLHttpRequest',
-                    'Accept': 'application/json'
-                    // NO incluir Content-Type cuando usas FormData
+                    'Accept': 'application/json, text/html, */*',
+                    // NO incluir Content-Type con FormData, el navegador lo establece automáticamente
                 },
-                body: formData // Usar FormData directamente
+                credentials: 'same-origin', // Importante para las cookies
+                body: formData
             })
             .then(response => {
                 console.log('=== RESPUESTA CAMBIO CONTRASEÑA ===');
                 console.log('Status:', response.status);
                 console.log('Status OK:', response.ok);
                 console.log('Content-Type:', response.headers.get('Content-Type'));
-                console.log('Response URL:', response.url); // Para detectar redirecciones
+                console.log('Response URL:', response.url);
                 
-                // Verificar si la respuesta es realmente JSON
-                const contentType = response.headers.get('Content-Type');
-                if (!contentType || !contentType.includes('application/json')) {
-                    console.warn('⚠️ Advertencia: Respuesta no es JSON, es:', contentType);
+                // VERIFICACIÓN CRÍTICA: Detectar redirecciones
+                if (response.url.includes('login') || response.url.includes('loguin')) {
+                    console.error('🚨 REDIRECCIÓN A LOGIN DETECTADA');
+                    throw new Error('REDIRECT_TO_LOGIN');
                 }
                 
-                return response.text().then(text => {
-                    console.log('Respuesta completa como texto:', text.substring(0, 500) + '...');
-                    
-                    // Verificar si es HTML (error del servidor o redirección)
-                    if (text.trim().startsWith('<!DOCTYPE') || text.trim().startsWith('<html')) {
-                        console.error('❌ El servidor devolvió HTML en lugar de JSON');
-                        console.error('Posibles causas:');
-                        console.error('1. Error 500 en el servidor');
-                        console.error('2. Redirección a página de login');
-                        console.error('3. URL incorrecta');
-                        console.error('4. Problema con CSRF token');
-                        throw new Error('El servidor devolvió HTML en lugar de JSON. Posible error 500 o redirección.');
-                    }
-                    
-                    try {
-                        const data = JSON.parse(text);
-                        return { data, status: response.status, ok: response.ok };
-                    } catch (parseError) {
-                        console.error('Error específico al parsear JSON:', parseError);
-                        console.error('Texto que causó el error:', text);
-                        throw new Error(`Error al parsear JSON: ${parseError.message}. Respuesta del servidor: ${text.substring(0, 200)}...`);
-                    }
-                });
+                // Manejar diferentes tipos de respuesta
+                const contentType = response.headers.get('Content-Type') || '';
+                
+                if (contentType.includes('application/json')) {
+                    console.log('✅ Respuesta es JSON');
+                    return response.json().then(data => ({ data, status: response.status, ok: response.ok, type: 'json' }));
+                } else {
+                    console.log('⚠️ Respuesta no es JSON, obteniendo como texto');
+                    return response.text().then(text => {
+                        console.log('Respuesta como texto (primeros 500 caracteres):', text.substring(0, 500));
+                        
+                        // Intentar detectar si es un error específico
+                        if (text.includes('Forbidden') || text.includes('403')) {
+                            throw new Error('CSRF_ERROR');
+                        } else if (text.includes('Not Found') || text.includes('404')) {
+                            throw new Error('URL_NOT_FOUND');
+                        } else if (text.includes('Internal Server Error') || text.includes('500')) {
+                            throw new Error('SERVER_ERROR');
+                        } else if (text.trim().startsWith('<!DOCTYPE') || text.trim().startsWith('<html')) {
+                            throw new Error('HTML_RESPONSE');
+                        } else {
+                            // Intentar parsear como JSON por si acaso
+                            try {
+                                const data = JSON.parse(text);
+                                return { data, status: response.status, ok: response.ok, type: 'json' };
+                            } catch (e) {
+                                throw new Error('INVALID_RESPONSE');
+                            }
+                        }
+                    });
+                }
             })
             .then(result => {
-                const { data, status, ok } = result;
+                const { data, status, ok, type } = result;
                 console.log('=== DATOS CAMBIO CONTRASEÑA PROCESADOS ===');
                 console.log('Datos completos:', data);
                 console.log('Status HTTP:', status);
                 console.log('Response OK:', ok);
+                console.log('Tipo:', type);
                 
                 resetButton('btnCambiarPass', 'Cambiar contraseña', 'fas fa-save');
                 
-                if (data.success === true) {
+                if (data.success === true || data.status === 'success') {
                     console.log('✅ ÉXITO - Contraseña cambiada');
                     showToastr('success', '🎉 ¡Contraseña cambiada exitosamente! Ahora puedes iniciar sesión.');
                     
@@ -985,15 +974,15 @@
                     
                     setTimeout(() => {
                         closeModal();
-                        // Opcional: mostrar mensaje en la página principal
                         showToastr('info', 'Puedes iniciar sesión con tu nueva contraseña.');
                     }, 2000);
                 } else {
-                    console.log('❌ Error al cambiar contraseña:', data.error);
-                    showToastr('error', data.error || 'Error al cambiar la contraseña.');
+                    console.log('❌ Error al cambiar contraseña:', data.error || data.message);
+                    showToastr('error', data.error || data.message || 'Error al cambiar la contraseña.');
                     
                     // Si hay error de sesión, volver al paso 1
-                    if (data.error && (data.error.includes('sesión') || data.error.includes('Sesión'))) {
+                    const errorMsg = data.error || data.message || '';
+                    if (errorMsg.includes('sesión') || errorMsg.includes('Sesión') || errorMsg.includes('verificado')) {
                         console.log('🔄 Error de sesión, regresando al paso 1');
                         setTimeout(() => {
                             goToStep(1);
@@ -1005,20 +994,51 @@
             .catch(error => {
                 console.error('=== ERROR CAMBIO CONTRASEÑA ===');
                 console.error('Error completo:', error);
-                console.error('Stack trace:', error.stack);
                 
                 resetButton('btnCambiarPass', 'Cambiar contraseña', 'fas fa-save');
                 
-                // Mensaje de error más específico según el tipo de error
-                let errorMessage = 'Error de conexión: ';
-                if (error.message.includes('HTML en lugar de JSON')) {
-                    errorMessage = '🔧 Error del servidor. Revisa la consola del navegador y los logs de Django.';
-                } else if (error.message.includes('Failed to fetch')) {
-                    errorMessage = '🌐 Error de conexión. Verifica tu internet.';
-                } else if (error.message.includes('NetworkError')) {
-                    errorMessage = '🔌 Error de red. Verifica la URL y el servidor.';
-                } else {
-                    errorMessage += error.message;
+                // Mensajes de error más específicos
+                let errorMessage = '';
+                
+                switch (error.message) {
+                    case 'REDIRECT_TO_LOGIN':
+                        errorMessage = '🔐 Sesión expirada. Redirigiendo al login...';
+                        setTimeout(() => {
+                            window.location.href = '/loguin/';
+                        }, 2000);
+                        break;
+                        
+                    case 'CSRF_ERROR':
+                        errorMessage = '🛡️ Error de seguridad (CSRF). Recarga la página e intenta nuevamente.';
+                        setTimeout(() => {
+                            window.location.reload();
+                        }, 3000);
+                        break;
+                        
+                    case 'URL_NOT_FOUND':
+                        errorMessage = '🔍 URL no encontrada. Verifica la configuración de rutas.';
+                        break;
+                        
+                    case 'SERVER_ERROR':
+                        errorMessage = '🔧 Error interno del servidor. Revisa los logs de Django.';
+                        break;
+                        
+                    case 'HTML_RESPONSE':
+                        errorMessage = '⚠️ El servidor devolvió HTML. Posible error 500 o redirección no manejada.';
+                        break;
+                        
+                    case 'INVALID_RESPONSE':
+                        errorMessage = '📄 Respuesta del servidor no válida. Revisa la vista de Django.';
+                        break;
+                        
+                    default:
+                        if (error.message.includes('Failed to fetch')) {
+                            errorMessage = '🌐 Error de conexión. Verifica tu internet y que el servidor esté ejecutándose.';
+                        } else if (error.message.includes('NetworkError')) {
+                            errorMessage = '🔌 Error de red. Verifica la URL y el servidor Django.';
+                        } else {
+                            errorMessage = '❌ Error inesperado: ' + error.message;
+                        }
                 }
                 
                 console.log('Mostrando mensaje error:', errorMessage);

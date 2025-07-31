@@ -245,7 +245,7 @@ urlpatterns = [
     # URLs para recuperación de contraseña
     path('enviar_codigo/', loguin_views.enviar_codigo, name='enviar_codigo'),
     path('verificar_codigo/', loguin_views.verificar_codigo, name='verificar_codigo'),
-    path('cambiar_contrasena/', loguin_views.cambiar_contrasena, name='cambiar_contrasena'),
+    path('nueva_contrasena/', loguin_views.nueva_contrasena, name='nueva_contrasena'),
     
     
     
