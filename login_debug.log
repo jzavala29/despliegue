@@ -4571,6 +4571,7 @@ INFO 2025-07-31 17:29:14,455 middleware 25096 25308 Method: GET
 INFO 2025-07-31 17:29:14,463 middleware 25096 25308 User: Narcisa
 INFO 2025-07-31 17:29:14,464 middleware 25096 25308 Is authenticated: True
 INFO 2025-07-31 17:29:14,465 middleware 25096 25308 Is AJAX: False
+<<<<<<< HEAD
 INFO 2025-07-31 17:35:18,744 middleware 10068 25904 === MIDDLEWARE DEBUG ===
 INFO 2025-07-31 17:35:18,745 middleware 10068 25904 Path: /cerrar_sesion/
 INFO 2025-07-31 17:35:18,745 middleware 10068 25904 URL Name: cerrar_sesion
@@ -4713,3 +4714,1837 @@ INFO 2025-07-31 17:37:05,051 middleware 10068 25904 Method: GET
 INFO 2025-07-31 17:37:05,052 middleware 10068 25904 User: AnonymousUser
 INFO 2025-07-31 17:37:05,053 middleware 10068 25904 Is authenticated: False
 INFO 2025-07-31 17:37:05,054 middleware 10068 25904 Is AJAX: False
+=======
+INFO 2025-08-01 14:10:58,761 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:10:58,762 middleware 18908 27816 Path: /
+INFO 2025-08-01 14:10:58,762 middleware 18908 27816 URL Name: loguin_index
+INFO 2025-08-01 14:10:58,763 middleware 18908 27816 Method: GET
+INFO 2025-08-01 14:10:58,763 middleware 18908 27816 User: AnonymousUser
+INFO 2025-08-01 14:10:58,764 middleware 18908 27816 Is authenticated: False
+INFO 2025-08-01 14:10:58,764 middleware 18908 27816 Is AJAX: False
+INFO 2025-08-01 14:11:01,011 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:11:01,012 middleware 18908 27816 Path: /sw.js
+INFO 2025-08-01 14:11:01,013 middleware 18908 27816 URL Name: service_worker
+INFO 2025-08-01 14:11:01,014 middleware 18908 27816 Method: GET
+INFO 2025-08-01 14:11:01,015 middleware 18908 27816 User: AnonymousUser
+INFO 2025-08-01 14:11:01,016 middleware 18908 27816 Is authenticated: False
+INFO 2025-08-01 14:11:01,017 middleware 18908 27816 Is AJAX: False
+INFO 2025-08-01 14:14:56,427 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:14:56,427 middleware 18908 27816 Path: /iniciar_sesion/
+INFO 2025-08-01 14:14:56,427 middleware 18908 27816 URL Name: iniciar_sesion
+INFO 2025-08-01 14:14:56,427 middleware 18908 27816 Method: POST
+INFO 2025-08-01 14:14:56,429 middleware 18908 27816 User: AnonymousUser
+INFO 2025-08-01 14:14:56,429 middleware 18908 27816 Is authenticated: False
+INFO 2025-08-01 14:14:56,429 middleware 18908 27816 Is AJAX: False
+WARNING 2025-08-01 14:14:56,936 loguin_views 18908 27816 Credenciales incorrectas para usuario: docente1
+INFO 2025-08-01 14:14:59,248 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:14:59,256 middleware 18908 27816 Path: /sw.js
+INFO 2025-08-01 14:14:59,256 middleware 18908 27816 URL Name: service_worker
+INFO 2025-08-01 14:14:59,256 middleware 18908 27816 Method: GET
+INFO 2025-08-01 14:14:59,256 middleware 18908 27816 User: AnonymousUser
+INFO 2025-08-01 14:14:59,256 middleware 18908 27816 Is authenticated: False
+INFO 2025-08-01 14:14:59,256 middleware 18908 27816 Is AJAX: False
+INFO 2025-08-01 14:15:10,607 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:15:10,607 middleware 18908 27816 Path: /iniciar_sesion/
+INFO 2025-08-01 14:15:10,607 middleware 18908 27816 URL Name: iniciar_sesion
+INFO 2025-08-01 14:15:10,607 middleware 18908 27816 Method: POST
+INFO 2025-08-01 14:15:10,607 middleware 18908 27816 User: AnonymousUser
+INFO 2025-08-01 14:15:10,607 middleware 18908 27816 Is authenticated: False
+INFO 2025-08-01 14:15:10,607 middleware 18908 27816 Is AJAX: False
+INFO 2025-08-01 14:15:11,128 loguin_views 18908 27816 Login exitoso para usuario: admin1
+INFO 2025-08-01 14:15:11,148 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:15:11,148 middleware 18908 27816 Path: /core/admin/
+INFO 2025-08-01 14:15:11,148 middleware 18908 27816 URL Name: core_admin
+INFO 2025-08-01 14:15:11,148 middleware 18908 27816 Method: GET
+INFO 2025-08-01 14:15:11,155 middleware 18908 27816 User: admin1
+INFO 2025-08-01 14:15:11,155 middleware 18908 27816 Is authenticated: True
+INFO 2025-08-01 14:15:11,155 middleware 18908 27816 Is AJAX: False
+DEBUG 2025-08-01 14:15:11,158 middleware 18908 27816 Usuario admin1 con roles ['Administradores'] accede a core_admin
+DEBUG 2025-08-01 14:15:11,161 decorators 18908 27816 Admin acceso: admin1 a dashboard_admin
+INFO 2025-08-01 14:15:11,161 core_views 18908 27816 Usuario admin1 accedió al dashboard admin
+WARNING 2025-08-01 14:15:11,230 middleware 18908 27816 URL no encontrada: /core/admin/None
+INFO 2025-08-01 14:15:11,421 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:15:11,423 middleware 18908 27816 Path: /dashboard/admin/data/
+INFO 2025-08-01 14:15:11,423 middleware 18908 27816 URL Name: obtener_datos_dashboard_admin
+INFO 2025-08-01 14:15:11,423 middleware 18908 27816 Method: GET
+INFO 2025-08-01 14:15:11,428 middleware 18908 27816 User: admin1
+INFO 2025-08-01 14:15:11,428 middleware 18908 27816 Is authenticated: True
+INFO 2025-08-01 14:15:11,428 middleware 18908 27816 Is AJAX: False
+DEBUG 2025-08-01 14:15:11,428 middleware 18908 27816 URL obtener_datos_dashboard_admin no requiere protección específica
+DEBUG 2025-08-01 14:15:11,442 decorators 18908 27816 Admin acceso: admin1 a obtener_datos_dashboard_admin
+INFO 2025-08-01 14:15:13,428 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:15:13,428 middleware 18908 27816 Path: /sw.js
+INFO 2025-08-01 14:15:13,428 middleware 18908 27816 URL Name: service_worker
+INFO 2025-08-01 14:15:13,428 middleware 18908 27816 Method: GET
+INFO 2025-08-01 14:15:13,435 middleware 18908 27816 User: admin1
+INFO 2025-08-01 14:15:13,435 middleware 18908 27816 Is authenticated: True
+INFO 2025-08-01 14:15:13,435 middleware 18908 27816 Is AJAX: False
+INFO 2025-08-01 14:15:17,222 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:15:17,222 middleware 18908 27816 Path: /docente/
+INFO 2025-08-01 14:15:17,222 middleware 18908 27816 URL Name: docente_index
+INFO 2025-08-01 14:15:17,223 middleware 18908 27816 Method: GET
+INFO 2025-08-01 14:15:17,228 middleware 18908 27816 User: admin1
+INFO 2025-08-01 14:15:17,228 middleware 18908 27816 Is authenticated: True
+INFO 2025-08-01 14:15:17,229 middleware 18908 27816 Is AJAX: False
+DEBUG 2025-08-01 14:15:17,229 middleware 18908 27816 URL docente_index no requiere protección específica
+DEBUG 2025-08-01 14:15:17,236 decorators 18908 27816 Admin acceso: admin1 a index
+WARNING 2025-08-01 14:15:17,303 middleware 18908 27816 URL no encontrada: /docente/None
+INFO 2025-08-01 14:15:19,212 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:15:19,212 middleware 18908 27816 Path: /sw.js
+INFO 2025-08-01 14:15:19,212 middleware 18908 27816 URL Name: service_worker
+INFO 2025-08-01 14:15:19,212 middleware 18908 27816 Method: GET
+INFO 2025-08-01 14:15:19,217 middleware 18908 27816 User: admin1
+INFO 2025-08-01 14:15:19,217 middleware 18908 27816 Is authenticated: True
+INFO 2025-08-01 14:15:19,217 middleware 18908 27816 Is AJAX: False
+INFO 2025-08-01 14:15:28,490 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:15:28,490 middleware 18908 27816 Path: /clase/
+INFO 2025-08-01 14:15:28,490 middleware 18908 27816 URL Name: clase_index
+INFO 2025-08-01 14:15:28,490 middleware 18908 27816 Method: GET
+INFO 2025-08-01 14:15:28,494 middleware 18908 27816 User: admin1
+INFO 2025-08-01 14:15:28,495 middleware 18908 27816 Is authenticated: True
+INFO 2025-08-01 14:15:28,495 middleware 18908 27816 Is AJAX: False
+DEBUG 2025-08-01 14:15:28,495 middleware 18908 27816 URL clase_index no requiere protección específica
+DEBUG 2025-08-01 14:15:28,502 decorators 18908 27816 Admin acceso: admin1 a index
+WARNING 2025-08-01 14:15:28,564 middleware 18908 27816 URL no encontrada: /clase/None
+INFO 2025-08-01 14:15:30,480 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:15:30,480 middleware 18908 27816 Path: /sw.js
+INFO 2025-08-01 14:15:30,480 middleware 18908 27816 URL Name: service_worker
+INFO 2025-08-01 14:15:30,480 middleware 18908 27816 Method: GET
+INFO 2025-08-01 14:15:30,482 middleware 18908 27816 User: admin1
+INFO 2025-08-01 14:15:30,482 middleware 18908 27816 Is authenticated: True
+INFO 2025-08-01 14:15:30,485 middleware 18908 27816 Is AJAX: False
+INFO 2025-08-01 14:15:32,307 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:15:32,308 middleware 18908 27816 Path: /docente/
+INFO 2025-08-01 14:15:32,308 middleware 18908 27816 URL Name: docente_index
+INFO 2025-08-01 14:15:32,308 middleware 18908 27816 Method: GET
+INFO 2025-08-01 14:15:32,311 middleware 18908 27816 User: admin1
+INFO 2025-08-01 14:15:32,311 middleware 18908 27816 Is authenticated: True
+INFO 2025-08-01 14:15:32,312 middleware 18908 27816 Is AJAX: False
+DEBUG 2025-08-01 14:15:32,312 middleware 18908 27816 URL docente_index no requiere protección específica
+DEBUG 2025-08-01 14:15:32,322 decorators 18908 27816 Admin acceso: admin1 a index
+WARNING 2025-08-01 14:15:32,362 middleware 18908 27816 URL no encontrada: /docente/None
+INFO 2025-08-01 14:15:34,221 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:15:34,223 middleware 18908 27816 Path: /sw.js
+INFO 2025-08-01 14:15:34,223 middleware 18908 27816 URL Name: service_worker
+INFO 2025-08-01 14:15:34,223 middleware 18908 27816 Method: GET
+INFO 2025-08-01 14:15:34,223 middleware 18908 27816 User: admin1
+INFO 2025-08-01 14:15:34,223 middleware 18908 27816 Is authenticated: True
+INFO 2025-08-01 14:15:34,223 middleware 18908 27816 Is AJAX: False
+INFO 2025-08-01 14:15:34,408 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:15:34,408 middleware 18908 27816 Path: /docente/editar/1/
+INFO 2025-08-01 14:15:34,409 middleware 18908 27816 URL Name: docente_edit
+INFO 2025-08-01 14:15:34,409 middleware 18908 27816 Method: GET
+INFO 2025-08-01 14:15:34,414 middleware 18908 27816 User: admin1
+INFO 2025-08-01 14:15:34,414 middleware 18908 27816 Is authenticated: True
+INFO 2025-08-01 14:15:34,415 middleware 18908 27816 Is AJAX: False
+DEBUG 2025-08-01 14:15:34,415 middleware 18908 27816 URL docente_edit no requiere protección específica
+DEBUG 2025-08-01 14:15:34,425 decorators 18908 27816 Admin acceso: admin1 a edit_docente
+WARNING 2025-08-01 14:15:34,489 middleware 18908 27816 URL no encontrada: /docente/editar/1/None
+INFO 2025-08-01 14:15:34,536 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:15:34,536 middleware 18908 27816 Path: /docente/editar/1/
+INFO 2025-08-01 14:15:34,536 middleware 18908 27816 URL Name: docente_edit
+INFO 2025-08-01 14:15:34,536 middleware 18908 27816 Method: GET
+INFO 2025-08-01 14:15:34,548 middleware 18908 27816 User: admin1
+INFO 2025-08-01 14:15:34,548 middleware 18908 27816 Is authenticated: True
+INFO 2025-08-01 14:15:34,548 middleware 18908 27816 Is AJAX: False
+DEBUG 2025-08-01 14:15:34,548 middleware 18908 27816 URL docente_edit no requiere protección específica
+DEBUG 2025-08-01 14:15:34,563 decorators 18908 27816 Admin acceso: admin1 a edit_docente
+INFO 2025-08-01 14:15:36,267 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:15:36,268 middleware 18908 27816 Path: /sw.js
+INFO 2025-08-01 14:15:36,268 middleware 18908 27816 URL Name: service_worker
+INFO 2025-08-01 14:15:36,269 middleware 18908 27816 Method: GET
+INFO 2025-08-01 14:15:36,283 middleware 18908 27816 User: admin1
+INFO 2025-08-01 14:15:36,283 middleware 18908 27816 Is authenticated: True
+INFO 2025-08-01 14:15:36,283 middleware 18908 27816 Is AJAX: False
+INFO 2025-08-01 14:16:42,253 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:16:42,253 middleware 18908 27816 Path: /docente/actualizar/
+INFO 2025-08-01 14:16:42,253 middleware 18908 27816 URL Name: docente_actualizar
+INFO 2025-08-01 14:16:42,253 middleware 18908 27816 Method: POST
+INFO 2025-08-01 14:16:42,262 middleware 18908 27816 User: admin1
+INFO 2025-08-01 14:16:42,262 middleware 18908 27816 Is authenticated: True
+INFO 2025-08-01 14:16:42,262 middleware 18908 27816 Is AJAX: False
+DEBUG 2025-08-01 14:16:42,264 middleware 18908 27816 URL docente_actualizar no requiere protección específica
+DEBUG 2025-08-01 14:16:42,276 decorators 18908 27816 Admin acceso: admin1 a actualizar_docente
+WARNING 2025-08-01 14:16:42,344 middleware 18908 27816 URL no encontrada: /docente/actualizar/None
+INFO 2025-08-01 14:16:42,392 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:16:42,392 middleware 18908 27444 Path: /docente/actualizar/
+INFO 2025-08-01 14:16:42,392 middleware 18908 27444 URL Name: docente_actualizar
+INFO 2025-08-01 14:16:42,392 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:16:42,418 middleware 18908 27444 User: admin1
+INFO 2025-08-01 14:16:42,418 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:16:42,421 middleware 18908 27444 Is AJAX: False
+DEBUG 2025-08-01 14:16:42,421 middleware 18908 27444 URL docente_actualizar no requiere protección específica
+DEBUG 2025-08-01 14:16:42,433 decorators 18908 27444 Admin acceso: admin1 a actualizar_docente
+INFO 2025-08-01 14:16:44,258 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:16:44,258 middleware 18908 27444 Path: /sw.js
+INFO 2025-08-01 14:16:44,258 middleware 18908 27444 URL Name: service_worker
+INFO 2025-08-01 14:16:44,258 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:16:44,262 middleware 18908 27444 User: admin1
+INFO 2025-08-01 14:16:44,262 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:16:44,262 middleware 18908 27444 Is AJAX: False
+INFO 2025-08-01 14:17:04,195 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:04,195 middleware 18908 27444 Path: /cerrar_sesion/
+INFO 2025-08-01 14:17:04,197 middleware 18908 27444 URL Name: cerrar_sesion
+INFO 2025-08-01 14:17:04,197 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:04,200 middleware 18908 27444 User: admin1
+INFO 2025-08-01 14:17:04,200 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:17:04,200 middleware 18908 27444 Is AJAX: False
+INFO 2025-08-01 14:17:04,222 loguin_views 18908 27444 Logout exitoso para usuario: admin1
+INFO 2025-08-01 14:17:04,229 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:04,231 middleware 18908 27444 Path: /
+INFO 2025-08-01 14:17:04,231 middleware 18908 27444 URL Name: loguin_index
+INFO 2025-08-01 14:17:04,231 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:04,232 middleware 18908 27444 User: AnonymousUser
+INFO 2025-08-01 14:17:04,232 middleware 18908 27444 Is authenticated: False
+INFO 2025-08-01 14:17:04,232 middleware 18908 27444 Is AJAX: False
+INFO 2025-08-01 14:17:05,970 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:05,970 middleware 18908 27444 Path: /sw.js
+INFO 2025-08-01 14:17:05,970 middleware 18908 27444 URL Name: service_worker
+INFO 2025-08-01 14:17:05,980 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:05,980 middleware 18908 27444 User: AnonymousUser
+INFO 2025-08-01 14:17:05,980 middleware 18908 27444 Is authenticated: False
+INFO 2025-08-01 14:17:05,980 middleware 18908 27444 Is AJAX: False
+INFO 2025-08-01 14:17:15,244 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:15,244 middleware 18908 27444 Path: /iniciar_sesion/
+INFO 2025-08-01 14:17:15,244 middleware 18908 27444 URL Name: iniciar_sesion
+INFO 2025-08-01 14:17:15,244 middleware 18908 27444 Method: POST
+INFO 2025-08-01 14:17:15,244 middleware 18908 27444 User: AnonymousUser
+INFO 2025-08-01 14:17:15,244 middleware 18908 27444 Is authenticated: False
+INFO 2025-08-01 14:17:15,244 middleware 18908 27444 Is AJAX: False
+INFO 2025-08-01 14:17:15,767 loguin_views 18908 27444 Login exitoso para usuario: docente1
+INFO 2025-08-01 14:17:15,790 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:15,790 middleware 18908 27444 Path: /core/docente/
+INFO 2025-08-01 14:17:15,790 middleware 18908 27444 URL Name: core_docente
+INFO 2025-08-01 14:17:15,790 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:15,794 middleware 18908 27444 User: docente1
+INFO 2025-08-01 14:17:15,794 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:17:15,794 middleware 18908 27444 Is AJAX: False
+DEBUG 2025-08-01 14:17:15,794 middleware 18908 27444 Usuario docente1 con roles ['Docentes'] accede a core_docente
+DEBUG 2025-08-01 14:17:15,801 decorators 18908 27444 Docente acceso: docente1 a dashboard_docente
+INFO 2025-08-01 14:17:15,801 core_docente_views 18908 27444 Usuario docente1 accedió al dashboard docente
+WARNING 2025-08-01 14:17:15,878 middleware 18908 27444 URL no encontrada: /core/docente/None
+INFO 2025-08-01 14:17:15,999 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:15,999 middleware 18908 27444 Path: /dashboard/obtener_datos/
+INFO 2025-08-01 14:17:15,999 middleware 18908 27444 URL Name: obtener_datos_dashboard
+INFO 2025-08-01 14:17:15,999 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:15,999 middleware 18908 27444 User: docente1
+INFO 2025-08-01 14:17:15,999 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:17:15,999 middleware 18908 27444 Is AJAX: True
+DEBUG 2025-08-01 14:17:15,999 middleware 18908 27444 URL obtener_datos_dashboard no requiere protección específica
+DEBUG 2025-08-01 14:17:16,014 decorators 18908 27444 Docente acceso: docente1 a obtener_datos_dashboard
+INFO 2025-08-01 14:17:17,860 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:17,860 middleware 18908 27444 Path: /sw.js
+INFO 2025-08-01 14:17:17,860 middleware 18908 27444 URL Name: service_worker
+INFO 2025-08-01 14:17:17,860 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:17,867 middleware 18908 27444 User: docente1
+INFO 2025-08-01 14:17:17,867 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:17:17,867 middleware 18908 27444 Is AJAX: False
+INFO 2025-08-01 14:17:19,305 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:19,306 middleware 18908 27444 Path: /docente/clase/
+INFO 2025-08-01 14:17:19,306 middleware 18908 27444 URL Name: clase_asignada
+INFO 2025-08-01 14:17:19,306 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:19,310 middleware 18908 27444 User: docente1
+INFO 2025-08-01 14:17:19,311 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:17:19,311 middleware 18908 27444 Is AJAX: False
+DEBUG 2025-08-01 14:17:19,311 middleware 18908 27444 URL clase_asignada no requiere protección específica
+DEBUG 2025-08-01 14:17:19,320 decorators 18908 27444 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-08-01 14:17:19,367 middleware 18908 27444 URL no encontrada: /docente/clase/None
+INFO 2025-08-01 14:17:21,168 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:21,168 middleware 18908 27444 Path: /sw.js
+INFO 2025-08-01 14:17:21,168 middleware 18908 27444 URL Name: service_worker
+INFO 2025-08-01 14:17:21,168 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:21,172 middleware 18908 27444 User: docente1
+INFO 2025-08-01 14:17:21,172 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:17:21,173 middleware 18908 27444 Is AJAX: False
+INFO 2025-08-01 14:17:22,366 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:22,366 middleware 18908 27444 Path: /docente/clase/1/notas/
+INFO 2025-08-01 14:17:22,366 middleware 18908 27444 URL Name: ver_notas_estudiantes
+INFO 2025-08-01 14:17:22,366 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:22,371 middleware 18908 27444 User: docente1
+INFO 2025-08-01 14:17:22,371 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:17:22,371 middleware 18908 27444 Is AJAX: False
+DEBUG 2025-08-01 14:17:22,371 middleware 18908 27444 URL ver_notas_estudiantes no requiere protección específica
+DEBUG 2025-08-01 14:17:22,380 decorators 18908 27444 Docente acceso: docente1 a ver_notas_estudiantes
+WARNING 2025-08-01 14:17:22,492 middleware 18908 27444 URL no encontrada: /docente/clase/1/notas/None
+INFO 2025-08-01 14:17:24,546 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:24,546 middleware 18908 27444 Path: /sw.js
+INFO 2025-08-01 14:17:24,546 middleware 18908 27444 URL Name: service_worker
+INFO 2025-08-01 14:17:24,546 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:24,546 middleware 18908 27444 User: docente1
+INFO 2025-08-01 14:17:24,546 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:17:24,546 middleware 18908 27444 Is AJAX: False
+INFO 2025-08-01 14:17:26,993 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:26,993 middleware 18908 27444 Path: /docente/clase/
+INFO 2025-08-01 14:17:26,993 middleware 18908 27444 URL Name: clase_asignada
+INFO 2025-08-01 14:17:26,995 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:26,996 middleware 18908 27444 User: docente1
+INFO 2025-08-01 14:17:26,996 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:17:26,996 middleware 18908 27444 Is AJAX: False
+DEBUG 2025-08-01 14:17:26,996 middleware 18908 27444 URL clase_asignada no requiere protección específica
+DEBUG 2025-08-01 14:17:27,005 decorators 18908 27444 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-08-01 14:17:27,062 middleware 18908 27444 URL no encontrada: /docente/clase/None
+INFO 2025-08-01 14:17:28,923 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:28,923 middleware 18908 27444 Path: /sw.js
+INFO 2025-08-01 14:17:28,923 middleware 18908 27444 URL Name: service_worker
+INFO 2025-08-01 14:17:28,923 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:28,923 middleware 18908 27444 User: docente1
+INFO 2025-08-01 14:17:28,923 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:17:28,923 middleware 18908 27444 Is AJAX: False
+INFO 2025-08-01 14:17:29,193 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:29,195 middleware 18908 27444 Path: /docente/modulo/1/niveles/
+INFO 2025-08-01 14:17:29,195 middleware 18908 27444 URL Name: docente_ver_niveles_modulo
+INFO 2025-08-01 14:17:29,195 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:29,198 middleware 18908 27444 User: docente1
+INFO 2025-08-01 14:17:29,199 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:17:29,199 middleware 18908 27444 Is AJAX: False
+DEBUG 2025-08-01 14:17:29,199 middleware 18908 27444 URL docente_ver_niveles_modulo no requiere protección específica
+DEBUG 2025-08-01 14:17:29,208 decorators 18908 27444 Docente acceso: docente1 a docente_ver_niveles_modulo
+WARNING 2025-08-01 14:17:29,258 middleware 18908 27444 URL no encontrada: /docente/modulo/1/niveles/None
+INFO 2025-08-01 14:17:31,013 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:31,013 middleware 18908 27444 Path: /sw.js
+INFO 2025-08-01 14:17:31,013 middleware 18908 27444 URL Name: service_worker
+INFO 2025-08-01 14:17:31,013 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:31,013 middleware 18908 27444 User: docente1
+INFO 2025-08-01 14:17:31,013 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:17:31,013 middleware 18908 27444 Is AJAX: False
+INFO 2025-08-01 14:17:32,682 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:32,682 middleware 18908 27444 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 14:17:32,682 middleware 18908 27444 URL Name: docente_probar_nivel
+INFO 2025-08-01 14:17:32,683 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:32,688 middleware 18908 27444 User: docente1
+INFO 2025-08-01 14:17:32,688 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:17:32,688 middleware 18908 27444 Is AJAX: False
+DEBUG 2025-08-01 14:17:32,690 middleware 18908 27444 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 14:17:32,699 decorators 18908 27444 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 14:17:32,752 middleware 18908 27444 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 14:17:35,760 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:35,764 middleware 18908 27444 Path: /sw.js
+INFO 2025-08-01 14:17:35,764 middleware 18908 27444 URL Name: service_worker
+INFO 2025-08-01 14:17:35,764 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:35,768 middleware 18908 27444 User: docente1
+INFO 2025-08-01 14:17:35,769 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:17:35,769 middleware 18908 27444 Is AJAX: False
+INFO 2025-08-01 14:17:40,458 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:40,458 middleware 18908 27444 Path: /docente/modulo/1/niveles/
+INFO 2025-08-01 14:17:40,458 middleware 18908 27444 URL Name: docente_ver_niveles_modulo
+INFO 2025-08-01 14:17:40,458 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:40,466 middleware 18908 27444 User: docente1
+INFO 2025-08-01 14:17:40,466 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:17:40,466 middleware 18908 27444 Is AJAX: False
+DEBUG 2025-08-01 14:17:40,466 middleware 18908 27444 URL docente_ver_niveles_modulo no requiere protección específica
+DEBUG 2025-08-01 14:17:40,480 decorators 18908 27444 Docente acceso: docente1 a docente_ver_niveles_modulo
+WARNING 2025-08-01 14:17:40,550 middleware 18908 27444 URL no encontrada: /docente/modulo/1/niveles/None
+INFO 2025-08-01 14:17:42,384 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:42,384 middleware 18908 27444 Path: /sw.js
+INFO 2025-08-01 14:17:42,384 middleware 18908 27444 URL Name: service_worker
+INFO 2025-08-01 14:17:42,384 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:42,391 middleware 18908 27444 User: docente1
+INFO 2025-08-01 14:17:42,391 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:17:42,391 middleware 18908 27444 Is AJAX: False
+INFO 2025-08-01 14:17:49,120 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:49,121 middleware 18908 27444 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 14:17:49,121 middleware 18908 27444 URL Name: docente_probar_nivel
+INFO 2025-08-01 14:17:49,121 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:49,125 middleware 18908 27444 User: docente1
+INFO 2025-08-01 14:17:49,126 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:17:49,126 middleware 18908 27444 Is AJAX: False
+DEBUG 2025-08-01 14:17:49,126 middleware 18908 27444 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 14:17:49,134 decorators 18908 27444 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 14:17:49,190 middleware 18908 27444 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 14:17:51,461 middleware 18908 27444 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:17:51,461 middleware 18908 27444 Path: /sw.js
+INFO 2025-08-01 14:17:51,461 middleware 18908 27444 URL Name: service_worker
+INFO 2025-08-01 14:17:51,463 middleware 18908 27444 Method: GET
+INFO 2025-08-01 14:17:51,464 middleware 18908 27444 User: docente1
+INFO 2025-08-01 14:17:51,470 middleware 18908 27444 Is authenticated: True
+INFO 2025-08-01 14:17:51,471 middleware 18908 27444 Is AJAX: False
+INFO 2025-08-01 14:29:27,710 middleware 18908 6124 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:29:27,711 middleware 18908 6124 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 14:29:27,713 middleware 18908 6124 URL Name: docente_probar_nivel
+INFO 2025-08-01 14:29:27,713 middleware 18908 6124 Method: GET
+INFO 2025-08-01 14:29:27,722 middleware 18908 6124 User: docente1
+INFO 2025-08-01 14:29:27,722 middleware 18908 6124 Is authenticated: True
+INFO 2025-08-01 14:29:27,725 middleware 18908 6124 Is AJAX: False
+DEBUG 2025-08-01 14:29:27,725 middleware 18908 6124 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 14:29:27,746 decorators 18908 6124 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 14:29:27,877 middleware 18908 6124 URL no encontrada: /docente/nivel/1/probar/None
+WARNING 2025-08-01 14:29:27,973 middleware 18908 6124 URL no encontrada: /docente/nivel/1/probar/static/audio/Nivel1/pregunta1.mp3
+INFO 2025-08-01 14:29:33,350 middleware 18908 6124 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:29:33,357 middleware 18908 6124 Path: /sw.js
+INFO 2025-08-01 14:29:33,358 middleware 18908 6124 URL Name: service_worker
+INFO 2025-08-01 14:29:33,358 middleware 18908 6124 Method: GET
+INFO 2025-08-01 14:29:33,366 middleware 18908 6124 User: docente1
+INFO 2025-08-01 14:29:33,366 middleware 18908 6124 Is authenticated: True
+INFO 2025-08-01 14:29:33,369 middleware 18908 6124 Is AJAX: False
+WARNING 2025-08-01 14:30:10,930 middleware 18908 6124 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+INFO 2025-08-01 14:30:10,957 middleware 18908 27740 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:30:10,959 middleware 18908 27740 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 14:30:10,961 middleware 18908 27740 URL Name: docente_probar_nivel
+INFO 2025-08-01 14:30:10,965 middleware 18908 27740 Method: GET
+INFO 2025-08-01 14:30:10,989 middleware 18908 27740 User: docente1
+INFO 2025-08-01 14:30:10,989 middleware 18908 27740 Is authenticated: True
+INFO 2025-08-01 14:30:10,989 middleware 18908 27740 Is AJAX: False
+DEBUG 2025-08-01 14:30:10,989 middleware 18908 27740 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 14:30:11,009 decorators 18908 27740 Docente acceso: docente1 a docente_probar_nivel
+INFO 2025-08-01 14:31:44,613 middleware 18908 27816 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:31:44,614 middleware 18908 27816 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 14:31:44,614 middleware 18908 27816 URL Name: docente_probar_nivel
+INFO 2025-08-01 14:31:44,614 middleware 18908 27816 Method: GET
+INFO 2025-08-01 14:31:44,622 middleware 18908 27816 User: docente1
+INFO 2025-08-01 14:31:44,622 middleware 18908 27816 Is authenticated: True
+INFO 2025-08-01 14:31:44,630 middleware 18908 27816 Is AJAX: False
+DEBUG 2025-08-01 14:31:44,630 middleware 18908 27816 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 14:31:44,649 decorators 18908 27816 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 14:31:44,847 middleware 18908 27816 URL no encontrada: /docente/nivel/1/probar/None
+WARNING 2025-08-01 14:31:44,870 middleware 18908 25996 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-01 14:31:45,017 middleware 18908 25996 URL no encontrada: /docente/nivel/1/static/audio/Nivel1/pregunta1.mp3
+INFO 2025-08-01 14:31:51,841 middleware 18908 26004 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:31:51,843 middleware 18908 26004 Path: /sw.js
+INFO 2025-08-01 14:31:51,843 middleware 18908 26004 URL Name: service_worker
+INFO 2025-08-01 14:31:51,843 middleware 18908 26004 Method: GET
+INFO 2025-08-01 14:31:51,853 middleware 18908 26004 User: docente1
+INFO 2025-08-01 14:31:51,853 middleware 18908 26004 Is authenticated: True
+INFO 2025-08-01 14:31:51,854 middleware 18908 26004 Is AJAX: False
+INFO 2025-08-01 14:31:52,792 middleware 18908 26004 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:31:52,792 middleware 18908 26004 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 14:31:52,795 middleware 18908 26004 URL Name: docente_probar_nivel
+INFO 2025-08-01 14:31:52,795 middleware 18908 26004 Method: GET
+INFO 2025-08-01 14:31:52,807 middleware 18908 26004 User: docente1
+INFO 2025-08-01 14:31:52,809 middleware 18908 26004 Is authenticated: True
+INFO 2025-08-01 14:31:52,809 middleware 18908 26004 Is AJAX: False
+DEBUG 2025-08-01 14:31:52,809 middleware 18908 26004 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 14:31:52,827 decorators 18908 26004 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 14:31:52,950 middleware 18908 26004 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+INFO 2025-08-01 14:31:52,999 middleware 18908 12356 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:31:53,001 middleware 18908 12356 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 14:31:53,003 middleware 18908 12356 URL Name: docente_probar_nivel
+INFO 2025-08-01 14:31:53,008 middleware 18908 12356 Method: GET
+WARNING 2025-08-01 14:31:53,011 middleware 18908 21740 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 14:31:53,045 middleware 18908 12356 User: docente1
+INFO 2025-08-01 14:31:53,047 middleware 18908 12356 Is authenticated: True
+INFO 2025-08-01 14:31:53,047 middleware 18908 12356 Is AJAX: False
+DEBUG 2025-08-01 14:31:53,047 middleware 18908 12356 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 14:31:53,101 decorators 18908 12356 Docente acceso: docente1 a docente_probar_nivel
+INFO 2025-08-01 14:31:53,157 middleware 18908 21740 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:31:53,160 middleware 18908 21740 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 14:31:53,162 middleware 18908 21740 URL Name: docente_probar_nivel
+INFO 2025-08-01 14:31:53,162 middleware 18908 21740 Method: GET
+INFO 2025-08-01 14:31:53,169 middleware 18908 21740 User: docente1
+INFO 2025-08-01 14:31:53,169 middleware 18908 21740 Is authenticated: True
+INFO 2025-08-01 14:31:53,171 middleware 18908 21740 Is AJAX: False
+DEBUG 2025-08-01 14:31:53,173 middleware 18908 21740 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 14:31:53,188 decorators 18908 21740 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 14:31:53,386 middleware 18908 17728 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-01 14:31:53,466 middleware 18908 17728 URL no encontrada: /docente/nivel/1/probar/None
+WARNING 2025-08-01 14:31:53,654 middleware 18908 26004 URL no encontrada: /docente/nivel/1/static/audio/Nivel1/pregunta1.mp3
+INFO 2025-08-01 14:35:03,215 middleware 18908 15376 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:35:03,215 middleware 18908 15376 Path: /manifest.json
+INFO 2025-08-01 14:35:03,215 middleware 18908 15376 URL Name: manifest
+INFO 2025-08-01 14:35:03,219 middleware 18908 15376 Method: GET
+INFO 2025-08-01 14:35:03,219 middleware 18908 15376 User: AnonymousUser
+INFO 2025-08-01 14:35:03,219 middleware 18908 15376 Is authenticated: False
+INFO 2025-08-01 14:35:03,219 middleware 18908 15376 Is AJAX: False
+INFO 2025-08-01 14:35:05,341 middleware 18908 20316 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:35:05,341 middleware 18908 20316 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 14:35:05,344 middleware 18908 20316 URL Name: docente_probar_nivel
+INFO 2025-08-01 14:35:05,345 middleware 18908 20316 Method: GET
+INFO 2025-08-01 14:35:05,354 middleware 18908 20316 User: docente1
+INFO 2025-08-01 14:35:05,354 middleware 18908 20316 Is authenticated: True
+INFO 2025-08-01 14:35:05,354 middleware 18908 20316 Is AJAX: False
+DEBUG 2025-08-01 14:35:05,354 middleware 18908 20316 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 14:35:05,368 decorators 18908 20316 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 14:35:05,491 middleware 18908 20316 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-01 14:35:05,542 middleware 18908 25564 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 14:35:06,500 middleware 18908 15376 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:35:06,500 middleware 18908 15376 Path: /manifest.json
+INFO 2025-08-01 14:35:06,500 middleware 18908 15376 URL Name: manifest
+INFO 2025-08-01 14:35:06,504 middleware 18908 15376 Method: GET
+INFO 2025-08-01 14:35:06,504 middleware 18908 15376 User: AnonymousUser
+INFO 2025-08-01 14:35:06,506 middleware 18908 15376 Is authenticated: False
+INFO 2025-08-01 14:35:06,506 middleware 18908 15376 Is AJAX: False
+INFO 2025-08-01 14:41:21,070 middleware 18908 24432 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:41:21,070 middleware 18908 24432 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 14:41:21,072 middleware 18908 24432 URL Name: docente_probar_nivel
+INFO 2025-08-01 14:41:21,072 middleware 18908 24432 Method: GET
+INFO 2025-08-01 14:41:21,081 middleware 18908 24432 User: docente1
+INFO 2025-08-01 14:41:21,081 middleware 18908 24432 Is authenticated: True
+INFO 2025-08-01 14:41:21,081 middleware 18908 24432 Is AJAX: False
+DEBUG 2025-08-01 14:41:21,084 middleware 18908 24432 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 14:41:21,101 decorators 18908 24432 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 14:41:21,222 middleware 18908 24432 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 14:41:25,596 middleware 18908 24432 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:41:25,596 middleware 18908 24432 Path: /sw.js
+INFO 2025-08-01 14:41:25,598 middleware 18908 24432 URL Name: service_worker
+INFO 2025-08-01 14:41:25,598 middleware 18908 24432 Method: GET
+INFO 2025-08-01 14:41:25,608 middleware 18908 24432 User: docente1
+INFO 2025-08-01 14:41:25,608 middleware 18908 24432 Is authenticated: True
+INFO 2025-08-01 14:41:25,610 middleware 18908 24432 Is AJAX: False
+INFO 2025-08-01 14:41:51,047 middleware 18908 24432 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:41:51,047 middleware 18908 24432 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 14:41:51,049 middleware 18908 24432 URL Name: docente_probar_nivel
+INFO 2025-08-01 14:41:51,049 middleware 18908 24432 Method: GET
+INFO 2025-08-01 14:41:51,061 middleware 18908 24432 User: docente1
+INFO 2025-08-01 14:41:51,061 middleware 18908 24432 Is authenticated: True
+INFO 2025-08-01 14:41:51,065 middleware 18908 24432 Is AJAX: False
+DEBUG 2025-08-01 14:41:51,066 middleware 18908 24432 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 14:41:51,090 decorators 18908 24432 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 14:41:51,307 middleware 18908 24432 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 14:41:57,724 middleware 18908 24432 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:41:57,726 middleware 18908 24432 Path: /sw.js
+INFO 2025-08-01 14:41:57,727 middleware 18908 24432 URL Name: service_worker
+INFO 2025-08-01 14:41:57,727 middleware 18908 24432 Method: GET
+INFO 2025-08-01 14:41:57,744 middleware 18908 24432 User: docente1
+INFO 2025-08-01 14:41:57,745 middleware 18908 24432 Is authenticated: True
+INFO 2025-08-01 14:41:57,747 middleware 18908 24432 Is AJAX: False
+INFO 2025-08-01 14:42:13,429 middleware 18908 24432 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:42:13,429 middleware 18908 24432 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 14:42:13,429 middleware 18908 24432 URL Name: docente_probar_nivel
+INFO 2025-08-01 14:42:13,430 middleware 18908 24432 Method: GET
+INFO 2025-08-01 14:42:13,436 middleware 18908 24432 User: docente1
+INFO 2025-08-01 14:42:13,438 middleware 18908 24432 Is authenticated: True
+INFO 2025-08-01 14:42:13,438 middleware 18908 24432 Is AJAX: False
+DEBUG 2025-08-01 14:42:13,438 middleware 18908 24432 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 14:42:13,452 decorators 18908 24432 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 14:42:13,570 middleware 18908 24432 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 14:42:18,357 middleware 18908 24432 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:42:18,359 middleware 18908 24432 Path: /sw.js
+INFO 2025-08-01 14:42:18,360 middleware 18908 24432 URL Name: service_worker
+INFO 2025-08-01 14:42:18,361 middleware 18908 24432 Method: GET
+INFO 2025-08-01 14:42:18,370 middleware 18908 24432 User: docente1
+INFO 2025-08-01 14:42:18,375 middleware 18908 24432 Is authenticated: True
+INFO 2025-08-01 14:42:18,375 middleware 18908 24432 Is AJAX: False
+INFO 2025-08-01 14:42:34,491 middleware 18908 24432 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:42:34,491 middleware 18908 24432 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 14:42:34,491 middleware 18908 24432 URL Name: docente_probar_nivel
+INFO 2025-08-01 14:42:34,491 middleware 18908 24432 Method: GET
+INFO 2025-08-01 14:42:34,497 middleware 18908 24432 User: docente1
+INFO 2025-08-01 14:42:34,497 middleware 18908 24432 Is authenticated: True
+INFO 2025-08-01 14:42:34,497 middleware 18908 24432 Is AJAX: False
+DEBUG 2025-08-01 14:42:34,497 middleware 18908 24432 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 14:42:34,517 decorators 18908 24432 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 14:42:34,711 middleware 18908 24432 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 14:42:42,617 middleware 18908 24432 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:42:42,617 middleware 18908 24432 Path: /sw.js
+INFO 2025-08-01 14:42:42,621 middleware 18908 24432 URL Name: service_worker
+INFO 2025-08-01 14:42:42,623 middleware 18908 24432 Method: GET
+INFO 2025-08-01 14:42:42,641 middleware 18908 24432 User: docente1
+INFO 2025-08-01 14:42:42,641 middleware 18908 24432 Is authenticated: True
+INFO 2025-08-01 14:42:42,645 middleware 18908 24432 Is AJAX: False
+INFO 2025-08-01 14:42:45,021 middleware 18908 24432 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:42:45,021 middleware 18908 24432 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 14:42:45,021 middleware 18908 24432 URL Name: docente_probar_nivel
+INFO 2025-08-01 14:42:45,023 middleware 18908 24432 Method: GET
+INFO 2025-08-01 14:42:45,033 middleware 18908 24432 User: docente1
+INFO 2025-08-01 14:42:45,035 middleware 18908 24432 Is authenticated: True
+INFO 2025-08-01 14:42:45,036 middleware 18908 24432 Is AJAX: False
+DEBUG 2025-08-01 14:42:45,037 middleware 18908 24432 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 14:42:45,059 decorators 18908 24432 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 14:42:45,293 middleware 18908 24432 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 14:42:49,530 middleware 18908 24432 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 14:42:49,532 middleware 18908 24432 Path: /sw.js
+INFO 2025-08-01 14:42:49,532 middleware 18908 24432 URL Name: service_worker
+INFO 2025-08-01 14:42:49,532 middleware 18908 24432 Method: GET
+INFO 2025-08-01 14:42:49,540 middleware 18908 24432 User: docente1
+INFO 2025-08-01 14:42:49,542 middleware 18908 24432 Is authenticated: True
+INFO 2025-08-01 14:42:49,542 middleware 18908 24432 Is AJAX: False
+INFO 2025-08-01 15:13:07,810 middleware 18908 26896 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:13:07,812 middleware 18908 26896 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 15:13:07,813 middleware 18908 26896 URL Name: docente_probar_nivel
+INFO 2025-08-01 15:13:07,813 middleware 18908 26896 Method: GET
+INFO 2025-08-01 15:13:07,819 middleware 18908 26896 User: docente1
+INFO 2025-08-01 15:13:07,824 middleware 18908 26896 Is authenticated: True
+INFO 2025-08-01 15:13:07,824 middleware 18908 26896 Is AJAX: False
+DEBUG 2025-08-01 15:13:07,827 middleware 18908 26896 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 15:13:07,851 decorators 18908 26896 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 15:13:08,138 middleware 18908 26896 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 15:13:12,191 middleware 18908 26896 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:13:12,193 middleware 18908 26896 Path: /sw.js
+INFO 2025-08-01 15:13:12,193 middleware 18908 26896 URL Name: service_worker
+INFO 2025-08-01 15:13:12,193 middleware 18908 26896 Method: GET
+INFO 2025-08-01 15:13:12,207 middleware 18908 26896 User: docente1
+INFO 2025-08-01 15:13:12,209 middleware 18908 26896 Is authenticated: True
+INFO 2025-08-01 15:13:12,209 middleware 18908 26896 Is AJAX: False
+INFO 2025-08-01 15:13:19,655 middleware 18908 26896 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:13:19,655 middleware 18908 26896 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 15:13:19,657 middleware 18908 26896 URL Name: docente_probar_nivel
+INFO 2025-08-01 15:13:19,657 middleware 18908 26896 Method: GET
+INFO 2025-08-01 15:13:19,669 middleware 18908 26896 User: docente1
+INFO 2025-08-01 15:13:19,670 middleware 18908 26896 Is authenticated: True
+INFO 2025-08-01 15:13:19,672 middleware 18908 26896 Is AJAX: False
+DEBUG 2025-08-01 15:13:19,672 middleware 18908 26896 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 15:13:19,696 decorators 18908 26896 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 15:13:19,822 middleware 18908 26896 URL no encontrada: /.well-known/appspecific/com.chrome.devtools.json
+INFO 2025-08-01 15:38:54,413 middleware 18908 848 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:38:54,413 middleware 18908 848 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 15:38:54,417 middleware 18908 848 URL Name: docente_probar_nivel
+INFO 2025-08-01 15:38:54,417 middleware 18908 848 Method: GET
+INFO 2025-08-01 15:38:54,431 middleware 18908 848 User: docente1
+INFO 2025-08-01 15:38:54,434 middleware 18908 848 Is authenticated: True
+INFO 2025-08-01 15:38:54,437 middleware 18908 848 Is AJAX: False
+DEBUG 2025-08-01 15:38:54,438 middleware 18908 848 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 15:38:54,482 decorators 18908 848 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 15:38:54,709 middleware 18908 848 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 15:38:58,427 middleware 18908 848 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:38:58,429 middleware 18908 848 Path: /sw.js
+INFO 2025-08-01 15:38:58,429 middleware 18908 848 URL Name: service_worker
+INFO 2025-08-01 15:38:58,432 middleware 18908 848 Method: GET
+INFO 2025-08-01 15:38:58,446 middleware 18908 848 User: docente1
+INFO 2025-08-01 15:38:58,449 middleware 18908 848 Is authenticated: True
+INFO 2025-08-01 15:38:58,449 middleware 18908 848 Is AJAX: False
+INFO 2025-08-01 15:39:16,823 middleware 18908 848 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:39:16,823 middleware 18908 848 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 15:39:16,831 middleware 18908 848 URL Name: docente_probar_nivel
+INFO 2025-08-01 15:39:16,832 middleware 18908 848 Method: GET
+INFO 2025-08-01 15:39:16,839 middleware 18908 848 User: docente1
+INFO 2025-08-01 15:39:16,839 middleware 18908 848 Is authenticated: True
+INFO 2025-08-01 15:39:16,839 middleware 18908 848 Is AJAX: False
+DEBUG 2025-08-01 15:39:16,839 middleware 18908 848 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 15:39:16,863 decorators 18908 848 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 15:39:17,076 middleware 18908 848 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 15:39:21,957 middleware 18908 848 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:39:21,957 middleware 18908 848 Path: /sw.js
+INFO 2025-08-01 15:39:21,959 middleware 18908 848 URL Name: service_worker
+INFO 2025-08-01 15:39:21,959 middleware 18908 848 Method: GET
+INFO 2025-08-01 15:39:21,963 middleware 18908 848 User: docente1
+INFO 2025-08-01 15:39:21,963 middleware 18908 848 Is authenticated: True
+INFO 2025-08-01 15:39:21,963 middleware 18908 848 Is AJAX: False
+INFO 2025-08-01 15:39:41,737 middleware 18908 848 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:39:41,738 middleware 18908 848 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 15:39:41,738 middleware 18908 848 URL Name: docente_probar_nivel
+INFO 2025-08-01 15:39:41,738 middleware 18908 848 Method: GET
+INFO 2025-08-01 15:39:41,749 middleware 18908 848 User: docente1
+INFO 2025-08-01 15:39:41,751 middleware 18908 848 Is authenticated: True
+INFO 2025-08-01 15:39:41,751 middleware 18908 848 Is AJAX: False
+DEBUG 2025-08-01 15:39:41,751 middleware 18908 848 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 15:39:41,772 decorators 18908 848 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 15:39:41,966 middleware 18908 848 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 15:39:46,513 middleware 18908 848 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:39:46,513 middleware 18908 848 Path: /sw.js
+INFO 2025-08-01 15:39:46,513 middleware 18908 848 URL Name: service_worker
+INFO 2025-08-01 15:39:46,513 middleware 18908 848 Method: GET
+INFO 2025-08-01 15:39:46,524 middleware 18908 848 User: docente1
+INFO 2025-08-01 15:39:46,525 middleware 18908 848 Is authenticated: True
+INFO 2025-08-01 15:39:46,525 middleware 18908 848 Is AJAX: False
+INFO 2025-08-01 15:40:10,507 middleware 18908 848 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:40:10,507 middleware 18908 848 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 15:40:10,509 middleware 18908 848 URL Name: docente_probar_nivel
+INFO 2025-08-01 15:40:10,509 middleware 18908 848 Method: GET
+INFO 2025-08-01 15:40:10,519 middleware 18908 848 User: docente1
+INFO 2025-08-01 15:40:10,520 middleware 18908 848 Is authenticated: True
+INFO 2025-08-01 15:40:10,520 middleware 18908 848 Is AJAX: False
+DEBUG 2025-08-01 15:40:10,522 middleware 18908 848 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 15:40:10,542 decorators 18908 848 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 15:40:10,708 middleware 18908 848 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 15:40:13,926 middleware 18908 848 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:40:13,926 middleware 18908 848 Path: /sw.js
+INFO 2025-08-01 15:40:13,932 middleware 18908 848 URL Name: service_worker
+INFO 2025-08-01 15:40:13,932 middleware 18908 848 Method: GET
+INFO 2025-08-01 15:40:13,940 middleware 18908 848 User: docente1
+INFO 2025-08-01 15:40:13,942 middleware 18908 848 Is authenticated: True
+INFO 2025-08-01 15:40:13,942 middleware 18908 848 Is AJAX: False
+INFO 2025-08-01 15:46:33,901 middleware 18908 21112 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:46:33,901 middleware 18908 21112 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 15:46:33,901 middleware 18908 21112 URL Name: docente_probar_nivel
+INFO 2025-08-01 15:46:33,901 middleware 18908 21112 Method: GET
+INFO 2025-08-01 15:46:33,909 middleware 18908 21112 User: docente1
+INFO 2025-08-01 15:46:33,911 middleware 18908 21112 Is authenticated: True
+INFO 2025-08-01 15:46:33,911 middleware 18908 21112 Is AJAX: False
+DEBUG 2025-08-01 15:46:33,911 middleware 18908 21112 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 15:46:33,934 decorators 18908 21112 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 15:46:34,140 middleware 18908 20400 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 15:46:34,968 middleware 18908 16148 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:46:34,970 middleware 18908 16148 Path: /manifest.json
+INFO 2025-08-01 15:46:34,970 middleware 18908 16148 URL Name: manifest
+INFO 2025-08-01 15:46:34,970 middleware 18908 16148 Method: GET
+INFO 2025-08-01 15:46:34,970 middleware 18908 16148 User: AnonymousUser
+INFO 2025-08-01 15:46:34,970 middleware 18908 16148 Is authenticated: False
+INFO 2025-08-01 15:46:34,970 middleware 18908 16148 Is AJAX: False
+INFO 2025-08-01 15:47:09,732 middleware 18908 26592 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:47:09,732 middleware 18908 26592 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 15:47:09,732 middleware 18908 26592 URL Name: docente_probar_nivel
+INFO 2025-08-01 15:47:09,732 middleware 18908 26592 Method: GET
+INFO 2025-08-01 15:47:09,732 middleware 18908 26592 User: docente1
+INFO 2025-08-01 15:47:09,742 middleware 18908 26592 Is authenticated: True
+INFO 2025-08-01 15:47:09,742 middleware 18908 26592 Is AJAX: False
+DEBUG 2025-08-01 15:47:09,744 middleware 18908 26592 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 15:47:09,766 decorators 18908 26592 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 15:47:09,907 middleware 18908 26592 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 15:47:14,639 middleware 18908 23188 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:47:14,642 middleware 18908 23188 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 15:47:14,644 middleware 18908 23188 URL Name: docente_probar_nivel
+INFO 2025-08-01 15:47:14,644 middleware 18908 23188 Method: GET
+INFO 2025-08-01 15:47:14,659 middleware 18908 23188 User: docente1
+INFO 2025-08-01 15:47:14,659 middleware 18908 23188 Is authenticated: True
+INFO 2025-08-01 15:47:14,662 middleware 18908 23188 Is AJAX: False
+DEBUG 2025-08-01 15:47:14,662 middleware 18908 23188 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 15:47:14,689 decorators 18908 23188 Docente acceso: docente1 a docente_probar_nivel
+INFO 2025-08-01 15:47:14,763 middleware 18908 28592 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:47:14,767 middleware 18908 28592 Path: /sw.js
+INFO 2025-08-01 15:47:14,767 middleware 18908 28592 URL Name: service_worker
+INFO 2025-08-01 15:47:14,767 middleware 18908 28592 Method: GET
+INFO 2025-08-01 15:47:14,786 middleware 18908 28592 User: docente1
+INFO 2025-08-01 15:47:14,786 middleware 18908 28592 Is authenticated: True
+INFO 2025-08-01 15:47:14,786 middleware 18908 28592 Is AJAX: False
+WARNING 2025-08-01 15:47:14,915 middleware 18908 26836 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 15:47:15,387 middleware 18908 16148 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:47:15,389 middleware 18908 16148 Path: /manifest.json
+INFO 2025-08-01 15:47:15,389 middleware 18908 16148 URL Name: manifest
+INFO 2025-08-01 15:47:15,393 middleware 18908 16148 Method: GET
+INFO 2025-08-01 15:47:15,394 middleware 18908 16148 User: AnonymousUser
+INFO 2025-08-01 15:47:15,395 middleware 18908 16148 Is authenticated: False
+INFO 2025-08-01 15:47:15,397 middleware 18908 16148 Is AJAX: False
+INFO 2025-08-01 15:48:02,850 middleware 18908 24900 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:48:02,850 middleware 18908 24900 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 15:48:02,852 middleware 18908 24900 URL Name: docente_probar_nivel
+INFO 2025-08-01 15:48:02,852 middleware 18908 24900 Method: GET
+INFO 2025-08-01 15:48:02,865 middleware 18908 24900 User: docente1
+INFO 2025-08-01 15:48:02,865 middleware 18908 24900 Is authenticated: True
+INFO 2025-08-01 15:48:02,867 middleware 18908 24900 Is AJAX: False
+DEBUG 2025-08-01 15:48:02,869 middleware 18908 24900 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 15:48:02,900 decorators 18908 24900 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 15:48:03,066 middleware 18908 24900 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 15:48:05,809 middleware 18908 28592 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:48:05,809 middleware 18908 28592 Path: /sw.js
+INFO 2025-08-01 15:48:05,809 middleware 18908 28592 URL Name: service_worker
+INFO 2025-08-01 15:48:05,816 middleware 18908 28592 Method: GET
+INFO 2025-08-01 15:48:05,824 middleware 18908 28592 User: docente1
+INFO 2025-08-01 15:48:05,825 middleware 18908 28592 Is authenticated: True
+INFO 2025-08-01 15:48:05,825 middleware 18908 28592 Is AJAX: False
+INFO 2025-08-01 15:50:27,333 middleware 18908 28592 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:50:27,333 middleware 18908 28592 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 15:50:27,333 middleware 18908 28592 URL Name: docente_probar_nivel
+INFO 2025-08-01 15:50:27,333 middleware 18908 28592 Method: GET
+INFO 2025-08-01 15:50:27,348 middleware 18908 28592 User: docente1
+INFO 2025-08-01 15:50:27,349 middleware 18908 28592 Is authenticated: True
+INFO 2025-08-01 15:50:27,350 middleware 18908 28592 Is AJAX: False
+DEBUG 2025-08-01 15:50:27,350 middleware 18908 28592 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 15:50:27,366 decorators 18908 28592 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 15:50:27,470 middleware 18908 28592 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 15:50:29,917 middleware 18908 28592 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:50:29,917 middleware 18908 28592 Path: /sw.js
+INFO 2025-08-01 15:50:29,918 middleware 18908 28592 URL Name: service_worker
+INFO 2025-08-01 15:50:29,918 middleware 18908 28592 Method: GET
+INFO 2025-08-01 15:50:29,923 middleware 18908 28592 User: docente1
+INFO 2025-08-01 15:50:29,924 middleware 18908 28592 Is authenticated: True
+INFO 2025-08-01 15:50:29,924 middleware 18908 28592 Is AJAX: False
+INFO 2025-08-01 15:52:59,788 middleware 18908 28592 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:52:59,788 middleware 18908 28592 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 15:52:59,788 middleware 18908 28592 URL Name: docente_probar_nivel
+INFO 2025-08-01 15:52:59,788 middleware 18908 28592 Method: GET
+INFO 2025-08-01 15:52:59,797 middleware 18908 28592 User: docente1
+INFO 2025-08-01 15:52:59,797 middleware 18908 28592 Is authenticated: True
+INFO 2025-08-01 15:52:59,800 middleware 18908 28592 Is AJAX: False
+DEBUG 2025-08-01 15:52:59,800 middleware 18908 28592 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 15:52:59,824 decorators 18908 28592 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 15:52:59,963 middleware 18908 28592 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 15:53:05,068 middleware 18908 28592 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:53:05,069 middleware 18908 28592 Path: /sw.js
+INFO 2025-08-01 15:53:05,069 middleware 18908 28592 URL Name: service_worker
+INFO 2025-08-01 15:53:05,069 middleware 18908 28592 Method: GET
+INFO 2025-08-01 15:53:05,078 middleware 18908 28592 User: docente1
+INFO 2025-08-01 15:53:05,078 middleware 18908 28592 Is authenticated: True
+INFO 2025-08-01 15:53:05,079 middleware 18908 28592 Is AJAX: False
+INFO 2025-08-01 15:56:41,866 middleware 18908 28592 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:56:41,866 middleware 18908 28592 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 15:56:41,866 middleware 18908 28592 URL Name: docente_probar_nivel
+INFO 2025-08-01 15:56:41,866 middleware 18908 28592 Method: GET
+INFO 2025-08-01 15:56:41,876 middleware 18908 28592 User: docente1
+INFO 2025-08-01 15:56:41,878 middleware 18908 28592 Is authenticated: True
+INFO 2025-08-01 15:56:41,878 middleware 18908 28592 Is AJAX: False
+DEBUG 2025-08-01 15:56:41,878 middleware 18908 28592 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 15:56:41,897 decorators 18908 28592 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 15:56:42,063 middleware 18908 28592 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 15:56:47,221 middleware 18908 28592 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:56:47,221 middleware 18908 28592 Path: /sw.js
+INFO 2025-08-01 15:56:47,221 middleware 18908 28592 URL Name: service_worker
+INFO 2025-08-01 15:56:47,221 middleware 18908 28592 Method: GET
+INFO 2025-08-01 15:56:47,237 middleware 18908 28592 User: docente1
+INFO 2025-08-01 15:56:47,238 middleware 18908 28592 Is authenticated: True
+INFO 2025-08-01 15:56:47,240 middleware 18908 28592 Is AJAX: False
+INFO 2025-08-01 15:58:15,958 middleware 18908 28592 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:58:15,958 middleware 18908 28592 Path: /docente/modulo/1/niveles/
+INFO 2025-08-01 15:58:15,962 middleware 18908 28592 URL Name: docente_ver_niveles_modulo
+INFO 2025-08-01 15:58:15,962 middleware 18908 28592 Method: GET
+INFO 2025-08-01 15:58:15,972 middleware 18908 28592 User: docente1
+INFO 2025-08-01 15:58:15,974 middleware 18908 28592 Is authenticated: True
+INFO 2025-08-01 15:58:15,974 middleware 18908 28592 Is AJAX: False
+DEBUG 2025-08-01 15:58:15,974 middleware 18908 28592 URL docente_ver_niveles_modulo no requiere protección específica
+DEBUG 2025-08-01 15:58:15,997 decorators 18908 28592 Docente acceso: docente1 a docente_ver_niveles_modulo
+WARNING 2025-08-01 15:58:16,128 middleware 18908 28592 URL no encontrada: /docente/modulo/1/niveles/None
+INFO 2025-08-01 15:58:18,440 middleware 18908 28592 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:58:18,440 middleware 18908 28592 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 15:58:18,440 middleware 18908 28592 URL Name: docente_probar_nivel
+INFO 2025-08-01 15:58:18,445 middleware 18908 28592 Method: GET
+INFO 2025-08-01 15:58:18,448 middleware 18908 28592 User: docente1
+INFO 2025-08-01 15:58:18,456 middleware 18908 28592 Is authenticated: True
+INFO 2025-08-01 15:58:18,456 middleware 18908 28592 Is AJAX: False
+DEBUG 2025-08-01 15:58:18,456 middleware 18908 28592 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 15:58:18,473 decorators 18908 28592 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 15:58:18,595 middleware 18908 28592 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 15:58:21,070 middleware 18908 28592 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:58:21,070 middleware 18908 28592 Path: /sw.js
+INFO 2025-08-01 15:58:21,070 middleware 18908 28592 URL Name: service_worker
+INFO 2025-08-01 15:58:21,075 middleware 18908 28592 Method: GET
+INFO 2025-08-01 15:58:21,085 middleware 18908 28592 User: docente1
+INFO 2025-08-01 15:58:21,087 middleware 18908 28592 Is authenticated: True
+INFO 2025-08-01 15:58:21,087 middleware 18908 28592 Is AJAX: False
+INFO 2025-08-01 15:58:42,429 middleware 18908 28592 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:58:42,430 middleware 18908 28592 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 15:58:42,430 middleware 18908 28592 URL Name: docente_probar_nivel
+INFO 2025-08-01 15:58:42,430 middleware 18908 28592 Method: GET
+INFO 2025-08-01 15:58:42,440 middleware 18908 28592 User: docente1
+INFO 2025-08-01 15:58:42,440 middleware 18908 28592 Is authenticated: True
+INFO 2025-08-01 15:58:42,440 middleware 18908 28592 Is AJAX: False
+DEBUG 2025-08-01 15:58:42,440 middleware 18908 28592 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 15:58:42,482 decorators 18908 28592 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 15:58:42,665 middleware 18908 28592 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 15:58:43,387 middleware 18908 25380 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:58:43,389 middleware 18908 25380 Path: /manifest.json
+INFO 2025-08-01 15:58:43,389 middleware 18908 25380 URL Name: manifest
+INFO 2025-08-01 15:58:43,391 middleware 18908 25380 Method: GET
+INFO 2025-08-01 15:58:43,391 middleware 18908 25380 User: AnonymousUser
+INFO 2025-08-01 15:58:43,391 middleware 18908 25380 Is authenticated: False
+INFO 2025-08-01 15:58:43,391 middleware 18908 25380 Is AJAX: False
+INFO 2025-08-01 15:59:32,764 middleware 18908 28592 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:59:32,766 middleware 18908 28592 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 15:59:32,766 middleware 18908 28592 URL Name: docente_probar_nivel
+INFO 2025-08-01 15:59:32,766 middleware 18908 28592 Method: GET
+INFO 2025-08-01 15:59:32,773 middleware 18908 28592 User: docente1
+INFO 2025-08-01 15:59:32,773 middleware 18908 28592 Is authenticated: True
+INFO 2025-08-01 15:59:32,773 middleware 18908 28592 Is AJAX: False
+DEBUG 2025-08-01 15:59:32,773 middleware 18908 28592 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 15:59:32,792 decorators 18908 28592 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 15:59:32,960 middleware 18908 28592 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 15:59:35,890 middleware 18908 28592 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 15:59:35,891 middleware 18908 28592 Path: /sw.js
+INFO 2025-08-01 15:59:35,891 middleware 18908 28592 URL Name: service_worker
+INFO 2025-08-01 15:59:35,892 middleware 18908 28592 Method: GET
+INFO 2025-08-01 15:59:35,901 middleware 18908 28592 User: docente1
+INFO 2025-08-01 15:59:35,902 middleware 18908 28592 Is authenticated: True
+INFO 2025-08-01 15:59:35,902 middleware 18908 28592 Is AJAX: False
+INFO 2025-08-01 16:01:20,824 middleware 18908 28592 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:01:20,824 middleware 18908 28592 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 16:01:20,824 middleware 18908 28592 URL Name: docente_probar_nivel
+INFO 2025-08-01 16:01:20,824 middleware 18908 28592 Method: GET
+INFO 2025-08-01 16:01:20,835 middleware 18908 28592 User: docente1
+INFO 2025-08-01 16:01:20,835 middleware 18908 28592 Is authenticated: True
+INFO 2025-08-01 16:01:20,835 middleware 18908 28592 Is AJAX: False
+DEBUG 2025-08-01 16:01:20,835 middleware 18908 28592 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 16:01:20,857 decorators 18908 28592 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 16:01:21,010 middleware 18908 28592 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 16:01:25,972 middleware 18908 28592 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:01:25,975 middleware 18908 28592 Path: /sw.js
+INFO 2025-08-01 16:01:25,975 middleware 18908 28592 URL Name: service_worker
+INFO 2025-08-01 16:01:25,975 middleware 18908 28592 Method: GET
+INFO 2025-08-01 16:01:25,988 middleware 18908 28592 User: docente1
+INFO 2025-08-01 16:01:25,988 middleware 18908 28592 Is authenticated: True
+INFO 2025-08-01 16:01:25,988 middleware 18908 28592 Is AJAX: False
+INFO 2025-08-01 16:11:05,928 middleware 18908 28500 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:11:05,930 middleware 18908 28500 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 16:11:05,930 middleware 18908 28500 URL Name: docente_probar_nivel
+INFO 2025-08-01 16:11:05,930 middleware 18908 28500 Method: GET
+INFO 2025-08-01 16:11:05,936 middleware 18908 28500 User: docente1
+INFO 2025-08-01 16:11:05,936 middleware 18908 28500 Is authenticated: True
+INFO 2025-08-01 16:11:05,936 middleware 18908 28500 Is AJAX: False
+DEBUG 2025-08-01 16:11:05,944 middleware 18908 28500 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 16:11:05,965 decorators 18908 28500 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 16:11:06,148 middleware 18908 28500 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 16:11:11,359 middleware 18908 28500 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:11:11,359 middleware 18908 28500 Path: /sw.js
+INFO 2025-08-01 16:11:11,359 middleware 18908 28500 URL Name: service_worker
+INFO 2025-08-01 16:11:11,362 middleware 18908 28500 Method: GET
+INFO 2025-08-01 16:11:11,372 middleware 18908 28500 User: docente1
+INFO 2025-08-01 16:11:11,376 middleware 18908 28500 Is authenticated: True
+INFO 2025-08-01 16:11:11,377 middleware 18908 28500 Is AJAX: False
+INFO 2025-08-01 16:11:36,142 middleware 18908 28500 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:11:36,144 middleware 18908 28500 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 16:11:36,145 middleware 18908 28500 URL Name: docente_probar_nivel
+INFO 2025-08-01 16:11:36,145 middleware 18908 28500 Method: GET
+INFO 2025-08-01 16:11:36,147 middleware 18908 28500 User: docente1
+INFO 2025-08-01 16:11:36,152 middleware 18908 28500 Is authenticated: True
+INFO 2025-08-01 16:11:36,152 middleware 18908 28500 Is AJAX: False
+DEBUG 2025-08-01 16:11:36,153 middleware 18908 28500 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 16:11:36,164 decorators 18908 28500 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 16:11:36,277 middleware 18908 28500 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 16:11:39,341 middleware 18908 28500 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:11:39,343 middleware 18908 28500 Path: /sw.js
+INFO 2025-08-01 16:11:39,343 middleware 18908 28500 URL Name: service_worker
+INFO 2025-08-01 16:11:39,343 middleware 18908 28500 Method: GET
+INFO 2025-08-01 16:11:39,349 middleware 18908 28500 User: docente1
+INFO 2025-08-01 16:11:39,349 middleware 18908 28500 Is authenticated: True
+INFO 2025-08-01 16:11:39,350 middleware 18908 28500 Is AJAX: False
+INFO 2025-08-01 16:14:39,367 middleware 18908 28500 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:14:39,368 middleware 18908 28500 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 16:14:39,370 middleware 18908 28500 URL Name: docente_probar_nivel
+INFO 2025-08-01 16:14:39,372 middleware 18908 28500 Method: GET
+INFO 2025-08-01 16:14:39,386 middleware 18908 28500 User: docente1
+INFO 2025-08-01 16:14:39,386 middleware 18908 28500 Is authenticated: True
+INFO 2025-08-01 16:14:39,388 middleware 18908 28500 Is AJAX: False
+DEBUG 2025-08-01 16:14:39,389 middleware 18908 28500 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 16:14:39,420 decorators 18908 28500 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 16:14:39,712 middleware 18908 28500 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 16:14:45,888 middleware 18908 28500 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:14:45,889 middleware 18908 28500 Path: /sw.js
+INFO 2025-08-01 16:14:45,890 middleware 18908 28500 URL Name: service_worker
+INFO 2025-08-01 16:14:45,891 middleware 18908 28500 Method: GET
+INFO 2025-08-01 16:14:45,903 middleware 18908 28500 User: docente1
+INFO 2025-08-01 16:14:45,905 middleware 18908 28500 Is authenticated: True
+INFO 2025-08-01 16:14:45,906 middleware 18908 28500 Is AJAX: False
+INFO 2025-08-01 16:15:11,024 middleware 18908 28500 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:15:11,025 middleware 18908 28500 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 16:15:11,026 middleware 18908 28500 URL Name: docente_probar_nivel
+INFO 2025-08-01 16:15:11,028 middleware 18908 28500 Method: GET
+INFO 2025-08-01 16:15:11,041 middleware 18908 28500 User: docente1
+INFO 2025-08-01 16:15:11,042 middleware 18908 28500 Is authenticated: True
+INFO 2025-08-01 16:15:11,043 middleware 18908 28500 Is AJAX: False
+DEBUG 2025-08-01 16:15:11,044 middleware 18908 28500 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 16:15:11,066 decorators 18908 28500 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 16:15:11,340 middleware 18908 28500 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 16:15:15,938 middleware 18908 28500 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:15:15,939 middleware 18908 28500 Path: /sw.js
+INFO 2025-08-01 16:15:15,941 middleware 18908 28500 URL Name: service_worker
+INFO 2025-08-01 16:15:15,943 middleware 18908 28500 Method: GET
+INFO 2025-08-01 16:15:15,955 middleware 18908 28500 User: docente1
+INFO 2025-08-01 16:15:15,956 middleware 18908 28500 Is authenticated: True
+INFO 2025-08-01 16:15:15,957 middleware 18908 28500 Is AJAX: False
+INFO 2025-08-01 16:16:13,331 middleware 18908 28500 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:16:13,331 middleware 18908 28500 Path: /docente/modulo/1/niveles/
+INFO 2025-08-01 16:16:13,333 middleware 18908 28500 URL Name: docente_ver_niveles_modulo
+INFO 2025-08-01 16:16:13,333 middleware 18908 28500 Method: GET
+INFO 2025-08-01 16:16:13,340 middleware 18908 28500 User: docente1
+INFO 2025-08-01 16:16:13,341 middleware 18908 28500 Is authenticated: True
+INFO 2025-08-01 16:16:13,342 middleware 18908 28500 Is AJAX: False
+DEBUG 2025-08-01 16:16:13,343 middleware 18908 28500 URL docente_ver_niveles_modulo no requiere protección específica
+DEBUG 2025-08-01 16:16:13,356 decorators 18908 28500 Docente acceso: docente1 a docente_ver_niveles_modulo
+WARNING 2025-08-01 16:16:13,469 middleware 18908 28500 URL no encontrada: /docente/modulo/1/niveles/None
+INFO 2025-08-01 16:16:16,290 middleware 18908 28500 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:16:16,290 middleware 18908 28500 Path: /docente/nivel/2/probar/
+INFO 2025-08-01 16:16:16,291 middleware 18908 28500 URL Name: docente_probar_nivel
+INFO 2025-08-01 16:16:16,291 middleware 18908 28500 Method: GET
+INFO 2025-08-01 16:16:16,297 middleware 18908 28500 User: docente1
+INFO 2025-08-01 16:16:16,298 middleware 18908 28500 Is authenticated: True
+INFO 2025-08-01 16:16:16,298 middleware 18908 28500 Is AJAX: False
+DEBUG 2025-08-01 16:16:16,298 middleware 18908 28500 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 16:16:16,306 decorators 18908 28500 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 16:16:16,372 middleware 18908 28500 URL no encontrada: /docente/nivel/2/probar/None
+INFO 2025-08-01 16:16:16,617 middleware 18908 28500 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:16:16,617 middleware 18908 28500 Path: /sw.js
+INFO 2025-08-01 16:16:16,618 middleware 18908 28500 URL Name: service_worker
+INFO 2025-08-01 16:16:16,618 middleware 18908 28500 Method: GET
+INFO 2025-08-01 16:16:16,624 middleware 18908 28500 User: docente1
+INFO 2025-08-01 16:16:16,625 middleware 18908 28500 Is authenticated: True
+INFO 2025-08-01 16:16:16,625 middleware 18908 28500 Is AJAX: False
+INFO 2025-08-01 16:16:19,513 middleware 18908 28500 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:16:19,513 middleware 18908 28500 Path: /sw.js
+INFO 2025-08-01 16:16:19,520 middleware 18908 28500 URL Name: service_worker
+INFO 2025-08-01 16:16:19,520 middleware 18908 28500 Method: GET
+INFO 2025-08-01 16:16:19,530 middleware 18908 28500 User: docente1
+INFO 2025-08-01 16:16:19,531 middleware 18908 28500 Is authenticated: True
+INFO 2025-08-01 16:16:19,532 middleware 18908 28500 Is AJAX: False
+INFO 2025-08-01 16:26:42,053 middleware 18908 10836 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:26:42,054 middleware 18908 10836 Path: /docente/nivel/2/probar/
+INFO 2025-08-01 16:26:42,055 middleware 18908 10836 URL Name: docente_probar_nivel
+INFO 2025-08-01 16:26:42,056 middleware 18908 10836 Method: GET
+INFO 2025-08-01 16:26:42,067 middleware 18908 10836 User: docente1
+INFO 2025-08-01 16:26:42,068 middleware 18908 10836 Is authenticated: True
+INFO 2025-08-01 16:26:42,069 middleware 18908 10836 Is AJAX: False
+DEBUG 2025-08-01 16:26:42,070 middleware 18908 10836 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 16:26:42,098 decorators 18908 10836 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 16:26:42,270 middleware 18908 10836 URL no encontrada: /docente/nivel/2/probar/None
+INFO 2025-08-01 16:26:55,011 middleware 18908 10836 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:26:55,012 middleware 18908 10836 Path: /sw.js
+INFO 2025-08-01 16:26:55,013 middleware 18908 10836 URL Name: service_worker
+INFO 2025-08-01 16:26:55,013 middleware 18908 10836 Method: GET
+INFO 2025-08-01 16:26:55,022 middleware 18908 10836 User: docente1
+INFO 2025-08-01 16:26:55,023 middleware 18908 10836 Is authenticated: True
+INFO 2025-08-01 16:26:55,023 middleware 18908 10836 Is AJAX: False
+INFO 2025-08-01 16:28:16,531 middleware 18908 10836 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:28:16,532 middleware 18908 10836 Path: /docente/nivel/2/probar/
+INFO 2025-08-01 16:28:16,534 middleware 18908 10836 URL Name: docente_probar_nivel
+INFO 2025-08-01 16:28:16,535 middleware 18908 10836 Method: GET
+INFO 2025-08-01 16:28:16,555 middleware 18908 10836 User: docente1
+INFO 2025-08-01 16:28:16,557 middleware 18908 10836 Is authenticated: True
+INFO 2025-08-01 16:28:16,562 middleware 18908 10836 Is AJAX: False
+DEBUG 2025-08-01 16:28:16,564 middleware 18908 10836 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 16:28:16,672 decorators 18908 10836 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 16:28:16,951 middleware 18908 10836 URL no encontrada: /docente/nivel/2/probar/None
+INFO 2025-08-01 16:28:25,734 middleware 18908 10836 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:28:25,735 middleware 18908 10836 Path: /sw.js
+INFO 2025-08-01 16:28:25,736 middleware 18908 10836 URL Name: service_worker
+INFO 2025-08-01 16:28:25,736 middleware 18908 10836 Method: GET
+INFO 2025-08-01 16:28:25,746 middleware 18908 10836 User: docente1
+INFO 2025-08-01 16:28:25,746 middleware 18908 10836 Is authenticated: True
+INFO 2025-08-01 16:28:25,747 middleware 18908 10836 Is AJAX: False
+INFO 2025-08-01 16:28:53,171 middleware 18908 10836 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:28:53,173 middleware 18908 10836 Path: /docente/nivel/2/probar/
+INFO 2025-08-01 16:28:53,174 middleware 18908 10836 URL Name: docente_probar_nivel
+INFO 2025-08-01 16:28:53,175 middleware 18908 10836 Method: GET
+INFO 2025-08-01 16:28:53,189 middleware 18908 10836 User: docente1
+INFO 2025-08-01 16:28:53,191 middleware 18908 10836 Is authenticated: True
+INFO 2025-08-01 16:28:53,194 middleware 18908 10836 Is AJAX: False
+DEBUG 2025-08-01 16:28:53,199 middleware 18908 10836 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 16:28:53,248 decorators 18908 10836 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 16:28:53,786 middleware 18908 10836 URL no encontrada: /docente/nivel/2/probar/None
+INFO 2025-08-01 16:29:02,680 middleware 18908 10836 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:29:02,680 middleware 18908 10836 Path: /sw.js
+INFO 2025-08-01 16:29:02,680 middleware 18908 10836 URL Name: service_worker
+INFO 2025-08-01 16:29:02,680 middleware 18908 10836 Method: GET
+INFO 2025-08-01 16:29:02,680 middleware 18908 10836 User: docente1
+INFO 2025-08-01 16:29:02,680 middleware 18908 10836 Is authenticated: True
+INFO 2025-08-01 16:29:02,680 middleware 18908 10836 Is AJAX: False
+INFO 2025-08-01 16:31:23,562 middleware 18908 10836 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:31:23,562 middleware 18908 10836 Path: /docente/nivel/2/probar/
+INFO 2025-08-01 16:31:23,562 middleware 18908 10836 URL Name: docente_probar_nivel
+INFO 2025-08-01 16:31:23,562 middleware 18908 10836 Method: GET
+INFO 2025-08-01 16:31:23,575 middleware 18908 10836 User: docente1
+INFO 2025-08-01 16:31:23,576 middleware 18908 10836 Is authenticated: True
+INFO 2025-08-01 16:31:23,577 middleware 18908 10836 Is AJAX: False
+DEBUG 2025-08-01 16:31:23,578 middleware 18908 10836 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 16:31:23,604 decorators 18908 10836 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 16:31:23,891 middleware 18908 10836 URL no encontrada: /docente/nivel/2/probar/None
+INFO 2025-08-01 16:31:32,636 middleware 18908 23136 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:31:32,642 middleware 18908 23136 Path: /sw.js
+INFO 2025-08-01 16:31:32,642 middleware 18908 23136 URL Name: service_worker
+INFO 2025-08-01 16:31:32,642 middleware 18908 23136 Method: GET
+INFO 2025-08-01 16:31:32,653 middleware 18908 23136 User: docente1
+INFO 2025-08-01 16:31:32,654 middleware 18908 23136 Is authenticated: True
+INFO 2025-08-01 16:31:32,655 middleware 18908 23136 Is AJAX: False
+INFO 2025-08-01 16:34:25,342 middleware 18908 27872 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:34:25,342 middleware 18908 27872 Path: /docente/nivel/2/probar/
+INFO 2025-08-01 16:34:25,342 middleware 18908 27872 URL Name: docente_probar_nivel
+INFO 2025-08-01 16:34:25,342 middleware 18908 27872 Method: GET
+INFO 2025-08-01 16:34:25,355 middleware 18908 27872 User: docente1
+INFO 2025-08-01 16:34:25,357 middleware 18908 27872 Is authenticated: True
+INFO 2025-08-01 16:34:25,358 middleware 18908 27872 Is AJAX: False
+DEBUG 2025-08-01 16:34:25,358 middleware 18908 27872 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 16:34:25,380 decorators 18908 27872 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 16:34:25,589 middleware 18908 27872 URL no encontrada: /docente/nivel/2/probar/None
+INFO 2025-08-01 16:34:34,661 middleware 18908 24224 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:34:34,661 middleware 18908 24224 Path: /sw.js
+INFO 2025-08-01 16:34:34,661 middleware 18908 24224 URL Name: service_worker
+INFO 2025-08-01 16:34:34,664 middleware 18908 24224 Method: GET
+INFO 2025-08-01 16:34:34,679 middleware 18908 24224 User: docente1
+INFO 2025-08-01 16:34:34,681 middleware 18908 24224 Is authenticated: True
+INFO 2025-08-01 16:34:34,682 middleware 18908 24224 Is AJAX: False
+INFO 2025-08-01 16:36:28,402 middleware 18908 24224 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:36:28,402 middleware 18908 24224 Path: /docente/nivel/2/probar/
+INFO 2025-08-01 16:36:28,402 middleware 18908 24224 URL Name: docente_probar_nivel
+INFO 2025-08-01 16:36:28,406 middleware 18908 24224 Method: GET
+INFO 2025-08-01 16:36:28,414 middleware 18908 24224 User: docente1
+INFO 2025-08-01 16:36:28,416 middleware 18908 24224 Is authenticated: True
+INFO 2025-08-01 16:36:28,416 middleware 18908 24224 Is AJAX: False
+DEBUG 2025-08-01 16:36:28,417 middleware 18908 24224 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 16:36:28,434 decorators 18908 24224 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 16:36:28,592 middleware 18908 24224 URL no encontrada: /docente/nivel/2/probar/None
+INFO 2025-08-01 16:36:36,811 middleware 18908 18580 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:36:36,812 middleware 18908 18580 Path: /sw.js
+INFO 2025-08-01 16:36:36,812 middleware 18908 18580 URL Name: service_worker
+INFO 2025-08-01 16:36:36,812 middleware 18908 18580 Method: GET
+INFO 2025-08-01 16:36:36,826 middleware 18908 18580 User: docente1
+INFO 2025-08-01 16:36:36,826 middleware 18908 18580 Is authenticated: True
+INFO 2025-08-01 16:36:36,827 middleware 18908 18580 Is AJAX: False
+INFO 2025-08-01 16:37:47,257 middleware 18908 18580 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:37:47,262 middleware 18908 18580 Path: /docente/nivel/2/probar/
+INFO 2025-08-01 16:37:47,262 middleware 18908 18580 URL Name: docente_probar_nivel
+INFO 2025-08-01 16:37:47,262 middleware 18908 18580 Method: GET
+INFO 2025-08-01 16:37:47,277 middleware 18908 18580 User: docente1
+INFO 2025-08-01 16:37:47,278 middleware 18908 18580 Is authenticated: True
+INFO 2025-08-01 16:37:47,281 middleware 18908 18580 Is AJAX: False
+DEBUG 2025-08-01 16:37:47,283 middleware 18908 18580 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 16:37:47,303 decorators 18908 18580 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 16:37:47,481 middleware 18908 18580 URL no encontrada: /docente/nivel/2/probar/None
+INFO 2025-08-01 16:37:55,998 middleware 18908 27644 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:37:55,998 middleware 18908 27644 Path: /sw.js
+INFO 2025-08-01 16:37:55,998 middleware 18908 27644 URL Name: service_worker
+INFO 2025-08-01 16:37:56,002 middleware 18908 27644 Method: GET
+INFO 2025-08-01 16:37:56,014 middleware 18908 27644 User: docente1
+INFO 2025-08-01 16:37:56,014 middleware 18908 27644 Is authenticated: True
+INFO 2025-08-01 16:37:56,016 middleware 18908 27644 Is AJAX: False
+INFO 2025-08-01 16:52:16,437 middleware 18908 23192 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:52:16,437 middleware 18908 23192 Path: /docente/nivel/2/probar/
+INFO 2025-08-01 16:52:16,439 middleware 18908 23192 URL Name: docente_probar_nivel
+INFO 2025-08-01 16:52:16,439 middleware 18908 23192 Method: GET
+INFO 2025-08-01 16:52:16,446 middleware 18908 23192 User: docente1
+INFO 2025-08-01 16:52:16,448 middleware 18908 23192 Is authenticated: True
+INFO 2025-08-01 16:52:16,448 middleware 18908 23192 Is AJAX: False
+DEBUG 2025-08-01 16:52:16,449 middleware 18908 23192 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 16:52:16,459 decorators 18908 23192 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 16:52:16,567 middleware 18908 23192 URL no encontrada: /docente/nivel/2/probar/None
+INFO 2025-08-01 16:52:26,991 middleware 18908 12508 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:52:26,992 middleware 18908 12508 Path: /sw.js
+INFO 2025-08-01 16:52:26,993 middleware 18908 12508 URL Name: service_worker
+INFO 2025-08-01 16:52:26,993 middleware 18908 12508 Method: GET
+INFO 2025-08-01 16:52:27,007 middleware 18908 12508 User: docente1
+INFO 2025-08-01 16:52:27,009 middleware 18908 12508 Is authenticated: True
+INFO 2025-08-01 16:52:27,013 middleware 18908 12508 Is AJAX: False
+INFO 2025-08-01 16:53:23,527 middleware 18908 12508 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:53:23,528 middleware 18908 12508 Path: /docente/modulo/1/niveles/
+INFO 2025-08-01 16:53:23,528 middleware 18908 12508 URL Name: docente_ver_niveles_modulo
+INFO 2025-08-01 16:53:23,529 middleware 18908 12508 Method: GET
+INFO 2025-08-01 16:53:23,538 middleware 18908 12508 User: docente1
+INFO 2025-08-01 16:53:23,540 middleware 18908 12508 Is authenticated: True
+INFO 2025-08-01 16:53:23,541 middleware 18908 12508 Is AJAX: False
+DEBUG 2025-08-01 16:53:23,541 middleware 18908 12508 URL docente_ver_niveles_modulo no requiere protección específica
+DEBUG 2025-08-01 16:53:23,560 decorators 18908 12508 Docente acceso: docente1 a docente_ver_niveles_modulo
+WARNING 2025-08-01 16:53:23,692 middleware 18908 12508 URL no encontrada: /docente/modulo/1/niveles/None
+INFO 2025-08-01 16:53:25,492 middleware 18908 12508 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:53:25,493 middleware 18908 12508 Path: /docente/nivel/3/probar/
+INFO 2025-08-01 16:53:25,493 middleware 18908 12508 URL Name: docente_probar_nivel
+INFO 2025-08-01 16:53:25,494 middleware 18908 12508 Method: GET
+INFO 2025-08-01 16:53:25,501 middleware 18908 12508 User: docente1
+INFO 2025-08-01 16:53:25,503 middleware 18908 12508 Is authenticated: True
+INFO 2025-08-01 16:53:25,503 middleware 18908 12508 Is AJAX: False
+DEBUG 2025-08-01 16:53:25,503 middleware 18908 12508 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 16:53:25,515 decorators 18908 12508 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 16:53:25,609 middleware 18908 12508 URL no encontrada: /docente/nivel/3/probar/None
+INFO 2025-08-01 16:53:28,336 middleware 18908 12508 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 16:53:28,337 middleware 18908 12508 Path: /sw.js
+INFO 2025-08-01 16:53:28,339 middleware 18908 12508 URL Name: service_worker
+INFO 2025-08-01 16:53:28,339 middleware 18908 12508 Method: GET
+INFO 2025-08-01 16:53:28,354 middleware 18908 12508 User: docente1
+INFO 2025-08-01 16:53:28,356 middleware 18908 12508 Is authenticated: True
+INFO 2025-08-01 16:53:28,356 middleware 18908 12508 Is AJAX: False
+INFO 2025-08-01 17:00:03,105 middleware 18908 26352 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 17:00:03,106 middleware 18908 26352 Path: /docente/nivel/3/probar/
+INFO 2025-08-01 17:00:03,106 middleware 18908 26352 URL Name: docente_probar_nivel
+INFO 2025-08-01 17:00:03,107 middleware 18908 26352 Method: GET
+INFO 2025-08-01 17:00:03,116 middleware 18908 26352 User: docente1
+INFO 2025-08-01 17:00:03,117 middleware 18908 26352 Is authenticated: True
+INFO 2025-08-01 17:00:03,118 middleware 18908 26352 Is AJAX: False
+DEBUG 2025-08-01 17:00:03,119 middleware 18908 26352 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 17:00:03,136 decorators 18908 26352 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 17:00:03,296 middleware 18908 26352 URL no encontrada: /docente/nivel/3/probar/None
+INFO 2025-08-01 17:00:07,675 middleware 18908 26352 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 17:00:07,676 middleware 18908 26352 Path: /sw.js
+INFO 2025-08-01 17:00:07,676 middleware 18908 26352 URL Name: service_worker
+INFO 2025-08-01 17:00:07,677 middleware 18908 26352 Method: GET
+INFO 2025-08-01 17:00:07,681 middleware 18908 26352 User: docente1
+INFO 2025-08-01 17:00:07,681 middleware 18908 26352 Is authenticated: True
+INFO 2025-08-01 17:00:07,682 middleware 18908 26352 Is AJAX: False
+INFO 2025-08-01 17:01:49,347 middleware 18908 26352 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 17:01:49,348 middleware 18908 26352 Path: /docente/nivel/3/probar/
+INFO 2025-08-01 17:01:49,348 middleware 18908 26352 URL Name: docente_probar_nivel
+INFO 2025-08-01 17:01:49,350 middleware 18908 26352 Method: GET
+INFO 2025-08-01 17:01:49,360 middleware 18908 26352 User: docente1
+INFO 2025-08-01 17:01:49,361 middleware 18908 26352 Is authenticated: True
+INFO 2025-08-01 17:01:49,362 middleware 18908 26352 Is AJAX: False
+DEBUG 2025-08-01 17:01:49,363 middleware 18908 26352 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 17:01:49,387 decorators 18908 26352 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 17:01:49,574 middleware 18908 26352 URL no encontrada: /docente/nivel/3/probar/None
+INFO 2025-08-01 17:01:55,483 middleware 18908 26352 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 17:01:55,484 middleware 18908 26352 Path: /sw.js
+INFO 2025-08-01 17:01:55,485 middleware 18908 26352 URL Name: service_worker
+INFO 2025-08-01 17:01:55,486 middleware 18908 26352 Method: GET
+INFO 2025-08-01 17:01:55,495 middleware 18908 26352 User: docente1
+INFO 2025-08-01 17:01:55,496 middleware 18908 26352 Is authenticated: True
+INFO 2025-08-01 17:01:55,497 middleware 18908 26352 Is AJAX: False
+INFO 2025-08-01 17:03:14,791 middleware 18908 26352 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 17:03:14,791 middleware 18908 26352 Path: /docente/nivel/3/probar/
+INFO 2025-08-01 17:03:14,791 middleware 18908 26352 URL Name: docente_probar_nivel
+INFO 2025-08-01 17:03:14,791 middleware 18908 26352 Method: GET
+INFO 2025-08-01 17:03:14,801 middleware 18908 26352 User: docente1
+INFO 2025-08-01 17:03:14,801 middleware 18908 26352 Is authenticated: True
+INFO 2025-08-01 17:03:14,801 middleware 18908 26352 Is AJAX: False
+DEBUG 2025-08-01 17:03:14,801 middleware 18908 26352 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 17:03:14,813 decorators 18908 26352 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 17:03:14,892 middleware 18908 26352 URL no encontrada: /docente/nivel/3/probar/None
+INFO 2025-08-01 17:03:17,923 middleware 18908 26352 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 17:03:17,923 middleware 18908 26352 Path: /sw.js
+INFO 2025-08-01 17:03:17,923 middleware 18908 26352 URL Name: service_worker
+INFO 2025-08-01 17:03:17,923 middleware 18908 26352 Method: GET
+INFO 2025-08-01 17:03:17,929 middleware 18908 26352 User: docente1
+INFO 2025-08-01 17:03:17,929 middleware 18908 26352 Is authenticated: True
+INFO 2025-08-01 17:03:17,929 middleware 18908 26352 Is AJAX: False
+INFO 2025-08-01 18:14:14,315 middleware 18908 13908 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:14,315 middleware 18908 13908 Path: /docente/nivel/3/probar/
+INFO 2025-08-01 18:14:14,315 middleware 18908 13908 URL Name: docente_probar_nivel
+INFO 2025-08-01 18:14:14,315 middleware 18908 13908 Method: GET
+INFO 2025-08-01 18:14:14,315 middleware 18908 13908 User: AnonymousUser
+INFO 2025-08-01 18:14:14,315 middleware 18908 13908 Is authenticated: False
+INFO 2025-08-01 18:14:14,315 middleware 18908 13908 Is AJAX: False
+INFO 2025-08-01 18:14:14,340 middleware 18908 13908 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:14,340 middleware 18908 13908 Path: /
+INFO 2025-08-01 18:14:14,342 middleware 18908 13908 URL Name: loguin_index
+INFO 2025-08-01 18:14:14,343 middleware 18908 13908 Method: GET
+INFO 2025-08-01 18:14:14,343 middleware 18908 13908 User: AnonymousUser
+INFO 2025-08-01 18:14:14,344 middleware 18908 13908 Is authenticated: False
+INFO 2025-08-01 18:14:14,344 middleware 18908 13908 Is AJAX: False
+WARNING 2025-08-01 18:14:14,742 middleware 18908 13908 URL no encontrada: /favicon.ico
+INFO 2025-08-01 18:14:16,629 middleware 18908 13908 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:16,629 middleware 18908 13908 Path: /sw.js
+INFO 2025-08-01 18:14:16,629 middleware 18908 13908 URL Name: service_worker
+INFO 2025-08-01 18:14:16,629 middleware 18908 13908 Method: GET
+INFO 2025-08-01 18:14:16,629 middleware 18908 13908 User: AnonymousUser
+INFO 2025-08-01 18:14:16,629 middleware 18908 13908 Is authenticated: False
+INFO 2025-08-01 18:14:16,629 middleware 18908 13908 Is AJAX: False
+INFO 2025-08-01 18:14:23,986 middleware 18908 13908 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:23,986 middleware 18908 13908 Path: /iniciar_sesion/
+INFO 2025-08-01 18:14:23,986 middleware 18908 13908 URL Name: iniciar_sesion
+INFO 2025-08-01 18:14:23,986 middleware 18908 13908 Method: POST
+INFO 2025-08-01 18:14:23,986 middleware 18908 13908 User: AnonymousUser
+INFO 2025-08-01 18:14:23,986 middleware 18908 13908 Is authenticated: False
+INFO 2025-08-01 18:14:23,986 middleware 18908 13908 Is AJAX: False
+INFO 2025-08-01 18:14:24,651 loguin_views 18908 13908 Login exitoso para usuario: docente1
+INFO 2025-08-01 18:14:24,684 middleware 18908 13908 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:24,685 middleware 18908 13908 Path: /core/docente/
+INFO 2025-08-01 18:14:24,685 middleware 18908 13908 URL Name: core_docente
+INFO 2025-08-01 18:14:24,686 middleware 18908 13908 Method: GET
+INFO 2025-08-01 18:14:24,696 middleware 18908 13908 User: docente1
+INFO 2025-08-01 18:14:24,696 middleware 18908 13908 Is authenticated: True
+INFO 2025-08-01 18:14:24,696 middleware 18908 13908 Is AJAX: False
+DEBUG 2025-08-01 18:14:24,700 middleware 18908 13908 Usuario docente1 con roles ['Docentes'] accede a core_docente
+DEBUG 2025-08-01 18:14:24,713 decorators 18908 13908 Docente acceso: docente1 a dashboard_docente
+INFO 2025-08-01 18:14:24,714 core_docente_views 18908 13908 Usuario docente1 accedió al dashboard docente
+WARNING 2025-08-01 18:14:24,785 middleware 18908 13908 URL no encontrada: /core/docente/None
+INFO 2025-08-01 18:14:24,930 middleware 18908 13908 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:24,930 middleware 18908 13908 Path: /dashboard/obtener_datos/
+INFO 2025-08-01 18:14:24,930 middleware 18908 13908 URL Name: obtener_datos_dashboard
+INFO 2025-08-01 18:14:24,930 middleware 18908 13908 Method: GET
+INFO 2025-08-01 18:14:24,938 middleware 18908 13908 User: docente1
+INFO 2025-08-01 18:14:24,939 middleware 18908 13908 Is authenticated: True
+INFO 2025-08-01 18:14:24,939 middleware 18908 13908 Is AJAX: True
+DEBUG 2025-08-01 18:14:24,940 middleware 18908 13908 URL obtener_datos_dashboard no requiere protección específica
+DEBUG 2025-08-01 18:14:24,956 decorators 18908 13908 Docente acceso: docente1 a obtener_datos_dashboard
+INFO 2025-08-01 18:14:26,953 middleware 18908 13908 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:26,954 middleware 18908 13908 Path: /sw.js
+INFO 2025-08-01 18:14:26,954 middleware 18908 13908 URL Name: service_worker
+INFO 2025-08-01 18:14:26,954 middleware 18908 13908 Method: GET
+INFO 2025-08-01 18:14:26,958 middleware 18908 13908 User: docente1
+INFO 2025-08-01 18:14:26,958 middleware 18908 13908 Is authenticated: True
+INFO 2025-08-01 18:14:26,959 middleware 18908 13908 Is AJAX: False
+INFO 2025-08-01 18:14:26,978 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:26,979 middleware 18908 9392 Path: /docente/clase/
+INFO 2025-08-01 18:14:26,979 middleware 18908 9392 URL Name: clase_asignada
+INFO 2025-08-01 18:14:26,979 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:14:26,985 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:14:26,985 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:14:26,986 middleware 18908 9392 Is AJAX: False
+DEBUG 2025-08-01 18:14:26,986 middleware 18908 9392 URL clase_asignada no requiere protección específica
+DEBUG 2025-08-01 18:14:26,992 decorators 18908 9392 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-08-01 18:14:27,050 middleware 18908 9392 URL no encontrada: /docente/clase/None
+INFO 2025-08-01 18:14:28,646 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:28,647 middleware 18908 9392 Path: /docente/matriculados/3/
+INFO 2025-08-01 18:14:28,647 middleware 18908 9392 URL Name: matriculados_asignados
+INFO 2025-08-01 18:14:28,648 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:14:28,652 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:14:28,652 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:14:28,653 middleware 18908 9392 Is AJAX: False
+DEBUG 2025-08-01 18:14:28,653 middleware 18908 9392 URL matriculados_asignados no requiere protección específica
+DEBUG 2025-08-01 18:14:28,662 decorators 18908 9392 Docente acceso: docente1 a matriculados_asignados_docente
+WARNING 2025-08-01 18:14:28,732 middleware 18908 9392 URL no encontrada: /docente/matriculados/3/None
+INFO 2025-08-01 18:14:28,807 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:28,807 middleware 18908 9392 Path: /docente/clase/3/tabla-matriculados/
+INFO 2025-08-01 18:14:28,808 middleware 18908 9392 URL Name: tabla_matriculados_docente
+INFO 2025-08-01 18:14:28,808 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:14:28,813 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:14:28,813 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:14:28,813 middleware 18908 9392 Is AJAX: False
+DEBUG 2025-08-01 18:14:28,814 middleware 18908 9392 URL tabla_matriculados_docente no requiere protección específica
+DEBUG 2025-08-01 18:14:28,824 decorators 18908 9392 Docente acceso: docente1 a vista_tabla_matriculados_docente
+INFO 2025-08-01 18:14:28,840 middleware 18908 13908 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:28,840 middleware 18908 13908 Path: /sw.js
+INFO 2025-08-01 18:14:28,843 middleware 18908 13908 URL Name: service_worker
+INFO 2025-08-01 18:14:28,845 middleware 18908 13908 Method: GET
+INFO 2025-08-01 18:14:28,862 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:28,863 middleware 18908 9392 Path: /docente/clase/3/tabla-matriculados/
+INFO 2025-08-01 18:14:28,863 middleware 18908 9392 URL Name: tabla_matriculados_docente
+INFO 2025-08-01 18:14:28,864 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:14:28,867 middleware 18908 13908 User: docente1
+INFO 2025-08-01 18:14:28,868 middleware 18908 13908 Is authenticated: True
+INFO 2025-08-01 18:14:28,869 middleware 18908 13908 Is AJAX: False
+INFO 2025-08-01 18:14:28,874 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:14:28,885 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:14:28,886 middleware 18908 9392 Is AJAX: False
+DEBUG 2025-08-01 18:14:28,887 middleware 18908 9392 URL tabla_matriculados_docente no requiere protección específica
+DEBUG 2025-08-01 18:14:28,903 decorators 18908 9392 Docente acceso: docente1 a vista_tabla_matriculados_docente
+INFO 2025-08-01 18:14:29,937 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:29,937 middleware 18908 9392 Path: /docente/clase/
+INFO 2025-08-01 18:14:29,937 middleware 18908 9392 URL Name: clase_asignada
+INFO 2025-08-01 18:14:29,938 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:14:29,943 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:14:29,944 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:14:29,944 middleware 18908 9392 Is AJAX: False
+DEBUG 2025-08-01 18:14:29,945 middleware 18908 9392 URL clase_asignada no requiere protección específica
+DEBUG 2025-08-01 18:14:29,954 decorators 18908 9392 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-08-01 18:14:30,027 middleware 18908 9392 URL no encontrada: /docente/clase/None
+INFO 2025-08-01 18:14:30,644 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:30,644 middleware 18908 9392 Path: /sw.js
+INFO 2025-08-01 18:14:30,644 middleware 18908 9392 URL Name: service_worker
+INFO 2025-08-01 18:14:30,648 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:14:30,654 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:14:30,654 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:14:30,654 middleware 18908 9392 Is AJAX: False
+INFO 2025-08-01 18:14:31,909 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:31,910 middleware 18908 9392 Path: /docente/modulo/3/niveles/
+INFO 2025-08-01 18:14:31,910 middleware 18908 9392 URL Name: docente_ver_niveles_modulo
+INFO 2025-08-01 18:14:31,910 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:14:31,913 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:14:31,914 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:14:31,915 middleware 18908 9392 Is AJAX: False
+DEBUG 2025-08-01 18:14:31,916 middleware 18908 9392 URL docente_ver_niveles_modulo no requiere protección específica
+DEBUG 2025-08-01 18:14:31,926 decorators 18908 9392 Docente acceso: docente1 a docente_ver_niveles_modulo
+WARNING 2025-08-01 18:14:31,974 middleware 18908 9392 URL no encontrada: /docente/modulo/3/niveles/None
+INFO 2025-08-01 18:14:32,099 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:32,099 middleware 18908 9392 Path: /sw.js
+INFO 2025-08-01 18:14:32,099 middleware 18908 9392 URL Name: service_worker
+INFO 2025-08-01 18:14:32,099 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:14:32,109 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:14:32,109 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:14:32,110 middleware 18908 9392 Is AJAX: False
+INFO 2025-08-01 18:14:33,263 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:33,263 middleware 18908 9392 Path: /docente/nivel/9/probar/
+INFO 2025-08-01 18:14:33,264 middleware 18908 9392 URL Name: docente_probar_nivel
+INFO 2025-08-01 18:14:33,264 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:14:33,269 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:14:33,269 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:14:33,270 middleware 18908 9392 Is AJAX: False
+DEBUG 2025-08-01 18:14:33,270 middleware 18908 9392 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 18:14:33,275 decorators 18908 9392 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 18:14:33,340 middleware 18908 9392 URL no encontrada: /docente/nivel/9/probar/None
+INFO 2025-08-01 18:14:33,786 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:33,787 middleware 18908 9392 Path: /sw.js
+INFO 2025-08-01 18:14:33,787 middleware 18908 9392 URL Name: service_worker
+INFO 2025-08-01 18:14:33,788 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:14:33,795 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:14:33,795 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:14:33,796 middleware 18908 9392 Is AJAX: False
+INFO 2025-08-01 18:14:35,525 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:35,525 middleware 18908 9392 Path: /sw.js
+INFO 2025-08-01 18:14:35,525 middleware 18908 9392 URL Name: service_worker
+INFO 2025-08-01 18:14:35,525 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:14:35,525 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:14:35,539 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:14:35,539 middleware 18908 9392 Is AJAX: False
+INFO 2025-08-01 18:14:42,802 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:42,802 middleware 18908 9392 Path: /docente/modulo/3/niveles/
+INFO 2025-08-01 18:14:42,802 middleware 18908 9392 URL Name: docente_ver_niveles_modulo
+INFO 2025-08-01 18:14:42,802 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:14:42,806 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:14:42,806 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:14:42,806 middleware 18908 9392 Is AJAX: False
+DEBUG 2025-08-01 18:14:42,806 middleware 18908 9392 URL docente_ver_niveles_modulo no requiere protección específica
+DEBUG 2025-08-01 18:14:42,819 decorators 18908 9392 Docente acceso: docente1 a docente_ver_niveles_modulo
+WARNING 2025-08-01 18:14:42,883 middleware 18908 9392 URL no encontrada: /docente/modulo/3/niveles/None
+INFO 2025-08-01 18:14:44,712 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:14:44,712 middleware 18908 9392 Path: /sw.js
+INFO 2025-08-01 18:14:44,712 middleware 18908 9392 URL Name: service_worker
+INFO 2025-08-01 18:14:44,712 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:14:44,719 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:14:44,720 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:14:44,720 middleware 18908 9392 Is AJAX: False
+INFO 2025-08-01 18:15:02,533 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:15:02,533 middleware 18908 9392 Path: /docente/nivel/9/probar/
+INFO 2025-08-01 18:15:02,533 middleware 18908 9392 URL Name: docente_probar_nivel
+INFO 2025-08-01 18:15:02,534 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:15:02,540 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:15:02,541 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:15:02,541 middleware 18908 9392 Is AJAX: False
+DEBUG 2025-08-01 18:15:02,542 middleware 18908 9392 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 18:15:02,551 decorators 18908 9392 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 18:15:02,607 middleware 18908 9392 URL no encontrada: /docente/nivel/9/probar/None
+INFO 2025-08-01 18:15:04,630 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:15:04,630 middleware 18908 9392 Path: /sw.js
+INFO 2025-08-01 18:15:04,630 middleware 18908 9392 URL Name: service_worker
+INFO 2025-08-01 18:15:04,630 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:15:04,640 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:15:04,641 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:15:04,642 middleware 18908 9392 Is AJAX: False
+INFO 2025-08-01 18:15:14,525 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:15:14,525 middleware 18908 9392 Path: /docente/modulo/3/niveles/
+INFO 2025-08-01 18:15:14,525 middleware 18908 9392 URL Name: docente_ver_niveles_modulo
+INFO 2025-08-01 18:15:14,526 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:15:14,531 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:15:14,531 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:15:14,531 middleware 18908 9392 Is AJAX: False
+DEBUG 2025-08-01 18:15:14,531 middleware 18908 9392 URL docente_ver_niveles_modulo no requiere protección específica
+DEBUG 2025-08-01 18:15:14,553 decorators 18908 9392 Docente acceso: docente1 a docente_ver_niveles_modulo
+WARNING 2025-08-01 18:15:14,653 middleware 18908 9392 URL no encontrada: /docente/modulo/3/niveles/None
+INFO 2025-08-01 18:15:16,182 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:15:16,182 middleware 18908 9392 Path: /docente/nivel/8/probar/
+INFO 2025-08-01 18:15:16,182 middleware 18908 9392 URL Name: docente_probar_nivel
+INFO 2025-08-01 18:15:16,182 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:15:16,187 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:15:16,187 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:15:16,188 middleware 18908 9392 Is AJAX: False
+DEBUG 2025-08-01 18:15:16,188 middleware 18908 9392 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 18:15:16,195 decorators 18908 9392 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 18:15:16,253 middleware 18908 9392 URL no encontrada: /docente/nivel/8/probar/None
+INFO 2025-08-01 18:15:16,440 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:15:16,440 middleware 18908 9392 Path: /sw.js
+INFO 2025-08-01 18:15:16,440 middleware 18908 9392 URL Name: service_worker
+INFO 2025-08-01 18:15:16,441 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:15:16,446 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:15:16,447 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:15:16,447 middleware 18908 9392 Is AJAX: False
+INFO 2025-08-01 18:15:18,243 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:15:18,243 middleware 18908 9392 Path: /sw.js
+INFO 2025-08-01 18:15:18,243 middleware 18908 9392 URL Name: service_worker
+INFO 2025-08-01 18:15:18,243 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:15:18,252 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:15:18,252 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:15:18,252 middleware 18908 9392 Is AJAX: False
+INFO 2025-08-01 18:15:21,991 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:15:21,992 middleware 18908 9392 Path: /docente/clase/
+INFO 2025-08-01 18:15:21,992 middleware 18908 9392 URL Name: clase_asignada
+INFO 2025-08-01 18:15:21,993 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:15:21,996 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:15:21,996 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:15:21,996 middleware 18908 9392 Is AJAX: False
+DEBUG 2025-08-01 18:15:21,996 middleware 18908 9392 URL clase_asignada no requiere protección específica
+DEBUG 2025-08-01 18:15:22,009 decorators 18908 9392 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-08-01 18:15:22,078 middleware 18908 9392 URL no encontrada: /docente/clase/None
+INFO 2025-08-01 18:15:23,861 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:15:23,861 middleware 18908 9392 Path: /sw.js
+INFO 2025-08-01 18:15:23,861 middleware 18908 9392 URL Name: service_worker
+INFO 2025-08-01 18:15:23,861 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:15:23,868 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:15:23,868 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:15:23,869 middleware 18908 9392 Is AJAX: False
+INFO 2025-08-01 18:15:26,743 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:15:26,744 middleware 18908 9392 Path: /docente/modulo/1/niveles/
+INFO 2025-08-01 18:15:26,744 middleware 18908 9392 URL Name: docente_ver_niveles_modulo
+INFO 2025-08-01 18:15:26,745 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:15:26,749 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:15:26,750 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:15:26,750 middleware 18908 9392 Is AJAX: False
+DEBUG 2025-08-01 18:15:26,750 middleware 18908 9392 URL docente_ver_niveles_modulo no requiere protección específica
+DEBUG 2025-08-01 18:15:26,758 decorators 18908 9392 Docente acceso: docente1 a docente_ver_niveles_modulo
+WARNING 2025-08-01 18:15:26,808 middleware 18908 9392 URL no encontrada: /docente/modulo/1/niveles/None
+INFO 2025-08-01 18:15:28,082 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:15:28,082 middleware 18908 9392 Path: /docente/nivel/2/probar/
+INFO 2025-08-01 18:15:28,083 middleware 18908 9392 URL Name: docente_probar_nivel
+INFO 2025-08-01 18:15:28,083 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:15:28,087 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:15:28,087 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:15:28,087 middleware 18908 9392 Is AJAX: False
+DEBUG 2025-08-01 18:15:28,088 middleware 18908 9392 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 18:15:28,094 decorators 18908 9392 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 18:15:28,146 middleware 18908 9392 URL no encontrada: /docente/nivel/2/probar/None
+INFO 2025-08-01 18:15:28,560 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:15:28,560 middleware 18908 9392 Path: /sw.js
+INFO 2025-08-01 18:15:28,561 middleware 18908 9392 URL Name: service_worker
+INFO 2025-08-01 18:15:28,561 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:15:28,567 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:15:28,567 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:15:28,568 middleware 18908 9392 Is AJAX: False
+INFO 2025-08-01 18:15:30,241 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:15:30,241 middleware 18908 9392 Path: /sw.js
+INFO 2025-08-01 18:15:30,241 middleware 18908 9392 URL Name: service_worker
+INFO 2025-08-01 18:15:30,242 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:15:30,243 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:15:30,243 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:15:30,243 middleware 18908 9392 Is AJAX: False
+INFO 2025-08-01 18:15:32,971 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:15:32,973 middleware 18908 9392 Path: /docente/modulo/1/niveles/
+INFO 2025-08-01 18:15:32,973 middleware 18908 9392 URL Name: docente_ver_niveles_modulo
+INFO 2025-08-01 18:15:32,973 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:15:32,977 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:15:32,977 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:15:32,980 middleware 18908 9392 Is AJAX: False
+DEBUG 2025-08-01 18:15:32,980 middleware 18908 9392 URL docente_ver_niveles_modulo no requiere protección específica
+DEBUG 2025-08-01 18:15:32,990 decorators 18908 9392 Docente acceso: docente1 a docente_ver_niveles_modulo
+WARNING 2025-08-01 18:15:33,054 middleware 18908 9392 URL no encontrada: /docente/modulo/1/niveles/None
+INFO 2025-08-01 18:15:34,481 middleware 18908 9392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:15:34,481 middleware 18908 9392 Path: /docente/nivel/3/probar/
+INFO 2025-08-01 18:15:34,481 middleware 18908 9392 URL Name: docente_probar_nivel
+INFO 2025-08-01 18:15:34,481 middleware 18908 9392 Method: GET
+INFO 2025-08-01 18:15:34,485 middleware 18908 9392 User: docente1
+INFO 2025-08-01 18:15:34,486 middleware 18908 9392 Is authenticated: True
+INFO 2025-08-01 18:15:34,486 middleware 18908 9392 Is AJAX: False
+DEBUG 2025-08-01 18:15:34,486 middleware 18908 9392 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 18:15:34,493 decorators 18908 9392 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 18:15:34,547 middleware 18908 9392 URL no encontrada: /docente/nivel/3/probar/None
+INFO 2025-08-01 18:15:34,872 middleware 18908 25484 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:15:34,873 middleware 18908 25484 Path: /sw.js
+INFO 2025-08-01 18:15:34,873 middleware 18908 25484 URL Name: service_worker
+INFO 2025-08-01 18:15:34,874 middleware 18908 25484 Method: GET
+INFO 2025-08-01 18:15:34,879 middleware 18908 25484 User: docente1
+INFO 2025-08-01 18:15:34,879 middleware 18908 25484 Is authenticated: True
+INFO 2025-08-01 18:15:34,880 middleware 18908 25484 Is AJAX: False
+INFO 2025-08-01 18:15:36,771 middleware 18908 25484 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:15:36,772 middleware 18908 25484 Path: /sw.js
+INFO 2025-08-01 18:15:36,773 middleware 18908 25484 URL Name: service_worker
+INFO 2025-08-01 18:15:36,773 middleware 18908 25484 Method: GET
+INFO 2025-08-01 18:15:36,785 middleware 18908 25484 User: docente1
+INFO 2025-08-01 18:15:36,787 middleware 18908 25484 Is authenticated: True
+INFO 2025-08-01 18:15:36,788 middleware 18908 25484 Is AJAX: False
+INFO 2025-08-01 18:16:41,313 middleware 18908 25484 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:16:41,314 middleware 18908 25484 Path: /docente/nivel/3/probar/
+INFO 2025-08-01 18:16:41,315 middleware 18908 25484 URL Name: docente_probar_nivel
+INFO 2025-08-01 18:16:41,316 middleware 18908 25484 Method: GET
+INFO 2025-08-01 18:16:41,320 middleware 18908 25484 User: docente1
+INFO 2025-08-01 18:16:41,320 middleware 18908 25484 Is authenticated: True
+INFO 2025-08-01 18:16:41,320 middleware 18908 25484 Is AJAX: False
+DEBUG 2025-08-01 18:16:41,327 middleware 18908 25484 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 18:16:41,348 decorators 18908 25484 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 18:16:41,557 middleware 18908 25484 URL no encontrada: /docente/nivel/3/probar/None
+INFO 2025-08-01 18:16:44,952 middleware 18908 25484 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:16:44,952 middleware 18908 25484 Path: /sw.js
+INFO 2025-08-01 18:16:44,952 middleware 18908 25484 URL Name: service_worker
+INFO 2025-08-01 18:16:44,952 middleware 18908 25484 Method: GET
+INFO 2025-08-01 18:16:44,960 middleware 18908 25484 User: docente1
+INFO 2025-08-01 18:16:44,961 middleware 18908 25484 Is authenticated: True
+INFO 2025-08-01 18:16:44,961 middleware 18908 25484 Is AJAX: False
+INFO 2025-08-01 18:28:57,322 middleware 18908 26392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:28:57,322 middleware 18908 26392 Path: /docente/nivel/3/probar/
+INFO 2025-08-01 18:28:57,322 middleware 18908 26392 URL Name: docente_probar_nivel
+INFO 2025-08-01 18:28:57,322 middleware 18908 26392 Method: GET
+INFO 2025-08-01 18:28:57,329 middleware 18908 26392 User: docente1
+INFO 2025-08-01 18:28:57,331 middleware 18908 26392 Is authenticated: True
+INFO 2025-08-01 18:28:57,331 middleware 18908 26392 Is AJAX: False
+DEBUG 2025-08-01 18:28:57,333 middleware 18908 26392 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 18:28:57,345 decorators 18908 26392 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 18:28:57,437 middleware 18908 26392 URL no encontrada: /docente/nivel/3/probar/None
+INFO 2025-08-01 18:28:59,773 middleware 18908 26392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:28:59,773 middleware 18908 26392 Path: /sw.js
+INFO 2025-08-01 18:28:59,773 middleware 18908 26392 URL Name: service_worker
+INFO 2025-08-01 18:28:59,773 middleware 18908 26392 Method: GET
+INFO 2025-08-01 18:28:59,781 middleware 18908 26392 User: docente1
+INFO 2025-08-01 18:28:59,781 middleware 18908 26392 Is authenticated: True
+INFO 2025-08-01 18:28:59,781 middleware 18908 26392 Is AJAX: False
+INFO 2025-08-01 18:29:25,114 middleware 18908 26392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:29:25,114 middleware 18908 26392 Path: /docente/nivel/3/probar/
+INFO 2025-08-01 18:29:25,115 middleware 18908 26392 URL Name: docente_probar_nivel
+INFO 2025-08-01 18:29:25,116 middleware 18908 26392 Method: GET
+INFO 2025-08-01 18:29:25,124 middleware 18908 26392 User: docente1
+INFO 2025-08-01 18:29:25,125 middleware 18908 26392 Is authenticated: True
+INFO 2025-08-01 18:29:25,125 middleware 18908 26392 Is AJAX: False
+DEBUG 2025-08-01 18:29:25,128 middleware 18908 26392 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 18:29:25,144 decorators 18908 26392 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 18:29:25,303 middleware 18908 26392 URL no encontrada: /docente/nivel/3/probar/None
+INFO 2025-08-01 18:29:29,138 middleware 18908 26392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:29:29,138 middleware 18908 26392 Path: /sw.js
+INFO 2025-08-01 18:29:29,138 middleware 18908 26392 URL Name: service_worker
+INFO 2025-08-01 18:29:29,138 middleware 18908 26392 Method: GET
+INFO 2025-08-01 18:29:29,145 middleware 18908 26392 User: docente1
+INFO 2025-08-01 18:29:29,145 middleware 18908 26392 Is authenticated: True
+INFO 2025-08-01 18:29:29,145 middleware 18908 26392 Is AJAX: False
+INFO 2025-08-01 18:31:08,364 middleware 18908 26392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:31:08,364 middleware 18908 26392 Path: /docente/nivel/3/probar/
+INFO 2025-08-01 18:31:08,364 middleware 18908 26392 URL Name: docente_probar_nivel
+INFO 2025-08-01 18:31:08,364 middleware 18908 26392 Method: GET
+INFO 2025-08-01 18:31:08,364 middleware 18908 26392 User: docente1
+INFO 2025-08-01 18:31:08,364 middleware 18908 26392 Is authenticated: True
+INFO 2025-08-01 18:31:08,372 middleware 18908 26392 Is AJAX: False
+DEBUG 2025-08-01 18:31:08,372 middleware 18908 26392 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 18:31:08,381 decorators 18908 26392 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 18:31:08,450 middleware 18908 26392 URL no encontrada: /docente/nivel/3/probar/None
+INFO 2025-08-01 18:31:12,829 middleware 18908 26392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:31:12,829 middleware 18908 26392 Path: /sw.js
+INFO 2025-08-01 18:31:12,829 middleware 18908 26392 URL Name: service_worker
+INFO 2025-08-01 18:31:12,829 middleware 18908 26392 Method: GET
+INFO 2025-08-01 18:31:12,839 middleware 18908 26392 User: docente1
+INFO 2025-08-01 18:31:12,839 middleware 18908 26392 Is authenticated: True
+INFO 2025-08-01 18:31:12,839 middleware 18908 26392 Is AJAX: False
+INFO 2025-08-01 18:35:28,389 middleware 18908 26392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:35:28,389 middleware 18908 26392 Path: /docente/nivel/3/probar/
+INFO 2025-08-01 18:35:28,389 middleware 18908 26392 URL Name: docente_probar_nivel
+INFO 2025-08-01 18:35:28,389 middleware 18908 26392 Method: GET
+INFO 2025-08-01 18:35:28,395 middleware 18908 26392 User: docente1
+INFO 2025-08-01 18:35:28,396 middleware 18908 26392 Is authenticated: True
+INFO 2025-08-01 18:35:28,396 middleware 18908 26392 Is AJAX: False
+DEBUG 2025-08-01 18:35:28,396 middleware 18908 26392 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 18:35:28,406 decorators 18908 26392 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 18:35:28,478 middleware 18908 26392 URL no encontrada: /docente/nivel/3/probar/None
+INFO 2025-08-01 18:35:31,542 middleware 18908 26392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:35:31,543 middleware 18908 26392 Path: /sw.js
+INFO 2025-08-01 18:35:31,543 middleware 18908 26392 URL Name: service_worker
+INFO 2025-08-01 18:35:31,543 middleware 18908 26392 Method: GET
+INFO 2025-08-01 18:35:31,548 middleware 18908 26392 User: docente1
+INFO 2025-08-01 18:35:31,549 middleware 18908 26392 Is authenticated: True
+INFO 2025-08-01 18:35:31,549 middleware 18908 26392 Is AJAX: False
+INFO 2025-08-01 18:36:38,043 middleware 18908 26392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:36:38,043 middleware 18908 26392 Path: /docente/nivel/3/probar/
+INFO 2025-08-01 18:36:38,043 middleware 18908 26392 URL Name: docente_probar_nivel
+INFO 2025-08-01 18:36:38,043 middleware 18908 26392 Method: GET
+INFO 2025-08-01 18:36:38,051 middleware 18908 26392 User: docente1
+INFO 2025-08-01 18:36:38,054 middleware 18908 26392 Is authenticated: True
+INFO 2025-08-01 18:36:38,054 middleware 18908 26392 Is AJAX: False
+DEBUG 2025-08-01 18:36:38,055 middleware 18908 26392 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 18:36:38,069 decorators 18908 26392 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 18:36:38,169 middleware 18908 26392 URL no encontrada: /docente/nivel/3/probar/None
+INFO 2025-08-01 18:36:43,179 middleware 18908 26392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:36:43,179 middleware 18908 26392 Path: /sw.js
+INFO 2025-08-01 18:36:43,181 middleware 18908 26392 URL Name: service_worker
+INFO 2025-08-01 18:36:43,181 middleware 18908 26392 Method: GET
+INFO 2025-08-01 18:36:43,190 middleware 18908 26392 User: docente1
+INFO 2025-08-01 18:36:43,190 middleware 18908 26392 Is authenticated: True
+INFO 2025-08-01 18:36:43,191 middleware 18908 26392 Is AJAX: False
+INFO 2025-08-01 18:37:38,310 middleware 18908 26392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:37:38,311 middleware 18908 26392 Path: /docente/modulo/1/niveles/
+INFO 2025-08-01 18:37:38,312 middleware 18908 26392 URL Name: docente_ver_niveles_modulo
+INFO 2025-08-01 18:37:38,312 middleware 18908 26392 Method: GET
+INFO 2025-08-01 18:37:38,321 middleware 18908 26392 User: docente1
+INFO 2025-08-01 18:37:38,322 middleware 18908 26392 Is authenticated: True
+INFO 2025-08-01 18:37:38,323 middleware 18908 26392 Is AJAX: False
+DEBUG 2025-08-01 18:37:38,324 middleware 18908 26392 URL docente_ver_niveles_modulo no requiere protección específica
+DEBUG 2025-08-01 18:37:38,341 decorators 18908 26392 Docente acceso: docente1 a docente_ver_niveles_modulo
+WARNING 2025-08-01 18:37:38,457 middleware 18908 26392 URL no encontrada: /docente/modulo/1/niveles/None
+INFO 2025-08-01 18:37:41,231 middleware 18908 26392 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:37:41,232 middleware 18908 26392 Path: /docente/clase/
+INFO 2025-08-01 18:37:41,232 middleware 18908 26392 URL Name: clase_asignada
+INFO 2025-08-01 18:37:41,232 middleware 18908 26392 Method: GET
+INFO 2025-08-01 18:37:41,236 middleware 18908 26392 User: docente1
+INFO 2025-08-01 18:37:41,237 middleware 18908 26392 Is authenticated: True
+INFO 2025-08-01 18:37:41,237 middleware 18908 26392 Is AJAX: False
+DEBUG 2025-08-01 18:37:41,237 middleware 18908 26392 URL clase_asignada no requiere protección específica
+DEBUG 2025-08-01 18:37:41,245 decorators 18908 26392 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-08-01 18:37:41,299 middleware 18908 26392 URL no encontrada: /docente/clase/None
+INFO 2025-08-01 18:37:41,318 middleware 18908 21272 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:37:41,319 middleware 18908 21272 Path: /sw.js
+INFO 2025-08-01 18:37:41,319 middleware 18908 21272 URL Name: service_worker
+INFO 2025-08-01 18:37:41,320 middleware 18908 21272 Method: GET
+INFO 2025-08-01 18:37:41,333 middleware 18908 21272 User: docente1
+INFO 2025-08-01 18:37:41,333 middleware 18908 21272 Is authenticated: True
+INFO 2025-08-01 18:37:41,334 middleware 18908 21272 Is AJAX: False
+INFO 2025-08-01 18:37:43,040 middleware 18908 21272 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:37:43,041 middleware 18908 21272 Path: /sw.js
+INFO 2025-08-01 18:37:43,041 middleware 18908 21272 URL Name: service_worker
+INFO 2025-08-01 18:37:43,042 middleware 18908 21272 Method: GET
+INFO 2025-08-01 18:37:43,047 middleware 18908 21272 User: docente1
+INFO 2025-08-01 18:37:43,047 middleware 18908 21272 Is authenticated: True
+INFO 2025-08-01 18:37:43,047 middleware 18908 21272 Is AJAX: False
+INFO 2025-08-01 18:37:44,811 middleware 18908 21272 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:37:44,811 middleware 18908 21272 Path: /cerrar_sesion/
+INFO 2025-08-01 18:37:44,811 middleware 18908 21272 URL Name: cerrar_sesion
+INFO 2025-08-01 18:37:44,811 middleware 18908 21272 Method: GET
+INFO 2025-08-01 18:37:44,816 middleware 18908 21272 User: docente1
+INFO 2025-08-01 18:37:44,817 middleware 18908 21272 Is authenticated: True
+INFO 2025-08-01 18:37:44,817 middleware 18908 21272 Is AJAX: False
+INFO 2025-08-01 18:37:44,835 loguin_views 18908 21272 Logout exitoso para usuario: docente1
+INFO 2025-08-01 18:37:44,845 middleware 18908 21272 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:37:44,845 middleware 18908 21272 Path: /
+INFO 2025-08-01 18:37:44,845 middleware 18908 21272 URL Name: loguin_index
+INFO 2025-08-01 18:37:44,846 middleware 18908 21272 Method: GET
+INFO 2025-08-01 18:37:44,846 middleware 18908 21272 User: AnonymousUser
+INFO 2025-08-01 18:37:44,846 middleware 18908 21272 Is authenticated: False
+INFO 2025-08-01 18:37:44,847 middleware 18908 21272 Is AJAX: False
+INFO 2025-08-01 18:37:46,557 middleware 18908 21272 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:37:46,557 middleware 18908 21272 Path: /sw.js
+INFO 2025-08-01 18:37:46,557 middleware 18908 21272 URL Name: service_worker
+INFO 2025-08-01 18:37:46,557 middleware 18908 21272 Method: GET
+INFO 2025-08-01 18:37:46,557 middleware 18908 21272 User: AnonymousUser
+INFO 2025-08-01 18:37:46,561 middleware 18908 21272 Is authenticated: False
+INFO 2025-08-01 18:37:46,561 middleware 18908 21272 Is AJAX: False
+>>>>>>> Noemi
+INFO 2025-08-01 18:38:57,619 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:38:57,620 middleware 27392 14000 Path: /
+INFO 2025-08-01 18:38:57,620 middleware 27392 14000 URL Name: loguin_index
+INFO 2025-08-01 18:38:57,620 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:38:57,620 middleware 27392 14000 User: AnonymousUser
+INFO 2025-08-01 18:38:57,620 middleware 27392 14000 Is authenticated: False
+INFO 2025-08-01 18:38:57,620 middleware 27392 14000 Is AJAX: False
+INFO 2025-08-01 18:38:59,502 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:38:59,502 middleware 27392 14000 Path: /sw.js
+INFO 2025-08-01 18:38:59,502 middleware 27392 14000 URL Name: service_worker
+INFO 2025-08-01 18:38:59,502 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:38:59,502 middleware 27392 14000 User: AnonymousUser
+INFO 2025-08-01 18:38:59,502 middleware 27392 14000 Is authenticated: False
+INFO 2025-08-01 18:38:59,508 middleware 27392 14000 Is AJAX: False
+INFO 2025-08-01 18:39:10,559 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:39:10,560 middleware 27392 14000 Path: /iniciar_sesion/
+INFO 2025-08-01 18:39:10,560 middleware 27392 14000 URL Name: iniciar_sesion
+INFO 2025-08-01 18:39:10,561 middleware 27392 14000 Method: POST
+INFO 2025-08-01 18:39:10,561 middleware 27392 14000 User: AnonymousUser
+INFO 2025-08-01 18:39:10,561 middleware 27392 14000 Is authenticated: False
+INFO 2025-08-01 18:39:10,562 middleware 27392 14000 Is AJAX: False
+WARNING 2025-08-01 18:39:10,574 loguin_views 27392 14000 Intento de login fallido: usuario/email 'estidiante1' no encontrado
+INFO 2025-08-01 18:39:12,319 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:39:12,320 middleware 27392 14000 Path: /sw.js
+INFO 2025-08-01 18:39:12,320 middleware 27392 14000 URL Name: service_worker
+INFO 2025-08-01 18:39:12,320 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:39:12,321 middleware 27392 14000 User: AnonymousUser
+INFO 2025-08-01 18:39:12,321 middleware 27392 14000 Is authenticated: False
+INFO 2025-08-01 18:39:12,322 middleware 27392 14000 Is AJAX: False
+INFO 2025-08-01 18:39:15,403 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:39:15,404 middleware 27392 14000 Path: /iniciar_sesion/
+INFO 2025-08-01 18:39:15,404 middleware 27392 14000 URL Name: iniciar_sesion
+INFO 2025-08-01 18:39:15,405 middleware 27392 14000 Method: POST
+INFO 2025-08-01 18:39:15,406 middleware 27392 14000 User: AnonymousUser
+INFO 2025-08-01 18:39:15,406 middleware 27392 14000 Is authenticated: False
+INFO 2025-08-01 18:39:15,407 middleware 27392 14000 Is AJAX: False
+WARNING 2025-08-01 18:39:15,420 loguin_views 27392 14000 Intento de login fallido: usuario/email 'estidiante1' no encontrado
+INFO 2025-08-01 18:39:17,121 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:39:17,121 middleware 27392 14000 Path: /sw.js
+INFO 2025-08-01 18:39:17,121 middleware 27392 14000 URL Name: service_worker
+INFO 2025-08-01 18:39:17,121 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:39:17,121 middleware 27392 14000 User: AnonymousUser
+INFO 2025-08-01 18:39:17,121 middleware 27392 14000 Is authenticated: False
+INFO 2025-08-01 18:39:17,121 middleware 27392 14000 Is AJAX: False
+INFO 2025-08-01 18:39:32,412 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:39:32,412 middleware 27392 14000 Path: /iniciar_sesion/
+INFO 2025-08-01 18:39:32,412 middleware 27392 14000 URL Name: iniciar_sesion
+INFO 2025-08-01 18:39:32,412 middleware 27392 14000 Method: POST
+INFO 2025-08-01 18:39:32,412 middleware 27392 14000 User: AnonymousUser
+INFO 2025-08-01 18:39:32,412 middleware 27392 14000 Is authenticated: False
+INFO 2025-08-01 18:39:32,412 middleware 27392 14000 Is AJAX: False
+WARNING 2025-08-01 18:39:32,426 loguin_views 27392 14000 Intento de login fallido: usuario/email 'estudiante1' no encontrado
+INFO 2025-08-01 18:39:34,116 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:39:34,117 middleware 27392 14000 Path: /sw.js
+INFO 2025-08-01 18:39:34,117 middleware 27392 14000 URL Name: service_worker
+INFO 2025-08-01 18:39:34,117 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:39:34,117 middleware 27392 14000 User: AnonymousUser
+INFO 2025-08-01 18:39:34,117 middleware 27392 14000 Is authenticated: False
+INFO 2025-08-01 18:39:34,117 middleware 27392 14000 Is AJAX: False
+INFO 2025-08-01 18:39:39,174 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:39:39,174 middleware 27392 14000 Path: /iniciar_sesion/
+INFO 2025-08-01 18:39:39,174 middleware 27392 14000 URL Name: iniciar_sesion
+INFO 2025-08-01 18:39:39,174 middleware 27392 14000 Method: POST
+INFO 2025-08-01 18:39:39,174 middleware 27392 14000 User: AnonymousUser
+INFO 2025-08-01 18:39:39,174 middleware 27392 14000 Is authenticated: False
+INFO 2025-08-01 18:39:39,174 middleware 27392 14000 Is AJAX: False
+WARNING 2025-08-01 18:39:39,187 loguin_views 27392 14000 Intento de login fallido: usuario/email 'estudiante1' no encontrado
+INFO 2025-08-01 18:39:40,874 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:39:40,876 middleware 27392 14000 Path: /sw.js
+INFO 2025-08-01 18:39:40,876 middleware 27392 14000 URL Name: service_worker
+INFO 2025-08-01 18:39:40,876 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:39:40,876 middleware 27392 14000 User: AnonymousUser
+INFO 2025-08-01 18:39:40,876 middleware 27392 14000 Is authenticated: False
+INFO 2025-08-01 18:39:40,876 middleware 27392 14000 Is AJAX: False
+INFO 2025-08-01 18:39:50,205 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:39:50,205 middleware 27392 14000 Path: /iniciar_sesion/
+INFO 2025-08-01 18:39:50,205 middleware 27392 14000 URL Name: iniciar_sesion
+INFO 2025-08-01 18:39:50,205 middleware 27392 14000 Method: POST
+INFO 2025-08-01 18:39:50,205 middleware 27392 14000 User: AnonymousUser
+INFO 2025-08-01 18:39:50,205 middleware 27392 14000 Is authenticated: False
+INFO 2025-08-01 18:39:50,205 middleware 27392 14000 Is AJAX: False
+INFO 2025-08-01 18:39:50,702 loguin_views 27392 14000 Login exitoso para usuario: docente1
+INFO 2025-08-01 18:39:50,722 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:39:50,723 middleware 27392 14000 Path: /core/docente/
+INFO 2025-08-01 18:39:50,723 middleware 27392 14000 URL Name: core_docente
+INFO 2025-08-01 18:39:50,724 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:39:50,729 middleware 27392 14000 User: docente1
+INFO 2025-08-01 18:39:50,729 middleware 27392 14000 Is authenticated: True
+INFO 2025-08-01 18:39:50,731 middleware 27392 14000 Is AJAX: False
+DEBUG 2025-08-01 18:39:50,732 middleware 27392 14000 Usuario docente1 con roles ['Docentes'] accede a core_docente
+DEBUG 2025-08-01 18:39:50,741 decorators 27392 14000 Docente acceso: docente1 a dashboard_docente
+INFO 2025-08-01 18:39:50,742 core_docente_views 27392 14000 Usuario docente1 accedió al dashboard docente
+WARNING 2025-08-01 18:39:50,807 middleware 27392 14000 URL no encontrada: /core/docente/None
+INFO 2025-08-01 18:39:50,931 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:39:50,931 middleware 27392 14000 Path: /dashboard/obtener_datos/
+INFO 2025-08-01 18:39:50,931 middleware 27392 14000 URL Name: obtener_datos_dashboard
+INFO 2025-08-01 18:39:50,931 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:39:50,937 middleware 27392 14000 User: docente1
+INFO 2025-08-01 18:39:50,937 middleware 27392 14000 Is authenticated: True
+INFO 2025-08-01 18:39:50,937 middleware 27392 14000 Is AJAX: True
+DEBUG 2025-08-01 18:39:50,938 middleware 27392 14000 URL obtener_datos_dashboard no requiere protección específica
+DEBUG 2025-08-01 18:39:50,949 decorators 27392 14000 Docente acceso: docente1 a obtener_datos_dashboard
+INFO 2025-08-01 18:39:52,733 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:39:52,733 middleware 27392 14000 Path: /sw.js
+INFO 2025-08-01 18:39:52,733 middleware 27392 14000 URL Name: service_worker
+INFO 2025-08-01 18:39:52,733 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:39:52,743 middleware 27392 14000 User: docente1
+INFO 2025-08-01 18:39:52,743 middleware 27392 14000 Is authenticated: True
+INFO 2025-08-01 18:39:52,743 middleware 27392 14000 Is AJAX: False
+INFO 2025-08-01 18:39:52,778 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:39:52,778 middleware 27392 14000 Path: /docente/clase/
+INFO 2025-08-01 18:39:52,779 middleware 27392 14000 URL Name: clase_asignada
+INFO 2025-08-01 18:39:52,779 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:39:52,784 middleware 27392 14000 User: docente1
+INFO 2025-08-01 18:39:52,785 middleware 27392 14000 Is authenticated: True
+INFO 2025-08-01 18:39:52,785 middleware 27392 14000 Is AJAX: False
+DEBUG 2025-08-01 18:39:52,786 middleware 27392 14000 URL clase_asignada no requiere protección específica
+DEBUG 2025-08-01 18:39:52,794 decorators 27392 14000 Docente acceso: docente1 a clases_asignadas_docente
+WARNING 2025-08-01 18:39:52,848 middleware 27392 14000 URL no encontrada: /docente/clase/None
+INFO 2025-08-01 18:39:54,618 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:39:54,618 middleware 27392 14000 Path: /sw.js
+INFO 2025-08-01 18:39:54,618 middleware 27392 14000 URL Name: service_worker
+INFO 2025-08-01 18:39:54,618 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:39:54,626 middleware 27392 14000 User: docente1
+INFO 2025-08-01 18:39:54,626 middleware 27392 14000 Is authenticated: True
+INFO 2025-08-01 18:39:54,626 middleware 27392 14000 Is AJAX: False
+INFO 2025-08-01 18:39:55,966 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:39:55,966 middleware 27392 14000 Path: /docente/modulo/1/niveles/
+INFO 2025-08-01 18:39:55,967 middleware 27392 14000 URL Name: docente_ver_niveles_modulo
+INFO 2025-08-01 18:39:55,967 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:39:55,971 middleware 27392 14000 User: docente1
+INFO 2025-08-01 18:39:55,971 middleware 27392 14000 Is authenticated: True
+INFO 2025-08-01 18:39:55,972 middleware 27392 14000 Is AJAX: False
+DEBUG 2025-08-01 18:39:55,972 middleware 27392 14000 URL docente_ver_niveles_modulo no requiere protección específica
+DEBUG 2025-08-01 18:39:55,981 decorators 27392 14000 Docente acceso: docente1 a docente_ver_niveles_modulo
+WARNING 2025-08-01 18:39:56,032 middleware 27392 14000 URL no encontrada: /docente/modulo/1/niveles/None
+INFO 2025-08-01 18:39:57,760 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:39:57,760 middleware 27392 14000 Path: /sw.js
+INFO 2025-08-01 18:39:57,760 middleware 27392 14000 URL Name: service_worker
+INFO 2025-08-01 18:39:57,760 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:39:57,768 middleware 27392 14000 User: docente1
+INFO 2025-08-01 18:39:57,768 middleware 27392 14000 Is authenticated: True
+INFO 2025-08-01 18:39:57,769 middleware 27392 14000 Is AJAX: False
+INFO 2025-08-01 18:39:58,039 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:39:58,039 middleware 27392 14000 Path: /docente/nivel/1/probar/
+INFO 2025-08-01 18:39:58,040 middleware 27392 14000 URL Name: docente_probar_nivel
+INFO 2025-08-01 18:39:58,040 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:39:58,044 middleware 27392 14000 User: docente1
+INFO 2025-08-01 18:39:58,044 middleware 27392 14000 Is authenticated: True
+INFO 2025-08-01 18:39:58,044 middleware 27392 14000 Is AJAX: False
+DEBUG 2025-08-01 18:39:58,044 middleware 27392 14000 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 18:39:58,055 decorators 27392 14000 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 18:39:58,109 middleware 27392 14000 URL no encontrada: /docente/nivel/1/probar/None
+INFO 2025-08-01 18:40:00,343 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:40:00,343 middleware 27392 14000 Path: /sw.js
+INFO 2025-08-01 18:40:00,343 middleware 27392 14000 URL Name: service_worker
+INFO 2025-08-01 18:40:00,349 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:40:00,355 middleware 27392 14000 User: docente1
+INFO 2025-08-01 18:40:00,356 middleware 27392 14000 Is authenticated: True
+INFO 2025-08-01 18:40:00,356 middleware 27392 14000 Is AJAX: False
+INFO 2025-08-01 18:40:54,236 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:40:54,236 middleware 27392 14000 Path: /docente/modulo/1/niveles/
+INFO 2025-08-01 18:40:54,236 middleware 27392 14000 URL Name: docente_ver_niveles_modulo
+INFO 2025-08-01 18:40:54,237 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:40:54,243 middleware 27392 14000 User: docente1
+INFO 2025-08-01 18:40:54,243 middleware 27392 14000 Is authenticated: True
+INFO 2025-08-01 18:40:54,244 middleware 27392 14000 Is AJAX: False
+DEBUG 2025-08-01 18:40:54,244 middleware 27392 14000 URL docente_ver_niveles_modulo no requiere protección específica
+DEBUG 2025-08-01 18:40:54,252 decorators 27392 14000 Docente acceso: docente1 a docente_ver_niveles_modulo
+WARNING 2025-08-01 18:40:54,321 middleware 27392 14000 URL no encontrada: /docente/modulo/1/niveles/None
+INFO 2025-08-01 18:40:55,586 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:40:55,586 middleware 27392 14000 Path: /docente/nivel/2/probar/
+INFO 2025-08-01 18:40:55,587 middleware 27392 14000 URL Name: docente_probar_nivel
+INFO 2025-08-01 18:40:55,587 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:40:55,591 middleware 27392 14000 User: docente1
+INFO 2025-08-01 18:40:55,591 middleware 27392 14000 Is authenticated: True
+INFO 2025-08-01 18:40:55,591 middleware 27392 14000 Is AJAX: False
+DEBUG 2025-08-01 18:40:55,593 middleware 27392 14000 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 18:40:55,605 decorators 27392 14000 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 18:40:55,676 middleware 27392 14000 URL no encontrada: /docente/nivel/2/probar/None
+INFO 2025-08-01 18:40:56,194 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:40:56,194 middleware 27392 14000 Path: /sw.js
+INFO 2025-08-01 18:40:56,195 middleware 27392 14000 URL Name: service_worker
+INFO 2025-08-01 18:40:56,195 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:40:56,203 middleware 27392 14000 User: docente1
+INFO 2025-08-01 18:40:56,204 middleware 27392 14000 Is authenticated: True
+INFO 2025-08-01 18:40:56,205 middleware 27392 14000 Is AJAX: False
+INFO 2025-08-01 18:41:00,403 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:41:00,403 middleware 27392 14000 Path: /sw.js
+INFO 2025-08-01 18:41:00,407 middleware 27392 14000 URL Name: service_worker
+INFO 2025-08-01 18:41:00,407 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:41:00,416 middleware 27392 14000 User: docente1
+INFO 2025-08-01 18:41:00,417 middleware 27392 14000 Is authenticated: True
+INFO 2025-08-01 18:41:00,417 middleware 27392 14000 Is AJAX: False
+INFO 2025-08-01 18:41:49,333 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:41:49,335 middleware 27392 14000 Path: /docente/modulo/1/niveles/
+INFO 2025-08-01 18:41:49,335 middleware 27392 14000 URL Name: docente_ver_niveles_modulo
+INFO 2025-08-01 18:41:49,335 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:41:49,342 middleware 27392 14000 User: docente1
+INFO 2025-08-01 18:41:49,343 middleware 27392 14000 Is authenticated: True
+INFO 2025-08-01 18:41:49,343 middleware 27392 14000 Is AJAX: False
+DEBUG 2025-08-01 18:41:49,343 middleware 27392 14000 URL docente_ver_niveles_modulo no requiere protección específica
+DEBUG 2025-08-01 18:41:49,357 decorators 27392 14000 Docente acceso: docente1 a docente_ver_niveles_modulo
+WARNING 2025-08-01 18:41:49,453 middleware 27392 14000 URL no encontrada: /docente/modulo/1/niveles/None
+INFO 2025-08-01 18:41:50,834 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:41:50,835 middleware 27392 14000 Path: /docente/nivel/3/probar/
+INFO 2025-08-01 18:41:50,835 middleware 27392 14000 URL Name: docente_probar_nivel
+INFO 2025-08-01 18:41:50,835 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:41:50,843 middleware 27392 14000 User: docente1
+INFO 2025-08-01 18:41:50,845 middleware 27392 14000 Is authenticated: True
+INFO 2025-08-01 18:41:50,845 middleware 27392 14000 Is AJAX: False
+DEBUG 2025-08-01 18:41:50,846 middleware 27392 14000 URL docente_probar_nivel no requiere protección específica
+DEBUG 2025-08-01 18:41:50,863 decorators 27392 14000 Docente acceso: docente1 a docente_probar_nivel
+WARNING 2025-08-01 18:41:50,978 middleware 27392 14000 URL no encontrada: /docente/nivel/3/probar/None
+INFO 2025-08-01 18:41:53,633 middleware 27392 14000 === MIDDLEWARE DEBUG ===
+INFO 2025-08-01 18:41:53,634 middleware 27392 14000 Path: /sw.js
+INFO 2025-08-01 18:41:53,634 middleware 27392 14000 URL Name: service_worker
+INFO 2025-08-01 18:41:53,634 middleware 27392 14000 Method: GET
+INFO 2025-08-01 18:41:53,640 middleware 27392 14000 User: docente1
+INFO 2025-08-01 18:41:53,642 middleware 27392 14000 Is authenticated: True
+INFO 2025-08-01 18:41:53,642 middleware 27392 14000 Is AJAX: False
