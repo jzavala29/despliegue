@@ -13,6 +13,101 @@
   <link rel="stylesheet" href="{% static 'css/sweetalert2.min.css' %}">
   <script src="{% static 'js/sweetalert2.min.js' %}"></script>
   <style>
+    .audio-button {
+                    background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%);
+                    border: none;
+                    border-radius: 50%;
+                    width: 50px;
+                    height: 50px;
+                    color: white;
+                    font-size: 1.2rem;
+                    cursor: pointer;
+                    transition: all 0.3s ease;
+                    box-shadow: 0 6px 12px rgba(139, 69, 173, 0.3);
+                    position: relative;
+                    overflow: hidden;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    margin-left: 15px;
+                    flex-shrink: 0;
+                }
+
+                .audio-button:hover {
+                    transform: scale(1.1) translateY(-2px);
+                    box-shadow: 0 8px 16px rgba(139, 69, 173, 0.4);
+                    background: linear-gradient(135deg, #a569bd 0%, #9b59b6 100%);
+                }
+
+                .audio-button:active {
+                    transform: scale(0.95);
+                }
+
+                .audio-button.playing {
+                    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+                    animation: audioPlaying 1s ease-in-out infinite alternate;
+                }
+
+                .audio-button.paused {
+                    background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
+                }
+
+                @keyframes audioPlaying {
+                    0% { transform: scale(1); }
+                    100% { transform: scale(1.05); }
+                }
+
+                /* Contenedor flexible para pregunta + botón */
+                .question-header-container {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    margin-bottom: 20px;
+                    flex-wrap: wrap;
+                    gap: 10px;
+                }
+
+                .question-header-container .instruction-card {
+                    flex: 1;
+                    margin-bottom: 0;
+                    margin-right: 10px;
+                    min-width: 300px;
+                }
+
+                /* Responsive para móviles */
+                @media (max-width: 768px) {
+                    .audio-button {
+                        width: 45px;
+                        height: 45px;
+                        font-size: 1rem;
+                        margin-left: 10px;
+                    }
+                    
+                    .question-header-container {
+                        flex-direction: column;
+                        align-items: center;
+                    }
+                    
+                    .question-header-container .instruction-card {
+                        margin-right: 0;
+                        margin-bottom: 10px;
+                        min-width: auto;
+                        width: 100%;
+                    }
+                }
+
+                @media (max-width: 480px) {
+                    .audio-button {
+                        width: 40px;
+                        height: 40px;
+                        font-size: 0.9rem;
+                        margin-left: 5px;
+                    }
+                }
+
+
+
+
     body {
       background: linear-gradient(-45deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4, #ffa726, #ef5350);
       background-size: 400% 400%;
@@ -705,10 +800,10 @@
               Pregunta 1 de 4
               <i class="fas fa-star ml-2"></i>
             </div>
-
+               
             <!-- PREGUNTA 1: Colorear las HORAS de azul y MINUTOS de verde -->
             <div class="instruction-card" id="instruction-card">
-              🕒 ¡Colorea las HORAS en <span style="color:blue">azul</span> y los MINUTOS en <span style="color:green">verde</span> haciendo clic!
+                🕒 ¡Colorea las HORAS en <span style="color:blue">azul</span> y los MINUTOS en <span style="color:green">verde</span> haciendo clic!
             </div>
 
             <div class="numbers-grid" id="numbers-container">
@@ -772,9 +867,21 @@
 
             <!-- PREGUNTA 3: Comparar números (mayor o menor) -->
             <div class="comparison-container" id="comparison-container">
-              <h3 style="color: #ff6b6b; text-align: center; font-size: 2.2rem; margin-bottom: 25px; font-weight: 800;">
-                🔢 ¿Cuál número es MAYOR?
-              </h3>
+                <div class="row">
+                    <div class="col-md-1"> 
+                        <button class="audio-button" id="audio-btn-2" onclick="playQuestionAudio(5)" title="Reproducir instrucciones">
+                            <i class="fas fa-play" id="audio-icon-2"></i>
+                        </button>
+                    
+                    </div>
+                    <div class="col-md-11">
+                        <h3 style="color: #ff6b6b; text-align: center; font-size: 2.2rem; margin-bottom: 25px; font-weight: 800;">
+                            🔢 ¿Cuál número es MAYOR?
+                        </h3>
+                    </div>
+                </div>
+
+              
               
               <div class="comparison-item" data-correct="8">
                 <div class="comparison-numbers">
@@ -874,6 +981,163 @@
   
 
     <script>
+
+
+        // Variables para controlar el audio
+        let currentAudio = null;
+        let audioElements = {};
+
+        // Crear elementos de audio para cada pregunta
+        function initializeAudioElements() {
+            audioElements = {
+                1: new Audio('/static/audio/Nivel3/azulparalospares.mp3'), // Cambia por tus rutas reales
+                2: new Audio('/static/audio/Nivel3/rojoparalosimpares.mp3'),
+                3: new Audio('/static/audio/Nivel3/pinteazul.mp3'), // Cambia por tus rutas reales
+                4: new Audio('/static/audio/Nivel3/pinteverde.mp3'),
+                5: new Audio('/static/audio/Nivel3/pregunta3.mp3'),
+                6: new Audio('/static/audio/Nivel3/pregunta4.mp3'),
+               
+                
+            };
+            
+            // Configurar eventos para cada audio
+            Object.keys(audioElements).forEach(questionNum => {
+                const audio = audioElements[questionNum];
+                
+                audio.addEventListener('loadstart', () => {
+                    console.log(`Audio ${questionNum} - Iniciando carga`);
+                });
+                
+                audio.addEventListener('canplaythrough', () => {
+                    console.log(`Audio ${questionNum} - Listo para reproducir`);
+                });
+                
+                audio.addEventListener('play', () => {
+                    updateAudioButton(questionNum, 'playing');
+                });
+                
+                audio.addEventListener('pause', () => {
+                    updateAudioButton(questionNum, 'paused');
+                });
+                
+                audio.addEventListener('ended', () => {
+                    updateAudioButton(questionNum, 'stopped');
+                    currentAudio = null;
+                });
+            });
+        }
+
+        // Función principal para reproducir audio de pregunta
+        function playQuestionAudio(questionNumber) {
+            console.log(`Reproduciendo audio de pregunta ${questionNumber}`);
+            
+            // Detener audio actual si está reproduciéndose
+            if (currentAudio && !currentAudio.paused) {
+                currentAudio.pause();
+                currentAudio.currentTime = 0;
+            }
+            
+            const audio = audioElements[questionNumber];
+            if (!audio) {
+                console.error(`No se encontró audio para pregunta ${questionNumber}`);
+                showAudioError(questionNumber);
+                return;
+            }
+            
+            const button = document.getElementById(`audio-btn-${questionNumber}`);
+            const icon = document.getElementById(`audio-icon-${questionNumber}`);
+            
+            try {
+                if (audio.paused) {
+                    // Reproducir
+                    currentAudio = audio;
+                    audio.currentTime = 0; // Reiniciar desde el principio
+                    audio.play();
+                    
+                    // Cambiar icono a pausa
+                    icon.classList.remove('fa-play');
+                    icon.classList.add('fa-pause');
+                    button.title = 'Pausar audio';
+                    
+                } else {
+                    // Pausar
+                    audio.pause();
+                    currentAudio = null;
+                    
+                    // Cambiar icono a play
+                    icon.classList.remove('fa-pause');
+                    icon.classList.add('fa-play');
+                    button.title = 'Reproducir instrucciones';
+                }
+            } catch (error) {
+                console.error(`Error reproduciendo audio ${questionNumber}:`, error);
+                showAudioError(questionNumber);
+            }
+        }
+
+        // Actualizar apariencia del botón según estado del audio
+        function updateAudioButton(questionNumber, state) {
+            const button = document.getElementById(`audio-btn-${questionNumber}`);
+            const icon = document.getElementById(`audio-icon-${questionNumber}`);
+            
+            if (!button || !icon) return;
+            
+            // Limpiar clases anteriores
+            button.classList.remove('playing', 'paused');
+            
+            switch (state) {
+                case 'playing':
+                    button.classList.add('playing');
+                    icon.classList.remove('fa-play');
+                    icon.classList.add('fa-pause');
+                    button.title = 'Pausar audio';
+                    break;
+                    
+                case 'paused':
+                    button.classList.add('paused');
+                    icon.classList.remove('fa-pause');
+                    icon.classList.add('fa-play');
+                    button.title = 'Continuar audio';
+                    break;
+                    
+                case 'stopped':
+                default:
+                    icon.classList.remove('fa-pause');
+                    icon.classList.add('fa-play');
+                    button.title = 'Reproducir instrucciones';
+                    break;
+            }
+        }
+
+        // Función para mostrar/ocultar botones según la pregunta actual
+        function updateQuestionAudioButton(questionNumber) {
+            // Ocultar todos los contenedores de audio
+            for (let i = 1; i <= 4; i++) {
+                const header = document.getElementById(`question${i}-header`);
+                if (header) {
+                    header.style.display = 'none';
+                }
+            }
+            
+            // Mostrar el contenedor de la pregunta actual
+            const currentHeader = document.getElementById(`question${questionNumber}-header`);
+            if (currentHeader) {
+                currentHeader.style.display = 'flex';
+            }
+            
+            // Detener cualquier audio que esté reproduciéndose
+            if (currentAudio && !currentAudio.paused) {
+                currentAudio.pause();
+                currentAudio.currentTime = 0;
+                currentAudio = null;
+            }
+            
+            // Resetear todos los botones
+            for (let i = 1; i <= 4; i++) {
+                updateAudioButton(i, 'stopped');
+            }
+        }
+
 
         // ✅ 1. DETECCIÓN ULTRA MEJORADA DE MODO DOCENTE
         console.log('🚀 === INICIANDO DETECCIÓN DE MODO ===');
@@ -1503,7 +1767,21 @@
                 
                 document.getElementById('main-instruction').innerHTML = '🚀 ¡Cuenta hacia atrás!';
                 document.getElementById('instruction-card').innerHTML = `
-                    🚀 Completa las secuencias contando hacia atrás
+                    <div class="row">
+                        <div class="col-md-1"> 
+                            <button class="audio-button" id="audio-btn-2" onclick="playQuestionAudio(6)" title="Reproducir instrucciones">
+                                <i class="fas fa-play" id="audio-icon-2"></i>
+                            </button>
+                        
+                        </div>
+                        <div class="col-md-11">
+                            🚀 Completa las secuencias contando hacia atrás
+                        </div>
+                    </div>
+
+                    
+
+                    
                 `;
             }
 
@@ -1513,6 +1791,7 @@
                 Pregunta ${currentQuestion} de ${totalQuestions}
                 <i class="fas fa-star ml-2"></i>
             `;
+            updateQuestionAudioButton(currentQuestion);
         }
 
         // Configurar pregunta 2: Pares e impares
@@ -1605,6 +1884,9 @@
                 <div class="color-selection-container" style="text-align: center; margin: 20px 0; padding: 20px; background: #f8f9fa; border-radius: 15px; border: 3px solid #e9ecef;">
                     <h4 style="margin-bottom: 15px; color: #333;">🎨 Elige tu color:</h4>
                     <div class="color-buttons" style="display: flex; justify-content: center; gap: 20px;">
+                        <button class="audio-button" id="audio-btn-2" onclick="playQuestionAudio(1)" title="Reproducir instrucciones">
+                            <i class="fas fa-play" id="audio-icon-2"></i>
+                        </button>
                         <button id="select-even" class="color-btn" style="
                             padding: 15px 25px; 
                             font-size: 1.1em; 
@@ -1617,6 +1899,9 @@
                             font-weight: bold;
                         ">
                             🔵 AZUL<br><small>(Para PARES)</small>
+                        </button>
+                        <button class="audio-button" id="audio-btn-2" onclick="playQuestionAudio(2)" title="Reproducir instrucciones">
+                            <i class="fas fa-play" id="audio-icon-2"></i>
                         </button>
                         <button id="select-odd" class="color-btn" style="
                             padding: 15px 25px; 
@@ -1775,40 +2060,48 @@
                 colorSelector = document.createElement('div');
                 colorSelector.id = 'color-selector';
                 colorSelector.innerHTML = `
-                    <div class="color-selection-container" style="text-align: center; margin: 20px 0; padding: 20px; background: #f8f9fa; border-radius: 15px; border: 3px solid #e9ecef;">
-                        <h4 style="margin-bottom: 15px; color: #333;">🎨 Primero elige tu pincel:</h4>
-                        <div class="color-buttons" style="display: flex; justify-content: center; gap: 20px;">
-                            <button id="select-hora" class="color-btn" style="
-                                padding: 15px 25px; 
-                                font-size: 1.1em; 
-                                border: 3px solid #007bff; 
-                                background: #007bff; 
-                                color: white; 
-                                border-radius: 10px; 
-                                cursor: pointer;
-                                transition: all 0.3s ease;
-                                font-weight: bold;
-                            ">
-                                🕐 Pincel AZUL<br><small>(Para HORAS)</small>
-                            </button>
-                            <button id="select-minuto" class="color-btn" style="
-                                padding: 15px 25px; 
-                                font-size: 1.1em; 
-                                border: 3px solid #28a745; 
-                                background: #28a745; 
-                                color: white; 
-                                border-radius: 10px; 
-                                cursor: pointer;
-                                transition: all 0.3s ease;
-                                font-weight: bold;
-                            ">
-                                ⏰ Pincel VERDE<br><small>(Para MINUTOS)</small>
-                            </button>
+                    <div class="question-header-container" id="question1-header">
+                        <div class="color-selection-container" style="text-align: center; margin: 20px 0; padding: 20px; background: #f8f9fa; border-radius: 15px; border: 3px solid #e9ecef;">
+                            <h4 style="margin-bottom: 15px; color: #333;">🎨 Primero elige tu pincel:</h4>
+                            <div class="color-buttons" style="display: flex; justify-content: center; gap: 20px;">
+                                <button class="audio-button" id="audio-btn-2" onclick="playQuestionAudio(3)" title="Reproducir instrucciones">
+                                    <i class="fas fa-play" id="audio-icon-2"></i>
+                                </button>
+                                <button id="select-hora" class="color-btn" style="
+                                    padding: 15px 25px; 
+                                    font-size: 1.1em; 
+                                    border: 3px solid #007bff; 
+                                    background: #007bff; 
+                                    color: white; 
+                                    border-radius: 10px; 
+                                    cursor: pointer;
+                                    transition: all 0.3s ease;
+                                    font-weight: bold;
+                                ">
+                                    🕐 Pincel AZUL<br><small>(Para HORAS)</small>
+                                </button>
+                                <button class="audio-button" id="audio-btn-2" onclick="playQuestionAudio(4)" title="Reproducir instrucciones">
+                                    <i class="fas fa-play" id="audio-icon-2"></i>
+                                </button>
+                                <button id="select-minuto" class="color-btn" style="
+                                    padding: 15px 25px; 
+                                    font-size: 1.1em; 
+                                    border: 3px solid #28a745; 
+                                    background: #28a745; 
+                                    color: white; 
+                                    border-radius: 10px; 
+                                    cursor: pointer;
+                                    transition: all 0.3s ease;
+                                    font-weight: bold;
+                                ">
+                                    ⏰ Pincel VERDE<br><small>(Para MINUTOS)</small>
+                                </button>
+                            </div>
+                            <div id="selected-color-indicator" style="margin-top: 15px; font-size: 1.2em; font-weight: bold; min-height: 30px;">
+                                👆 Selecciona un pincel para empezar a pintar
+                            </div>
                         </div>
-                        <div id="selected-color-indicator" style="margin-top: 15px; font-size: 1.2em; font-weight: bold; min-height: 30px;">
-                            👆 Selecciona un pincel para empezar a pintar
-                        </div>
-                    </div>
+                    </div>  
                 `;
                 
                 const numbersContainer = document.getElementById('numbers-container');
@@ -2543,6 +2836,9 @@
                     window.location.reload();
                 });
             });
+
+            // AGREGAR ESTA LÍNEA:
+            initializeAudioElements();
             
             // Agregar atajo de teclado para responder (tecla Enter)
             document.addEventListener('keydown', function(e) {

@@ -1420,6 +1420,99 @@
             font-family: monospace;
             font-size: 12px;
         }
+
+        /* Estilos para botones de audio */
+        .audio-button {
+            background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%);
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            color: white;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 12px rgba(139, 69, 173, 0.3);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 15px;
+            flex-shrink: 0;
+        }
+
+        .audio-button:hover {
+            transform: scale(1.1) translateY(-2px);
+            box-shadow: 0 8px 16px rgba(139, 69, 173, 0.4);
+            background: linear-gradient(135deg, #a569bd 0%, #9b59b6 100%);
+        }
+
+        .audio-button:active {
+            transform: scale(0.95);
+        }
+
+        .audio-button.playing {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            animation: audioPlaying 1s ease-in-out infinite alternate;
+        }
+
+        .audio-button.paused {
+            background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
+        }
+
+        @keyframes audioPlaying {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.05); }
+        }
+
+        /* Contenedor flexible para pregunta + botón */
+        .question-header-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .question-header-container .instruction-card {
+            flex: 1;
+            margin-bottom: 0;
+            margin-right: 10px;
+            min-width: 300px;
+        }
+
+        /* Responsive para móviles */
+        @media (max-width: 768px) {
+            .audio-button {
+                width: 45px;
+                height: 45px;
+                font-size: 1rem;
+                margin-left: 10px;
+            }
+            
+            .question-header-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .question-header-container .instruction-card {
+                margin-right: 0;
+                margin-bottom: 10px;
+                min-width: auto;
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .audio-button {
+                width: 40px;
+                height: 40px;
+                font-size: 0.9rem;
+                margin-left: 5px;
+            }
+        }
     </style>
 {% endblock %}
 
@@ -1478,57 +1571,117 @@
                         </div>
 
                         <!-- Instructions -->
-                        <div class="instruction-card" id="instruction-card">
-                            <i class="fas fa-star mr-2"></i>
-                            ¡Selecciona TODOS los números que contengan <strong>2</strong> y
-                            <strong>4</strong>!
-                            <i class="fas fa-star ml-2"></i>
+                        <div class="question-header-container" id="question1-header">
+                            <button class="audio-button" id="audio-btn-1" onclick="playQuestionAudio(1)" title="Reproducir instrucciones">
+                                <i class="fas fa-play" id="audio-icon-1"></i>
+                            </button>
+                            <div class="instruction-card" id="instruction-card">
+                                <i class="fas fa-star mr-2"></i>
+                                ¡Selecciona TODOS los números que contengan <strong>2</strong> y <strong>4</strong>!
+                                <i class="fas fa-star ml-2"></i>
+                            </div>
+                            
                         </div>
-
                         <!-- Numbers Grid (para preguntas normales) -->
                         <div class="numbers-grid" id="numbers-container">
                             <!-- Los números se generarán con JavaScript -->
                         </div>
 
                         <!-- Multiple Choice Table (para la pregunta especial) -->
+                         
                         <div class="multiple-choice-table" id="multiple-choice-container" style="display: none;">
-                            <h3>Presiona el número que corresponde:</h3>
-
-                            <div class="choice-row" data-question="cuarenta-y-dos">
-                                <div class="choice-label">Cuarenta y dos:</div>
-                                <div class="choice-options">
-                                    <div class="choice-option" data-value="24">24</div>
-                                    <div class="choice-option" data-value="42">42</div>
-                                    <div class="choice-option" data-value="52">52</div>
+                            <div class="row">
+                                <div class="col-md-1"> 
+                                    <button class="audio-button" id="audio-btn-2" onclick="playQuestionAudio(2)" title="Reproducir instrucciones">
+                                        <i class="fas fa-play" id="audio-icon-2"></i>
+                                    </button>
+                                   
+                                </div>
+                                <div class="col-md-11">
+                                     <h3>Presiona el número que corresponde:</h3>
+                                </div>
+                            </div>
+                           <br>
+                            <div class="row">
+                                <div class="col-md-1"> 
+                                    <button class="audio-button" id="audio-btn-2" onclick="playQuestionAudio(5)" title="Reproducir instrucciones">
+                                        <i class="fas fa-play" id="audio-icon-2"></i>
+                                    </button>
+                                   
+                                </div>
+                                <div class="col-md-11">
+                                    <div class="choice-row" data-question="cuarenta-y-dos">
+                                        <div class="choice-label">Cuarenta y dos:</div>
+                                        <div class="choice-options">
+                                            <div class="choice-option" data-value="24">24</div>
+                                            <div class="choice-option" data-value="42">42</div>
+                                            <div class="choice-option" data-value="52">52</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <br>
+                            <div class="row">
+                                <div class="col-md-1"> 
+                                    <button class="audio-button" id="audio-btn-2" onclick="playQuestionAudio(6)" title="Reproducir instrucciones">
+                                        <i class="fas fa-play" id="audio-icon-2"></i>
+                                    </button>
+                                   
+                                </div>
+                                <div class="col-md-11">
+                                    <div class="choice-row" data-question="cincuenta-y-seis">
+                                        <div class="choice-label">Cincuenta y seis:</div>
+                                        <div class="choice-options">
+                                            <div class="choice-option" data-value="56">56</div>
+                                            <div class="choice-option" data-value="46">46</div>
+                                            <div class="choice-option" data-value="59">59</div>
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
 
-                            <div class="choice-row" data-question="cincuenta-y-seis">
-                                <div class="choice-label">Cincuenta y seis:</div>
-                                <div class="choice-options">
-                                    <div class="choice-option" data-value="56">56</div>
-                                    <div class="choice-option" data-value="46">46</div>
-                                    <div class="choice-option" data-value="59">59</div>
+                            
+                            <br>
+                            <div class="row">
+                                <div class="col-md-1"> 
+                                    <button class="audio-button" id="audio-btn-2" onclick="playQuestionAudio(7)" title="Reproducir instrucciones">
+                                        <i class="fas fa-play" id="audio-icon-2"></i>
+                                    </button>
+                                   
+                                </div>
+                                <div class="col-md-11">
+                                    <div class="choice-row" data-question="treinta-y-cuatro">
+                                        <div class="choice-label">Treinta y cuatro:</div>
+                                        <div class="choice-options">
+                                            <div class="choice-option" data-value="43">43</div>
+                                            <div class="choice-option" data-value="34">34</div>
+                                            <div class="choice-option" data-value="54">54</div>
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
-
-                            <div class="choice-row" data-question="treinta-y-cuatro">
-                                <div class="choice-label">Treinta y cuatro:</div>
-                                <div class="choice-options">
-                                    <div class="choice-option" data-value="43">43</div>
-                                    <div class="choice-option" data-value="34">34</div>
-                                    <div class="choice-option" data-value="54">54</div>
+                            
+                            <br>
+                            <div class="row">
+                                <div class="col-md-1"> 
+                                    <button class="audio-button" id="audio-btn-2" onclick="playQuestionAudio(8)" title="Reproducir instrucciones">
+                                        <i class="fas fa-play" id="audio-icon-2"></i>
+                                    </button>
+                                   
+                                </div>
+                                <div class="col-md-11">
+                                    <div class="choice-row" data-question="veinticuatro">
+                                        <div class="choice-label">Veinticuatro:</div>
+                                        <div class="choice-options">
+                                            <div class="choice-option" data-value="14">14</div>
+                                            <div class="choice-option" data-value="44">44</div>
+                                            <div class="choice-option" data-value="24">24</div>
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
-
-                            <div class="choice-row" data-question="veinticuatro">
-                                <div class="choice-label">Veinticuatro:</div>
-                                <div class="choice-options">
-                                    <div class="choice-option" data-value="14">14</div>
-                                    <div class="choice-option" data-value="44">44</div>
-                                    <div class="choice-option" data-value="24">24</div>
-                                </div>
-                            </div>
+                            
                         </div>
 
                         <!-- Drag and Drop Question -->
@@ -1536,20 +1689,31 @@
                             <h3 style="color: #ff6b6b; text-align: center; font-size: 1.8rem; margin-bottom: 20px; font-weight: 800;">
                                 📊 ¡Ordena los números de MAYOR a MENOR! 📊
                             </h3>
-                            
-                            <!-- NUEVA INSTRUCCIÓN PARA EL SISTEMA DE CLICK -->
-                            <div class="click-instruction" style="
-                                background: linear-gradient(135deg, #ff6b6b 0%, #e74c3c 100%);
-                                color: white;
-                                padding: 15px;
-                                border-radius: 10px;
-                                margin-bottom: 20px;
-                                text-align: center;
-                                font-weight: bold;
-                            ">
-                                🖱️ <strong>Instrucciones:</strong> Haz clic en los números en el orden correcto (de MAYOR a MENOR).
-                                <br>💡 <strong>Tip:</strong> Puedes hacer clic en las casillas naranjas para quitar números.
+                            <div class="row">
+                                <div class="col-md-1"> 
+                                    <button class="audio-button" id="audio-btn-2" onclick="playQuestionAudio(3)" title="Reproducir instrucciones">
+                                        <i class="fas fa-play" id="audio-icon-2"></i>
+                                    </button>
+                                   
+                                </div>
+                                <div class="col-md-11">
+                                    <!-- NUEVA INSTRUCCIÓN PARA EL SISTEMA DE CLICK -->
+                                    <div class="click-instruction" style="
+                                        background: linear-gradient(135deg, #ff6b6b 0%, #e74c3c 100%);
+                                        color: white;
+                                        padding: 15px;
+                                        border-radius: 10px;
+                                        margin-bottom: 20px;
+                                        text-align: center;
+                                        font-weight: bold;
+                                    ">
+                                        🖱️ <strong>Instrucciones:</strong> Haz clic en los números en el orden correcto (de MAYOR a MENOR).
+                                        <br>💡 <strong>Tip:</strong> Puedes hacer clic en las casillas naranjas para quitar números.
+                                    </div>
+                                </div>
                             </div>
+                            
+                            
                             
                             <div class="drag-numbers-to-sort" id="drag-numbers-to-sort">
                                 <div class="drag-sortable-number" data-value="37" draggable="false">37</div>
@@ -1572,10 +1736,20 @@
                             <h3 style="color: #ff6b6b; text-align: center; font-size: 2rem; margin-bottom: 10px; font-weight: 800;">
                                 🎯 ¡Une cada número con su cantidad! 🎯
                             </h3>
-                            
-                            <div class="instruction">
-                                <strong>Instrucciones:</strong> Primero haz clic en un número, luego haz clic en la cajita que tenga esa cantidad de elementos. ¡Cada número tiene su propio color! 🌈
+                            <div class="row">
+                                <div class="col-md-1"> 
+                                    <button class="audio-button" id="audio-btn-2" onclick="playQuestionAudio(4)" title="Reproducir instrucciones">
+                                        <i class="fas fa-play" id="audio-icon-2"></i>
+                                    </button>
+                                   
+                                </div>
+                                <div class="col-md-11">
+                                    <div class="instruction">
+                                        <strong>Instrucciones:</strong> Primero haz clic en un número, luego haz clic en la cajita que tenga esa cantidad de elementos. ¡Cada número tiene su propio color! 🌈
+                                    </div>
+                                </div>
                             </div>
+                            
                             
                             <div class="matching-content">
                                 <div class="matching-left-column">
@@ -1669,6 +1843,166 @@
 {% block js %}
     
     <script>
+        // Variables para controlar el audio
+        let currentAudio = null;
+        let audioElements = {};
+
+        // Crear elementos de audio para cada pregunta
+        function initializeAudioElements() {
+            audioElements = {
+                1: new Audio('/static/audio/Nivel1/pregunta1.mp3'), // Cambia por tus rutas reales
+                2: new Audio('/static/audio/Nivel1/pregunta2.mp3'),
+                3: new Audio('/static/audio/Nivel1/pregunta3.mp3'),
+                4: new Audio('/static/audio/Nivel1/pregunta4.mp3'),
+                5: new Audio('/static/audio/Nivel1/cuarentaYdos.mp3'),
+                6: new Audio('/static/audio/Nivel1/cincuentaYSeis.mp3'),
+                7: new Audio('/static/audio/Nivel1/treintaYCuatro.mp3'),
+                8: new Audio('/static/audio/Nivel1/veinticuatro.mp3'),
+            };
+            
+            // Configurar eventos para cada audio
+            Object.keys(audioElements).forEach(questionNum => {
+                const audio = audioElements[questionNum];
+                
+                audio.addEventListener('loadstart', () => {
+                    console.log(`Audio ${questionNum} - Iniciando carga`);
+                });
+                
+                audio.addEventListener('canplaythrough', () => {
+                    console.log(`Audio ${questionNum} - Listo para reproducir`);
+                });
+                
+                audio.addEventListener('play', () => {
+                    updateAudioButton(questionNum, 'playing');
+                });
+                
+                audio.addEventListener('pause', () => {
+                    updateAudioButton(questionNum, 'paused');
+                });
+                
+                audio.addEventListener('ended', () => {
+                    updateAudioButton(questionNum, 'stopped');
+                    currentAudio = null;
+                });
+            });
+        }
+
+        // Función principal para reproducir audio de pregunta
+        function playQuestionAudio(questionNumber) {
+            console.log(`Reproduciendo audio de pregunta ${questionNumber}`);
+            
+            // Detener audio actual si está reproduciéndose
+            if (currentAudio && !currentAudio.paused) {
+                currentAudio.pause();
+                currentAudio.currentTime = 0;
+            }
+            
+            const audio = audioElements[questionNumber];
+            if (!audio) {
+                console.error(`No se encontró audio para pregunta ${questionNumber}`);
+                showAudioError(questionNumber);
+                return;
+            }
+            
+            const button = document.getElementById(`audio-btn-${questionNumber}`);
+            const icon = document.getElementById(`audio-icon-${questionNumber}`);
+            
+            try {
+                if (audio.paused) {
+                    // Reproducir
+                    currentAudio = audio;
+                    audio.currentTime = 0; // Reiniciar desde el principio
+                    audio.play();
+                    
+                    // Cambiar icono a pausa
+                    icon.classList.remove('fa-play');
+                    icon.classList.add('fa-pause');
+                    button.title = 'Pausar audio';
+                    
+                } else {
+                    // Pausar
+                    audio.pause();
+                    currentAudio = null;
+                    
+                    // Cambiar icono a play
+                    icon.classList.remove('fa-pause');
+                    icon.classList.add('fa-play');
+                    button.title = 'Reproducir instrucciones';
+                }
+            } catch (error) {
+                console.error(`Error reproduciendo audio ${questionNumber}:`, error);
+                showAudioError(questionNumber);
+            }
+        }
+
+        // Actualizar apariencia del botón según estado del audio
+        function updateAudioButton(questionNumber, state) {
+            const button = document.getElementById(`audio-btn-${questionNumber}`);
+            const icon = document.getElementById(`audio-icon-${questionNumber}`);
+            
+            if (!button || !icon) return;
+            
+            // Limpiar clases anteriores
+            button.classList.remove('playing', 'paused');
+            
+            switch (state) {
+                case 'playing':
+                    button.classList.add('playing');
+                    icon.classList.remove('fa-play');
+                    icon.classList.add('fa-pause');
+                    button.title = 'Pausar audio';
+                    break;
+                    
+                case 'paused':
+                    button.classList.add('paused');
+                    icon.classList.remove('fa-pause');
+                    icon.classList.add('fa-play');
+                    button.title = 'Continuar audio';
+                    break;
+                    
+                case 'stopped':
+                default:
+                    icon.classList.remove('fa-pause');
+                    icon.classList.add('fa-play');
+                    button.title = 'Reproducir instrucciones';
+                    break;
+            }
+        }
+
+        // Función para mostrar/ocultar botones según la pregunta actual
+        function updateQuestionAudioButton(questionNumber) {
+            // Ocultar todos los contenedores de audio
+            for (let i = 1; i <= 4; i++) {
+                const header = document.getElementById(`question${i}-header`);
+                if (header) {
+                    header.style.display = 'none';
+                }
+            }
+            
+            // Mostrar el contenedor de la pregunta actual
+            const currentHeader = document.getElementById(`question${questionNumber}-header`);
+            if (currentHeader) {
+                currentHeader.style.display = 'flex';
+            }
+            
+            // Detener cualquier audio que esté reproduciéndose
+            if (currentAudio && !currentAudio.paused) {
+                currentAudio.pause();
+                currentAudio.currentTime = 0;
+                currentAudio = null;
+            }
+            
+            // Resetear todos los botones
+            for (let i = 1; i <= 4; i++) {
+                updateAudioButton(i, 'stopped');
+            }
+        }
+
+
+
+
+
+
         // ✅ 1. DETECCIÓN ULTRA MEJORADA DE MODO DOCENTE
         console.log('🚀 === INICIANDO DETECCIÓN DE MODO ===');
 
@@ -2318,6 +2652,8 @@
             
             // Resetear botón de respuesta
             document.getElementById('answer-btn').disabled = true;
+
+            updateQuestionAudioButton(2);
         }
 
         // Función corregida para mostrar números en la pantalla
@@ -2430,6 +2766,8 @@
             }
             
             console.log('🎯 === FIN displayNumbers() ===');
+
+            updateQuestionAudioButton(currentQuestion);
         }
 
 
@@ -2496,6 +2834,7 @@
 
             // Inicializar el nuevo sistema
             initClickToOrder();
+            updateQuestionAudioButton(3);
         }
 
         // Variables para drag and drop
@@ -3445,6 +3784,9 @@
                     window.location.reload();
                 });
             });
+
+            // AGREGAR ESTA LÍNEA:
+            initializeAudioElements();
             
             // Agregar atajo de teclado para responder (tecla Enter)
             document.addEventListener('keydown', function(e) {
@@ -3519,6 +3861,8 @@
                 document.querySelectorAll('.matching-dots').forEach(dots => {
                     dots.addEventListener('click', selectDots);
                 });
+
+                updateQuestionAudioButton(4);
         }
 
         function selectMatchingNumber(event) {
