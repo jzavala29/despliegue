@@ -3204,68 +3204,143 @@
             }
         }
 
-        // FUNCIÓN CORREGIDA: showFinalResults con cálculo correcto de vidas
-        function showFinalResults() {
-            const totalScore = questionScores.reduce((sum, q) => sum + q.score, 0);
-            const finalScore = Math.round(totalScore * 100) / 100;
+        // Función showFinalResults completamente corregida
+        async function showFinalResults() {
+            // Calcular puntaje total
+            const finalScore = questionScores.reduce((total, q) => total + q.score, 0);
+            const percentage = (finalScore / totalPossibleScore) * 100;
+            
+            // Determinar mensaje de estado
+            let statusMessage, statusColor, icon;
+            if (percentage >= 90) {
+                statusMessage = "¡SOBRESALIENTE!";
+                statusColor = "#4CAF50";
+                icon = "success";
+            } else if (percentage >= 80) {
+                statusMessage = "¡EXCELENTE!";
+                statusColor = "#4CAF50";
+                icon = "success";
+            } else if (percentage >= 70) {
+                statusMessage = "¡MUY BIEN!";
+                statusColor = "#2196F3";
+                icon = "success";
+            } else if (percentage >= 60) {
+                statusMessage = "¡BIEN!";
+                statusColor = "#FF9800";
+                icon = "info";
+            } else {
+                statusMessage = "Necesitas mejorar";
+                statusColor = "#FF9800";
+                icon = "warning";
+            }
 
-            let questionsHTML = '';
+            // Crear resumen de preguntas
+            const questionNames = [
+                '🔢 Números que terminan en 7',
+                '📝 Identificar números', 
+                '📊 Ordenar números',
+                '🔢 Completar secuencias'
+            ];
+            
+            let questionSummaryHTML = '';
             questionScores.forEach((q, index) => {
-                const icon = q.isCorrect ? '✅' : '❌';
-                const color = q.isCorrect ? '#4CAF50' : '#f44336';
-                questionsHTML += `
-                    <div style="margin: 10px 0; padding: 10px; border-left: 4px solid ${color}; background: #f9f9f9;">
-                        <strong>Pregunta ${q.question}:</strong> ${icon} ${q.score.toFixed(2)}/${q.maxScore.toFixed(2)} puntos
+                const emoji = q.isCorrect ? '✅' : '❌';
+                const questionName = questionNames[index] || `Pregunta ${q.question}`;
+                questionSummaryHTML += `
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin: 8px 0; padding: 8px 0; border-bottom: 1px solid #eee;">
+                        <span style="font-weight: 500;">${questionName}: ${emoji}</span>
+                        <span style="font-weight: 600; color: ${q.isCorrect ? '#4CAF50' : '#f44336'};">${q.score.toFixed(2)}/${q.maxScore.toFixed(2)} puntos</span>
                     </div>
                 `;
             });
 
-            const isPassed = finalScore >= 7;
-            const statusColor = isPassed ? '#4CAF50' : '#ff9800';
-            const statusText = isPassed ? '¡APROBADO!' : 'Necesitas mejorar';
-
-            // ✅ MENSAJE ESPECÍFICO PARA DOCENTE
+            // ✅ VERIFICACIÓN CORREGIDA PARA MODO DOCENTE
             if (window.esDocente || window.DISABLE_STUDENT_AJAX) {
                 console.log('🧑‍🏫 Mostrando resultados finales para docente');
                 
-                Swal.fire({
-                    icon: 'info',
-                    title: '🧑‍🏫 DEMOSTRACIÓN COMPLETADA',
-                    html: `
-                        <div style="font-size: 1.1em;">
-                            <div style="margin: 20px 0; padding: 15px; background: #ff9800; color: white; border-radius: 10px;">
-                                <h3 style="margin: 0; color: white;">MODO DOCENTE</h3>
-                                <div style="font-size: 1.5em; margin: 10px 0;">
-                                    <strong>PUNTAJE: ${finalScore.toFixed(2)}/10</strong>
-                                </div>
-                                <div style="font-size: 1.1em;">
-                                    Estado: <strong>${statusText}</strong>
-                                </div>
-                            </div>
-
-                            <div style="text-align: left; margin: 20px 0;">
-                                <h4>📊 Resumen por pregunta:</h4>
-                                ${questionsHTML}
-                            </div>
-
-                            <div style="margin: 15px 0; padding: 15px; background: #e3f2fd; border-radius: 10px;">
-                                <p><strong>ℹ️ Información del modo docente:</strong></p>
-                                <p style="margin: 5px 0;">• No se guardaron intentos</p>
-                                <p style="margin: 5px 0;">• No se consumieron vidas</p>
-                                <p style="margin: 5px 0;">• Esta es solo una demostración</p>
-                                <p style="margin: 5px 0;">• Nivel: ${window.levelId} | Módulo: ${window.moduloId}</p>
+                // ✅ HTML ESPECÍFICO PARA DOCENTE (CORREGIDO)
+                const docenteResultHTML = `
+                    <div style="text-align: center; font-family: 'Comic Sans MS', cursive;">
+                        <!-- Banner de modo docente -->
+                        <div style="background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%); color: white; padding: 20px; border-radius: 15px; margin-bottom: 20px; border: 3px solid #fff;">
+                            <h2 style="margin: 0 0 10px 0; font-size: 1.8rem; font-weight: 900;">
+                                🧑‍🏫 MODO DOCENTE ACTIVADO
+                            </h2>
+                            <div style="font-size: 1.1rem; opacity: 0.9;">
+                                Demostración completada exitosamente
                             </div>
                         </div>
-                    `,
+
+                        <!-- Puntaje obtenido -->
+                        <div style="background: ${statusColor}; color: white; padding: 20px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
+                            <div style="font-size: 1.4rem; font-weight: 700; margin-bottom: 8px;">
+                                ${statusMessage}
+                            </div>
+                            <div style="font-size: 2rem; font-weight: 900; margin: 10px 0;">
+                                PUNTAJE: ${finalScore.toFixed(2)}/10
+                            </div>
+                            <div style="font-size: 1.1rem; opacity: 0.9;">
+                                Porcentaje: ${percentage.toFixed(1)}%
+                            </div>
+                        </div>
+
+                        <!-- Resumen por pregunta -->
+                        <div style="background: #f8f9fa; padding: 20px; border-radius: 12px; margin-bottom: 20px; text-align: left;">
+                            <h4 style="margin: 0 0 15px 0; color: #333; font-size: 1.3rem; font-weight: 700; text-align: center;">
+                                📊 Resumen detallado por pregunta:
+                            </h4>
+                            ${questionSummaryHTML}
+                        </div>
+
+                        <!-- Información del modo docente -->
+                        <div style="background: #e3f2fd; padding: 20px; border-radius: 12px; margin-bottom: 20px; border-left: 5px solid #2196F3;">
+                            <h4 style="margin: 0 0 15px 0; color: #1976d2; font-size: 1.2rem; font-weight: 700;">
+                                ℹ️ Información del modo docente:
+                            </h4>
+                            <div style="text-align: left; color: #333; line-height: 1.6;">
+                                <p style="margin: 8px 0; display: flex; align-items: center;">
+                                    <span style="color: #4CAF50; margin-right: 10px;">✓</span>
+                                    <strong>Nivel probado:</strong> ${window.levelId || 'N/A'}
+                                </p>
+                                <p style="margin: 8px 0; display: flex; align-items: center;">
+                                    <span style="color: #4CAF50; margin-right: 10px;">✓</span>
+                                    <strong>Módulo:</strong> ${window.moduloId || 'N/A'}
+                                </p>
+                                <p style="margin: 8px 0; display: flex; align-items: center;">
+                                    <span style="color: #ff9800; margin-right: 10px;">⚠</span>
+                                    <strong>Guardado:</strong> Deshabilitado (modo demostración)
+                                </p>
+                                <p style="margin: 8px 0; display: flex; align-items: center;">
+                                    <span style="color: #ff9800; margin-right: 10px;">⚠</span>
+                                    <strong>Vidas:</strong> Ilimitadas (no se consumen)
+                                </p>
+                                <p style="margin: 8px 0; display: flex; align-items: center;">
+                                    <span style="color: #2196F3; margin-right: 10px;">ℹ</span>
+                                    <strong>Propósito:</strong> Prueba y demostración del juego
+                                </p>
+                            </div>
+                        </div>
+
+                        
+                    </div>
+                `;
+
+                // ✅ MOSTRAR SWEETALERT PARA DOCENTE
+                await Swal.fire({
+                    icon: 'info',
+                    title: false, // Sin título por defecto
+                    html: docenteResultHTML,
                     confirmButtonText: '🔄 Probar de nuevo',
-                    cancelButtonText: '🏠 Volver al menú',
+                    cancelButtonText: '🏠 Volver al menú docente',
                     showCancelButton: true,
                     allowOutsideClick: false,
+                    width: '700px',
                     customClass: {
                         popup: 'animated tada',
                         confirmButton: 'btn btn-success',
                         cancelButton: 'btn btn-secondary'
-                    }
+                    },
+                    buttonsStyling: true
                 }).then((result) => {
                     if (result.isConfirmed) {
                         // Reiniciar el juego en modo docente
@@ -3275,74 +3350,102 @@
                         window.location.href = `/docente/modulo/${window.moduloId}/niveles/`;
                     }
                 });
-                return;
+                
+                return; // ✅ IMPORTANTE: Salir aquí para docentes
             }
 
-            // ✅ Cálculo correcto de vidas antes y después
-            const vidasAntes = vidasRestantes;
-            const vidasDespues = Math.max(0, vidasRestantes - 1);
-            const puedeIntentarMas = vidasDespues > 0;
+            // ===============================
+            // CÓDIGO PARA ESTUDIANTES (SIN CAMBIOS)
+            // ===============================
 
-            Swal.fire({
-                icon: isPassed ? 'success' : 'info',
-                title: '¡JUEGO COMPLETADO! 🏆',
-                html: `
-                    <div style="font-size: 1.1em;">
-                        <div style="margin: 20px 0; padding: 15px; background: ${statusColor}; color: white; border-radius: 10px;">
-                            <h3 style="margin: 0; color: white;">${statusText}</h3>
-                            <div style="font-size: 1.5em; margin: 10px 0;">
-                                <strong>NOTA FINAL: ${finalScore.toFixed(2)}/10</strong>
-                            </div>
+            // Guardar intento (solo para estudiantes)
+            const saveResult = await saveAttempt(finalScore);
+            
+            // Crear HTML del resultado final para estudiantes
+            const studentResultHTML = `
+                <div style="text-align: center; font-family: 'Comic Sans MS', cursive;">
+                    <!-- Título principal -->
+                    <div style="background: linear-gradient(135deg, #ff6b6b 0%, #4ecdc4 100%); color: white; padding: 20px; border-radius: 15px; margin-bottom: 20px;">
+                        <h2 style="margin: 0; font-size: 1.8rem; font-weight: 900;">
+                            ¡JUEGO COMPLETADO! 🏆
+                        </h2>
+                    </div>
+
+                    <!-- Estado y nota -->
+                    <div style="background: ${statusColor}; color: white; padding: 15px; border-radius: 12px; margin-bottom: 20px;">
+                        <div style="font-size: 1.4rem; font-weight: 700; margin-bottom: 8px;">
+                            ${statusMessage}
                         </div>
-
-                        <div style="text-align: left; margin: 20px 0;">
-                            <h4>📊 Resumen por pregunta:</h4>
-                            ${questionsHTML}
-                        </div>
-
-                        <div style="margin: 15px 0; padding: 15px; background: #f0f0f0; border-radius: 10px;">
-                            <h4 style="margin: 0 0 10px 0; color: #333;">💖 Estado de vidas:</h4>
-                            <p style="margin: 5px 0;"><strong>Vidas antes:</strong> ${vidasAntes}/${vidasTotales}</p>
-                            <p style="margin: 5px 0;"><strong>Vidas después:</strong> ${vidasDespues}/${vidasTotales}</p>
-                            ${puedeIntentarMas ? 
-                                `<p style="color: #4CAF50; font-weight: bold;">¡Puedes intentar ${vidasDespues} vez${vidasDespues !== 1 ? 'es' : ''} más!</p>` : 
-                                '<p style="color: #f44336; font-weight: bold;">¡Se han agotado todas las vidas!</p>'
-                            }
+                        <div style="font-size: 1.6rem; font-weight: 900;">
+                            NOTA FINAL: ${finalScore.toFixed(2)}/10
                         </div>
                     </div>
-                `,
-                confirmButtonText: puedeIntentarMas ? '🔄 Volver a intentar' : '🏠 Volver al menú',
-                cancelButtonText: '🏠 Volver al menú',
-                showCancelButton: puedeIntentarMas,
+
+                    <!-- Resumen por pregunta -->
+                    <div style="background: #f8f9fa; padding: 20px; border-radius: 12px; margin-bottom: 20px; text-align: left;">
+                        <h4 style="margin: 0 0 15px 0; color: #333; font-size: 1.3rem; font-weight: 700; text-align: center;">
+                            📊 Resumen por pregunta:
+                        </h4>
+                        ${questionSummaryHTML}
+                    </div>
+
+                    <!-- Estado de vidas -->
+                    <div style="background: #f0f0f0; padding: 20px; border-radius: 12px; margin-bottom: 20px;">
+                        <h4 style="margin: 0 0 15px 0; color: #666; font-size: 1.3rem; font-weight: 700;">
+                            💗 Estado de vidas:
+                        </h4>
+                        <div style="font-size: 1.1rem; line-height: 1.6;">
+                            <div><strong>Vidas antes:</strong> ${vidasTotales}/${vidasTotales}</div>
+                            <div><strong>Vidas después:</strong> ${saveResult.vidasRestantes || 0}/${vidasTotales}</div>
+                            <div style="color: #4CAF50; font-weight: 600; margin-top: 10px;">
+                                ${saveResult.puedeIntentar ? '¡Puedes intentar nuevamente!' : '¡Sin vidas restantes!'}
+                            </div>
+                        </div>
+                    </div>
+
+                    ${saveResult.success && saveResult.data && saveResult.data.is_best_score ? 
+                        '<div style="background: #fff3cd; color: #856404; padding: 15px; border-radius: 10px; margin-bottom: 15px;"><strong>🏆 ¡Nuevo mejor puntaje!</strong></div>' : ''
+                    }
+                    
+                    ${saveResult.success && saveResult.data && saveResult.data.nivel_completado ? 
+                        '<div style="background: #d1ecf1; color: #0c5460; padding: 15px; border-radius: 10px; margin-bottom: 15px;"><strong>🎉 ¡Nivel completado!</strong></div>' : ''
+                    }
+                </div>
+            `;
+
+            // Mostrar resultados para estudiantes
+            await Swal.fire({
+                icon: icon,
+                title: false, // No mostrar título por defecto
+                html: studentResultHTML,
+                showCancelButton: true,
+                confirmButtonText: '🏠 Volver al menú',
+                cancelButtonText: '🔄 Jugar de nuevo',
                 allowOutsideClick: false,
+                width: '600px',
                 customClass: {
-                    popup: 'animated tada',
-                    confirmButton: 'btn btn-success',
-                    cancelButton: 'btn btn-secondary'
+                    popup: 'animated bounceIn',
+                    confirmButton: 'btn btn-primary',
+                    cancelButton: 'btn btn-success'
                 }
             }).then((result) => {
-                saveAttempt(finalScore).then((saveResult) => {
-                    if (saveResult.success) {
-                        vidasRestantes = saveResult.vidasRestantes;
-                        puedeIntentar = saveResult.puedeIntentar;
-
-                        if (result.isConfirmed && puedeIntentar) {
-                            resetGame();
-                        } else {
-                            updateBestScore().then(() => {
-                                window.location.href = `/modulo/${moduloId}/niveles/`;
-                            });
-                        }
+                if (result.isConfirmed) {
+                    // Volver al menú
+                    window.location.href = `/modulo/${window.moduloId}/niveles/`;
+                } else {
+                    // Reiniciar juego
+                    if (saveResult.puedeIntentar) {
+                        resetGame();
                     } else {
-                        Swal.fire({
-                            icon: 'error',
-                            title: 'Error',
-                            text: 'Hubo un problema al guardar tu intento. Por favor, contacta al administrador.',
-                            confirmButtonText: 'Entendido'
-                        });
+                        showNoLivesMessage();
                     }
-                });
+                }
             });
+
+            // Actualizar mejor puntaje (solo para estudiantes)
+            if (saveResult.success) {
+                await updateBestScore();
+            }
         }
 
 

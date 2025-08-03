@@ -310,6 +310,10 @@
       transform: scale(1.2);
     }
 
+    .forma.selected:not(.triangulo) {
+      border-color: #ffa726;
+    }
+
     .circulo {
       border-radius: 50%;
       background: linear-gradient(135deg, #ff6b6b, #ff4757);
@@ -326,6 +330,25 @@
       border-right: 40px solid transparent;
       border-bottom: 70px solid #ffa726;
       background: none !important;
+    }
+
+    .triangulo.selected::after {
+      content: '';
+      position: absolute;
+      top: -5px;
+      left: -45px;
+      width: 0;
+      height: 0;
+      border-left: 45px solid transparent;
+      border-right: 45px solid transparent;
+      border-bottom: 75px solid #ffa726;
+      z-index: -1;
+    }
+
+    .triangulo.selected {
+      position: relative;
+      border-color: transparent !important;
+      transform: scale(1.2);
     }
 
     .rectangulo {
